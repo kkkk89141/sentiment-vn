@@ -1,4 +1,3 @@
-Hard cases v1 · CSV
 case_id,text,category,expected_label,ambiguous,flags,rationale
 H01,Video này không tệ đâu,negation,2,0,,'không tệ' ≈ khen nhẹ (4.2)
 H02,Không hay chút nào luôn,negation,0,0,,phủ định của 'hay' (4.2)
@@ -26,7 +25,7 @@ H23,😡😡😡,emoji_only,0,0,emoji_only,emoji tức giận rõ nghĩa
 H24,❤️❤️❤️,emoji_only,2,0,emoji_only,emoji yêu thích rõ nghĩa
 H25,@user1 xem nè,tag_only,,0,,"chỉ tag, không thái độ → cần chốt với A: excluded (4.1) hay neutral"
 H26,Liên hệ zalo <phone> để đặt hàng giá sỉ,spam,1,0,spam,không thái độ (4.7b)
-H27,"Tội nghiệp bé quá, mong bé mau khỏe",sympathy,0,1,sympathy,đồng cảm = cảm xúc tiêu cực (4.8); dễ bất đồng
+H27,"Tội nghiệp bé quá, mong bé mau khỏe",sympathy,2,1,sympathy,đồng cảm kèm lời chúc/động viên = positive (4.8 Phương án A); dễ bất đồng
 H28,"Cái này mua ở đâu vậy mn, thấy bảo hàng fake",question_hearsay,1,1,,hỏi + nghe nói; thái độ chưa rõ
 H29,"This is so good, quá đỉnh luôn",code_mix,2,0,code_mix,xen tiếng Anh
 H30,Trời ơi xem mà muốn khóc luôn,needs_context,,1,needs_context,cảm động (positive) hay buồn (negative) tùy video

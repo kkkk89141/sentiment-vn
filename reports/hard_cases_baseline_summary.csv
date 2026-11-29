@@ -1,0 +1,5 @@
+model_name,n_labeled_hard_cases,correct,accuracy
+e0_dummy_majority,28,11,0.3929
+nb_tfidf_word12,28,14,0.5
+lr_tfidf_word12,28,14,0.5
+svm_tfidf_word12,28,16,0.5714

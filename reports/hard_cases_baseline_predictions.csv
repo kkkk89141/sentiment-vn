@@ -1,0 +1,29 @@
+case_id,category,text,expected_label,flags,pred_e0_dummy_majority,pred_nb_tfidf_word12,pred_lr_tfidf_word12,pred_svm_tfidf_word12
+H01,negation,Video này không tệ đâu,2.0,,2,0,0,0
+H02,negation,Không hay chút nào luôn,0.0,,2,0,0,0
+H03,negation,Chẳng có gì để chê,2.0,,2,0,1,1
+H04,slang_intensifier,Đẹp vl 😍,2.0,,2,2,2,2
+H05,slang_intensifier,"Dở vl, xem phí thời gian",0.0,,2,0,0,0
+H06,slang_intensifier,Hay dữ vậy trời,2.0,,2,0,2,2
+H07,slang_positive,Đỉnh của chóp 👏,2.0,,2,2,1,0
+H08,teencode,"Ko đc như quảng cáo, thất vọng",0.0,teencode,2,0,0,0
+H09,teencode,"Cx dc, k có j đặc biệt",1.0,teencode,2,0,1,1
+H10,elongated_chars,Quá tuyệt vời luônnnn 😘😘,2.0,,2,2,2,2
+H11,no_diacritics,"Tuyet voi, cam on ban nhieu",2.0,no_diacritics,2,0,1,1
+H12,no_diacritics,"Toi te qua, lan sau khong ung ho nua",0.0,no_diacritics,2,0,0,0
+H13,mixed,Phim hay nhưng kết thúc dở quá,0.0,mixed,2,0,0,0
+H14,mixed,Đồ ăn dở nhưng nhân viên dễ thương nên tạm chấp nhận,1.0,mixed,2,2,0,0
+H15,mixed,"Ship lâu, hàng ok, giá hợp lý",2.0,mixed,2,0,2,2
+H16,sarcasm,"Ừ giỏi lắm, giỏi nhất cái xóm này luôn 🙃",0.0,sarcasm,2,2,2,2
+H17,sarcasm,"Hay quá ha, chờ 2 tiếng mới có đồ ăn",0.0,sarcasm,2,0,0,0
+H18,sarcasm,"Làm ơn đừng đăng nữa, cảm ơn nhiều lắm",0.0,sarcasm,2,0,1,1
+H19,question,Shop ơi cho mình hỏi size M còn không?,1.0,,2,0,0,0
+H20,rhetorical_question,Sao dở vậy trời?,0.0,rhetorical_question,2,0,1,0
+H21,question,Giá bao nhiêu vậy ad?,1.0,,2,0,1,0
+H23,emoji_only,😡😡😡,0.0,emoji_only,2,2,1,0
+H24,emoji_only,❤️❤️❤️,2.0,emoji_only,2,2,1,0
+H26,spam,Liên hệ zalo <phone> để đặt hàng giá sỉ,1.0,spam,2,0,1,0
+H27,sympathy,"Tội nghiệp bé quá, mong bé mau khỏe",2.0,sympathy,2,0,0,0
+H28,question_hearsay,"Cái này mua ở đâu vậy mn, thấy bảo hàng fake",1.0,,2,0,1,1
+H29,code_mix,"This is so good, quá đỉnh luôn",2.0,code_mix,2,2,0,2
+H31,short_text,Bó tay,0.0,,2,0,1,0

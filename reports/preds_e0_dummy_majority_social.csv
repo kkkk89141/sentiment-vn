@@ -1,0 +1,281 @@
+id,y_true,y_pred,confidence,model_name,source,flags,text_raw
+SM001,2,2,1.0,e0_dummy_majority,facebook,,Quá tuyệt vời luôn 😍
+SM002,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Đỉnh của chóp luôn shop ơi, 10 điểm ko có nhưng"
+SM003,2,2,1.0,e0_dummy_majority,facebook,teencode,"Hàng đẹp vl, đóng gói cẩn thận lắm nha"
+SM004,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Giao hàng siêu nhanh, mới đặt hôm qua nay đã nhận đc rồi"
+SM005,2,2,1.0,e0_dummy_majority,instagram,teencode,tui thề là cái áo này mặc lên xinh xỉu luôn á trờiii
+SM006,2,2,1.0,e0_dummy_majority,facebook,no_diacritics|teencode,"san pham tot lam nha mn, nen mua"
+SM007,2,2,1.0,e0_dummy_majority,youtube,,"Xịn sò con bò, đáng đồng tiền bát gạo thật sự"
+SM008,2,2,1.0,e0_dummy_majority,youtube,,"Video hữu ích quá, cảm ơn anh <name> đã chia sẻ ạ!"
+SM009,2,2,1.0,e0_dummy_majority,youtube,teencode,"Nhạc cuốn vcl, nghe đi nghe lại từ sáng tới giờ ko chán"
+SM010,2,2,1.0,e0_dummy_majority,facebook,,"Chúc mừng gia đình <name> nhé, nhìn bé cưng quá đi mất ❤️"
+SM011,2,2,1.0,e0_dummy_majority,facebook,no_diacritics,"Tuyet voi qua ad oi, ung ho shop dai dai"
+SM012,2,2,1.0,e0_dummy_majority,instagram,code_mix,"Mê cái vibe của quán này thực sự, nhạc chill mà đồ uống cũng ổn áp"
+SM013,2,2,1.0,e0_dummy_majority,tiktok,,"Món này ăn cũng không tệ, nước chấm pha vừa miệng phết"
+SM014,2,2,1.0,e0_dummy_majority,youtube,,"Giọng hát live đỉnh dữ thần, nuốt đĩa luôn rồi 👏"
+SM015,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Mlem mlem, nhìn thôi đã thấy thèm rồi 😍"
+SM016,2,2,1.0,e0_dummy_majority,facebook,,"Cảm ơn bác sĩ <name> rất nhiều, nhờ bác mà mẹ em đã khỏe lại"
+SM017,2,2,1.0,e0_dummy_majority,tiktok,,Lần đầu mua hàng trên tiktok mà ưng cái bụng ghê
+SM018,2,2,1.0,e0_dummy_majority,instagram,code_mix,"Chất vải mát, form chuẩn, nói chung là ưng nha"
+SM019,2,2,1.0,e0_dummy_majority,youtube,,"Cốt truyện cuốn kinh khủng, diễn viên đóng đạt nữa"
+SM020,2,2,1.0,e0_dummy_majority,facebook,,"Shop tư vấn nhiệt tình dễ thương xỉu, sẽ quay lại ủng hộ tiếp"
+SM021,2,2,1.0,e0_dummy_majority,instagram,teencode,Đẹpppppp xuất sắc luôn chị ơi ❤️
+SM022,2,2,1.0,e0_dummy_majority,tiktok,,Không ngờ giá rẻ vậy mà chất lượng ngon lành cành đào
+SM023,2,2,1.0,e0_dummy_majority,youtube,,100 điểm cho sự tinh tế của chương trình!
+SM024,2,2,1.0,e0_dummy_majority,facebook,teencode|code_mix,"Gét gô, cuối cùng cũng săn được deal hời rồi AE ơi"
+SM025,2,2,1.0,e0_dummy_majority,youtube,code_mix,Phải công nhận bản remake này nghe bắt tai hơn bản gốc nhiều
+SM026,2,2,1.0,e0_dummy_majority,instagram,teencode,"Màu son lên môi xinh dã man, ko bị khô môi chút nào"
+SM027,2,2,1.0,e0_dummy_majority,tiktok,no_diacritics|teencode,u la troi sao ma de thuong du vay ne
+SM028,2,2,1.0,e0_dummy_majority,youtube,,"Cách giảng bài của thầy cực kỳ dễ hiểu, cứu rỗi kỳ thi của em"
+SM029,2,2,1.0,e0_dummy_majority,facebook,,"Hết nước chấm luôn anh em ạ, quá đã!"
+SM030,2,2,1.0,e0_dummy_majority,youtube,teencode,"Pin trâu bò thật sự, dùng cả ngày onl liên tục vẫn còn 30%"
+SM031,2,2,1.0,e0_dummy_majority,instagram,,Chúc <name> tuổi mới ngày càng thành công và rực rỡ nhé 🎉
+SM032,2,2,1.0,e0_dummy_majority,youtube,code_mix,"Review có tâm nhất quả đất, 1 like cho chủ kênh"
+SM033,2,2,1.0,e0_dummy_majority,facebook,teencode,"May quá săn đc chiếc vé cuối cùng, vui muốn khóc luôn"
+SM034,2,2,1.0,e0_dummy_majority,tiktok,code_mix,"Đồ ăn nóng hổi, shipper thân thiện lễ phép, 5 sao!"
+SM035,2,2,1.0,e0_dummy_majority,youtube,,"Không phải dạng vừa đâu, kỹ năng xử lý tình huống quá mượt"
+SM036,2,2,1.0,e0_dummy_majority,instagram,,"Thiết kế sang xịn mịn, cầm chắc tay cực kỳ"
+SM037,2,2,1.0,e0_dummy_majority,facebook,,Cảm giác được về nhà ăn cơm mẹ nấu thật sự bình yên ❤️
+SM038,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Cười ỉa với mấy pha tấu hài của ông <name>, giải trí vãi"
+SM039,2,2,1.0,e0_dummy_majority,instagram,teencode|code_mix,"Hàng auth chuẩn nha mn, check code ra liền, yên tâm mua sắm"
+SM040,2,2,1.0,e0_dummy_majority,facebook,,Quá tự hào Việt Nam ơi! 🇻🇳👏
+SM041,2,2,1.0,e0_dummy_majority,youtube,,"Góc quay nghệ thuật thật sự, màu phim nhìn mê chữ ê kéo dài"
+SM042,2,2,1.0,e0_dummy_majority,facebook,,"Cảm ơn đời mỗi sớm mai thức dậy, ta có thêm ngày nữa để yêu thương"
+SM043,2,2,1.0,e0_dummy_majority,tiktok,,Nhìn cách bạn ấy nâng niu thú cưng là biết người ấm áp rồi
+SM044,2,2,1.0,e0_dummy_majority,instagram,code_mix,"Kem chống nắng kiềm dầu tốt, nâng tone tự nhiên, rất đáng thử"
+SM045,2,2,1.0,e0_dummy_majority,facebook,no_diacritics,"do an ngon, gia ca hop ly, se gioi thieu cho ban be"
+SM046,2,2,1.0,e0_dummy_majority,youtube,,Tuyệt phẩm! Nghe nổi cả da gà
+SM047,2,2,1.0,e0_dummy_majority,tiktok,,"Mới dùng thử 1 tuần mà da mịn hẳn ra, ưng quá chừng"
+SM048,2,2,1.0,e0_dummy_majority,facebook,teencode,"Hỗ trợ đổi trả nhanh gọn lẹ, rất hài lòng với dịch vụ CSKH"
+SM049,2,2,1.0,e0_dummy_majority,youtube,code_mix,"Bản cập nhật mới mượt hơn hẳn, fix hết lỗi giật lag rồi"
+SM050,2,2,1.0,e0_dummy_majority,instagram,,Yêu thương nhiều lắm luôn á 😘❤️
+SM051,2,2,1.0,e0_dummy_majority,tiktok,mixed,Chờ đợi hơi lâu một xíu nhưng nhận được hàng ưng ý cực kỳ
+SM052,2,2,1.0,e0_dummy_majority,facebook,mixed,Giá hơi chát so với sinh viên nhưng chất lượng thì đỉnh khỏi bàn
+SM053,2,2,1.0,e0_dummy_majority,tiktok,mixed,Hộp bên ngoài hơi móp do vận chuyển nhưng may mà đồ bên trong vẫn đẹp xuất sắc
+SM054,2,2,1.0,e0_dummy_majority,youtube,mixed,Lúc đầu nghe không quen lắm mà nghe tới lần thứ 3 là nghiện luôn
+SM055,2,2,1.0,e0_dummy_majority,facebook,mixed,Quán hơi đông và ồn nhưng bù lại nhân viên phục vụ rất chu đáo và đồ ăn ngon
+SM056,2,2,1.0,e0_dummy_majority,instagram,emoji_only,😍❤️👏
+SM057,2,2,1.0,e0_dummy_majority,facebook,emoji_only,🥰🥰🥰👍👍
+SM058,2,2,1.0,e0_dummy_majority,tiktok,emoji_only,👏👏👏🔥
+SM059,0,2,1.0,e0_dummy_majority,facebook,teencode,"Ko đc như quảng cáo, thất vọng thật sự"
+SM060,0,2,1.0,e0_dummy_majority,tiktok,teencode,"Hàng dởm vl, mặc đúng 1 lần đã bung chỉ tưa lưa"
+SM061,0,2,1.0,e0_dummy_majority,facebook,,"Treoo đầu dê bán thịt chó à, đặt màu đen giao màu hồng??"
+SM062,0,2,1.0,e0_dummy_majority,tiktok,,"Phí tiền, mua về vứt xó chứ không xài được gì hết"
+SM063,0,2,1.0,e0_dummy_majority,facebook,,"Thái độ nhân viên lồi lõm cực kỳ, hỏi không thèm trả lời khách"
+SM064,0,2,1.0,e0_dummy_majority,tiktok,no_diacritics|teencode,"do nhu hach, khuyên thật lòng mn đừng nên mua kẻo tiền mất tật mang"
+SM065,0,2,1.0,e0_dummy_majority,youtube,code_mix,"Nội dung nhảm nhí, câu view rẻ tiền, tốn 10 phút cuộc đời"
+SM066,0,2,1.0,e0_dummy_majority,youtube,code_mix,"Hát live chán ốm, toàn thở với chênh phô mà cũng đòi làm ca sĩ"
+SM067,0,2,1.0,e0_dummy_majority,tiktok,teencode,"Giao hàng lâu vcl, ngâm đơn cả tuần trời ko chịu gửi"
+SM068,0,2,1.0,e0_dummy_majority,facebook,,"Đồ ăn nguội ngắt, mặn chát như đổ cả gói muối vào vậy"
+SM069,0,2,1.0,e0_dummy_majority,instagram,code_mix,Lừa đảo trắng trợn! Nhận tiền xong block khách luôn
+SM070,0,2,1.0,e0_dummy_majority,facebook,,Quảng cáo cho cố vô rồi làm ăn như cái quần què
+SM071,0,2,1.0,e0_dummy_majority,youtube,,"Ứng dụng lỗi tùm lum, cứ vào đến phần thanh toán là văng ra"
+SM072,0,2,1.0,e0_dummy_majority,tiktok,,"Vải mỏng dính như tờ giấy, nhìn xuyên thấu luôn mà bán 300k"
+SM073,0,2,1.0,e0_dummy_majority,facebook,teencode,"Tẩy chay nhãn hàng này đi mn ơi, coi thường khách hàng quá đáng"
+SM074,0,2,1.0,e0_dummy_majority,facebook,no_diacritics,"lam an bat tin qua, hen giao truoc 12h ma 5h chieu moi toi"
+SM075,0,2,1.0,e0_dummy_majority,youtube,,"Diễn xuất đơ như cây cơ, thoại thì như trả bài"
+SM076,0,2,1.0,e0_dummy_majority,instagram,teencode|code_mix,"Bực mình thật sự, nhắn tin khiếu nại từ hôm qua tới giờ chỉ xem không rep"
+SM077,0,2,1.0,e0_dummy_majority,tiktok,,"Mùi hương nồng nặc mùi hóa chất, xịt vào đau hết cả đầu"
+SM078,0,2,1.0,e0_dummy_majority,youtube,,"Pin tụt nhanh hơn tụt quần, mới sạc đầy dùng 1 tiếng còn 20%"
+SM079,0,2,1.0,e0_dummy_majority,facebook,,"Thất vọng toàn tập, không có lần thứ 2 quay lại quán này"
+SM080,0,2,1.0,e0_dummy_majority,tiktok,,"Đóng gói sơ sài, không có xốp chống sốc, bể nát bét cả hộp phấn"
+SM081,0,2,1.0,e0_dummy_majority,youtube,,"Càng ngày càng làm nội dung rác, mất chất hồi xưa rồi"
+SM082,0,2,1.0,e0_dummy_majority,youtube,teencode,"Ko hay một chút nào, kịch bản rời rạc vô lý đùng đùng"
+SM083,0,2,1.0,e0_dummy_majority,facebook,,"Tệ hại từ khâu bảo vệ đến khâu thu ngân, né gấp!"
+SM084,0,2,1.0,e0_dummy_majority,tiktok,code_mix,"Mua trúng hàng cận date, còn đúng 1 tuần nữa là hết hạn sử dụng 😡"
+SM085,0,2,1.0,e0_dummy_majority,youtube,,Giọng đọc AI nghe vô hồn và khó chịu kinh khủng
+SM086,0,2,1.0,e0_dummy_majority,facebook,,"Bẩn kinh hoàng, trong bát bún còn nguyên con ruồi mà quán chỉ cười trừ"
+SM087,0,2,1.0,e0_dummy_majority,tiktok,,"Đúng là đồ rẻ tiền, tiền nào của nấy thôi chán chẳng buồn nói"
+SM088,0,2,1.0,e0_dummy_majority,instagram,,"Cạch mặt shop này tới già, làm ăn thiếu chuyên nghiệp"
+SM089,0,2,1.0,e0_dummy_majority,tiktok,,"Sách in lậu hay sao mà chữ mờ tịt, giấy thì đen sì"
+SM090,0,2,1.0,e0_dummy_majority,facebook,,Trải nghiệm tồi tệ nhất trong các chuyến du lịch từ trước tới nay
+SM091,0,2,1.0,e0_dummy_majority,youtube,,"Thằng <name> nói chuyện mất dạy vô học thật sự, nghe mà ngứa tai"
+SM092,0,2,1.0,e0_dummy_majority,facebook,,"Cả một lũ ăn hại, làm việc tắc trách gây hậu quả nghiêm trọng"
+SM093,0,2,1.0,e0_dummy_majority,tiktok,teencode,"Nhìn mặt con <name> hãm tài vl, suốt ngày lên mạng khóc lóc kể khổ"
+SM094,0,2,1.0,e0_dummy_majority,facebook,rhetorical_question,Sao trên đời lại có kiểu người vô duyên thúi như vậy nhỉ?
+SM095,0,2,1.0,e0_dummy_majority,youtube,rhetorical_question,Sao dở vậy trời? Đạo diễn nghĩ gì mà duyệt cái kịch bản này?
+SM096,0,2,1.0,e0_dummy_majority,tiktok,rhetorical_question,Ủa bán hàng kiểu gì kỳ cục vậy má? Khách hỏi đàng hoàng mà chửi khách?
+SM097,0,2,1.0,e0_dummy_majority,facebook,rhetorical_question,Làm ăn thế này mà cũng đòi tồn tại trên thị trường được à?
+SM098,0,2,1.0,e0_dummy_majority,instagram,rhetorical_question,Mắt mũi để đi đâu mà giao nhầm cả size lẫn màu thế hả shop?
+SM099,0,2,1.0,e0_dummy_majority,tiktok,sarcasm,"Giao hàng nhanh quá ha, đặt cho mùa đông năm nay mà mùa đông năm sau mới nhận được 🙃"
+SM100,0,2,1.0,e0_dummy_majority,facebook,sarcasm,"Quán phục vụ tốt ghê, vào ngồi nửa tiếng chưa thấy ai mang cái menu ra 🤡"
+SM101,0,2,1.0,e0_dummy_majority,youtube,sarcasm,"Giỏi lắm, thông minh lắm, phá banh hết cả cái máy của người ta rồi 👏🙃"
+SM102,0,2,1.0,e0_dummy_majority,tiktok,sarcasm,"Hàng chất lượng cao thật sự, mới cắm điện 5 giây đã nổ cái đùng 🤡"
+SM103,0,2,1.0,e0_dummy_majority,youtube,sarcasm,"Hay quá ha, lấy nhạc của người khác không xin phép rồi nhận vơ là sáng tác của mình"
+SM104,0,2,1.0,e0_dummy_majority,facebook,sarcasm,"Chăm sóc khách hàng đỉnh ghê, khách báo lỗi cái là chặn số luôn 🙃"
+SM105,0,2,1.0,e0_dummy_majority,tiktok,mixed,"Áo form đẹp lắm nhưng mặc vào nóng như cái lò bát quái, ngứa điên người"
+SM106,0,2,1.0,e0_dummy_majority,youtube,mixed,"Phim kỹ xảo thì hoành tráng đấy nhưng nội dung rỗng tuếch, xem phí cả tiền vé"
+SM107,0,2,1.0,e0_dummy_majority,facebook,mixed,Nhân viên tư vấn lúc mua thì ngọt xớt mà lúc bảo hành thì thái độ lấc cấc không chịu được
+SM108,0,2,1.0,e0_dummy_majority,facebook,mixed|code_mix,"Giao diện web nhìn bắt mắt tuy nhiên tốc độ load chậm rì, toàn báo lỗi hệ thống"
+SM109,0,2,1.0,e0_dummy_majority,instagram,mixed,"Màu sắc giống hình nhưng chất vải cực kỳ tệ, giặt 1 lần đã xù lông hết cả"
+SM110,0,2,1.0,e0_dummy_majority,facebook,sympathy,"Đọc tin mà đau lòng quá, thương các em nhỏ vùng lũ thật sự 😢"
+SM111,2,2,1.0,e0_dummy_majority,facebook,sympathy,"Xin chia buồn cùng gia đình anh <name>, mong anh yên nghỉ nơi chín suối 🙏😭"
+SM112,0,2,1.0,e0_dummy_majority,tiktok,sympathy,Nhìn cảnh cụ già ngồi co ro dưới mưa bán từng mớ rau mà xót xa rơi nước mắt
+SM113,0,2,1.0,e0_dummy_majority,youtube,sympathy,"Thương bé quá, mới từng tuổi này đã phải chịu nhiều đau đớn vì bệnh tật 😔"
+SM114,0,2,1.0,e0_dummy_majority,instagram,sympathy,Buồn thật sự khi nghe tin thần tượng một thời của mình qua đời
+SM115,0,2,1.0,e0_dummy_majority,facebook,emoji_only,😡😤👎
+SM116,0,2,1.0,e0_dummy_majority,tiktok,emoji_only,🤮🤮👎👎
+SM117,0,2,1.0,e0_dummy_majority,instagram,emoji_only,😤😡💢
+SM118,1,2,1.0,e0_dummy_majority,facebook,,Giá bao nhiêu vậy ad?
+SM119,1,2,1.0,e0_dummy_majority,tiktok,code_mix,Shop có ship COD về tỉnh Bình Dương không ạ?
+SM120,1,2,1.0,e0_dummy_majority,instagram,teencode|code_mix,Mẫu này còn size XL cho người 75kg ko shop?
+SM121,1,2,1.0,e0_dummy_majority,facebook,,Cho mình xin địa chỉ cụ thể của chi nhánh quận 3 với
+SM122,1,2,1.0,e0_dummy_majority,youtube,,Bài hát ở phút thứ 03:45 tên là gì vậy mọi người?
+SM123,1,2,1.0,e0_dummy_majority,tiktok,code_mix,Chiều cao 1m60 nặng 48kg thì mặc size S hay M vừa ạ?
+SM124,1,2,1.0,e0_dummy_majority,facebook,,Quán mở cửa từ mấy giờ đến mấy giờ thế nhỉ?
+SM125,1,2,1.0,e0_dummy_majority,youtube,,Sản phẩm này dùng được cho phụ nữ đang mang thai không bác sĩ?
+SM126,1,2,1.0,e0_dummy_majority,instagram,,Khi nào thì có hàng đợt mới về tiếp vậy ad ơi?
+SM127,1,2,1.0,e0_dummy_majority,youtube,,Có ai biết cách chuyển ngôn ngữ sang tiếng Việt trong phần cài đặt không chỉ mình với
+SM128,1,2,1.0,e0_dummy_majority,facebook,no_diacritics|teencode,ib gia si nha shop
+SM129,1,2,1.0,e0_dummy_majority,tiktok,,Cái này bảo hành trong bao lâu và điều kiện bảo hành thế nào?
+SM130,1,2,1.0,e0_dummy_majority,facebook,,Phim này chiếu ở rạp từ ngày nào vậy các bác?
+SM131,1,2,1.0,e0_dummy_majority,youtube,,Bàn phím trong video là mã gì thế anh <name>?
+SM132,1,2,1.0,e0_dummy_majority,tiktok,,Shop ở Hà Nội hay TP.HCM vậy?
+SM133,1,2,1.0,e0_dummy_majority,instagram,code_mix,"Link sản phẩm ở đâu vậy ạ, mình tìm trong bio không thấy"
+SM134,1,2,1.0,e0_dummy_majority,tiktok,,Hạn sử dụng của lô hàng này là đến tháng mấy năm 2027?
+SM135,1,2,1.0,e0_dummy_majority,facebook,code_mix,"Mình đã nhắn tin vào fanpage rồi, check tin nhắn chờ giúp mình nhé"
+SM136,1,2,1.0,e0_dummy_majority,tiktok,,Đơn hàng mã #88392 của mình đang vận chuyển tới đâu rồi shop?
+SM137,1,2,1.0,e0_dummy_majority,facebook,,Sự kiện ngày mai bắt đầu lúc 8h sáng tại hội trường A nhé mọi người
+SM138,1,2,1.0,e0_dummy_majority,youtube,,"Trong hộp sản phẩm bao gồm 1 thân máy, 1 cáp sạc Type-C và sách hướng dẫn sử dụng"
+SM139,1,2,1.0,e0_dummy_majority,youtube,,Tập 5 sẽ được phát sóng vào lúc 20h tối thứ Sáu tuần này trên kênh YouTube chính thức
+SM140,1,2,1.0,e0_dummy_majority,facebook,,@user @user xem lịch học tuần sau ở thông báo này nè
+SM141,1,2,1.0,e0_dummy_majority,facebook,,@user vào đọc hướng dẫn đăng ký tín chỉ đi mày
+SM142,1,2,1.0,e0_dummy_majority,instagram,,@user cái áo hôm trước mày tìm phải mẫu này không?
+SM143,1,2,1.0,e0_dummy_majority,tiktok,,Lưu lại để lúc nào rảnh lấy ra làm theo công thức
+SM144,1,2,1.0,e0_dummy_majority,facebook,,"Chấm cái để đỡ trôi bài, tối về đọc tiếp"
+SM145,1,2,1.0,e0_dummy_majority,youtube,,Đã xem hết video lúc 2h sáng
+SM146,1,2,1.0,e0_dummy_majority,youtube,,Điểm danh những người đang đọc bình luận khi đang nghe nhạc
+SM147,1,2,1.0,e0_dummy_majority,tiktok,,Mình dùng loại màu xanh lá được 2 tháng rồi
+SM148,1,2,1.0,e0_dummy_majority,facebook,,Nay đi ngang qua thấy quán đang sửa chữa mặt tiền
+SM149,1,2,1.0,e0_dummy_majority,youtube,,"Cũng bình thường, không quá xuất sắc nhưng cũng không đến nỗi tệ"
+SM150,1,2,1.0,e0_dummy_majority,tiktok,,"Món này vị ăn tạm được, giống mấy quán bình dân khác thôi"
+SM151,1,2,1.0,e0_dummy_majority,facebook,mixed,"Thiết kế đẹp mắt, sang trọng, còn độ bền thì vừa mới mua nên chưa biết thế nào"
+SM152,1,2,1.0,e0_dummy_majority,tiktok,mixed,"Giá cả thì rẻ thật đấy, cơ mà tiền ship về tỉnh lại cao ngang tiền hàng"
+SM153,1,2,1.0,e0_dummy_majority,youtube,mixed,"Nhạc phim hay, cảnh quay đẹp, mỗi tội nhịp phim hơi chậm"
+SM154,1,2,1.0,e0_dummy_majority,youtube,mixed,"Ưu điểm là pin trâu, màn hình sáng; nhược điểm là máy hơi nặng và sạc chậm"
+SM155,1,2,1.0,e0_dummy_majority,facebook,spam,"Nhận làm bằng đại học, chứng chỉ ngoại ngữ toàn quốc, liên hệ Zalo <phone>"
+SM156,1,2,1.0,e0_dummy_majority,facebook,spam,"Tuyển cộng tác viên gõ văn bản tại nhà, thu nhập 300k/ngày, chi tiết tại <url>"
+SM157,1,2,1.0,e0_dummy_majority,tiktok,spam|code_mix,"Ai muốn tăng tương tác, kéo follow thật tự nhiên thì ghé trang cá nhân mình nhé"
+SM158,1,2,1.0,e0_dummy_majority,youtube,spam,"Bán căn hộ chung cư 2 phòng ngủ chính chủ khu vực Cầu Giấy, LH <phone>"
+SM159,1,2,1.0,e0_dummy_majority,facebook,spam,"Cho vay tiêu dùng giải ngân trong 15 phút chỉ cần CCCD, liên hệ <url>"
+SM160,1,2,1.0,e0_dummy_majority,instagram,spam,"Chuyên sỉ lẻ quần áo Quảng Châu tận gốc không qua trung gian, kết bạn <phone>"
+SM161,1,2,1.0,e0_dummy_majority,facebook,code_mix,"Cần pass lại 2 vé concert hạng GA giá gốc do bận việc đột xuất, ib mình"
+SM162,1,2,1.0,e0_dummy_majority,tiktok,,Video này quay ở Đà Lạt đoạn dốc Nhà Bò đúng không mọi người?
+SM163,1,2,1.0,e0_dummy_majority,facebook,,Theo thông tin trên báo thì dự án này sẽ hoàn thành vào quý 4 năm sau
+SM164,1,2,1.0,e0_dummy_majority,tiktok,,Mình cao 1m72 mặc quần này dài tới mắt cá chân nhé các bạn
+SM165,1,2,1.0,e0_dummy_majority,youtube,,Tập trước kết thúc ở đoạn nhân vật chính mở cánh cửa bí mật
+SM166,1,2,1.0,e0_dummy_majority,facebook,,"Hôm nay thời tiết Hà Nội 24 độ C, trời nhiều mây không mưa"
+SM167,1,2,1.0,e0_dummy_majority,youtube,,"Phiên bản 256GB hiện đang có 3 màu là Đen, Trắng và Xanh Titan"
+SM168,1,2,1.0,e0_dummy_majority,instagram,,"Shop mình nghỉ lễ từ 30/4 đến hết ngày 2/5, ngày 3/5 hoạt động lại bình thường"
+SM169,1,2,1.0,e0_dummy_majority,tiktok,,"Để nấu món này cần chuẩn bị 500g thịt ba chỉ, 3 củ hành tím và nước mắm"
+SM170,1,2,1.0,e0_dummy_majority,tiktok,no_diacritics,cho hoi cai nay co dung duoc cho iphone 13 khong
+SM171,1,2,1.0,e0_dummy_majority,facebook,,Có ship nội thành Hà Nội trong ngày hôm nay không shop?
+SM172,1,2,1.0,e0_dummy_majority,youtube,,Bạn nào có file PDF tài liệu trong video cho mình xin với ạ
+SM173,1,2,1.0,e0_dummy_majority,facebook,,Bình luận này chỉ mang tính chất lấy tương tác
+SM174,1,2,1.0,e0_dummy_majority,tiktok,,Ai xem TikTok quá 180 phút mỗi ngày điểm danh
+SM175,1,2,1.0,e0_dummy_majority,youtube,,Phần 2 bao giờ mới ra mắt vậy tác giả ơi?
+SM176,1,2,1.0,e0_dummy_majority,instagram,,Mình đặt hàng từ tối thứ Bảy thì khoảng thứ mấy nhận được?
+SM177,1,2,1.0,e0_dummy_majority,facebook,,Thanh toán qua thẻ tín dụng có được trả góp 0% không ad?
+SM178,1,2,1.0,e0_dummy_majority,youtube,,Dòng máy này sản xuất năm 2024 tại nhà máy Bắc Ninh
+SM179,1,2,1.0,e0_dummy_majority,facebook,,Cho mình đặt 2 suất cơm sườn không hành giao tới số 10 Đại Cồ Việt nhé
+SM180,1,2,1.0,e0_dummy_majority,facebook,,Lịch thi cuối kỳ đã được cập nhật trên cổng thông tin sinh viên rồi nha @user
+SM181,2,2,1.0,e0_dummy_majority,youtube,code_mix,"Tuyệt cà là vời luôn bác ơi, xứng đáng triệu view!"
+SM182,2,2,1.0,e0_dummy_majority,tiktok,,"Shop đóng hàng kỹ dã man, tháo 3 lớp chống sốc mới tới hộp hàng, ưng!"
+SM183,2,2,1.0,e0_dummy_majority,youtube,,Nghe bài này xong tự nhiên thấy yêu đời hẳn lên ❤️
+SM184,2,2,1.0,e0_dummy_majority,instagram,,"Áo mặc lên tôn dáng cực kỳ, che khuyết điểm bắp tay tốt lắm nha"
+SM185,2,2,1.0,e0_dummy_majority,facebook,,"Thầy giảng nhiệt huyết thực sự, học 3 tiếng mà không thấy mệt chút nào"
+SM186,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Ngon nhức cái nách luôn mn ơi, nhất định phải thử món sườn nướng nhé!"
+SM187,2,2,1.0,e0_dummy_majority,facebook,,"Chúc shop buôn may bán đắt, hàng chất lượng thế này chắc chắn sẽ ủng hộ dài lâu"
+SM188,2,2,1.0,e0_dummy_majority,instagram,code_mix|teencode,"Đẹp không góc chết luôn á trời, visual đỉnh của chóp 😍"
+SM189,2,2,1.0,e0_dummy_majority,facebook,,Cảm ơn đội ngũ tình nguyện viên đã không quản ngại mưa gió giúp đỡ bà con!
+SM190,2,2,1.0,e0_dummy_majority,youtube,,"Mượt như Sunsilk luôn anh em ơi, cài xong chạy vù vù"
+SM191,2,2,1.0,e0_dummy_majority,tiktok,,"Hàng chuẩn chỉnh, giống hình 100%, không bị lệch màu tí nào"
+SM192,2,2,1.0,e0_dummy_majority,tiktok,,"Cười muốn nội thương với cái kết, sáng tạo thật sự 😂👍"
+SM193,2,2,1.0,e0_dummy_majority,facebook,,"Bác tài xế cực kỳ có tâm, còn dắt cụ già qua đường nữa, ấm lòng quá!"
+SM194,2,2,1.0,e0_dummy_majority,tiktok,code_mix,Mua đợt sale còn có 99k mà nhận cái túi xịn xò bất ngờ luôn
+SM195,2,2,1.0,e0_dummy_majority,youtube,,"Giọng <name> ngọt như mía lùi, nghe êm tai gì đâu á"
+SM196,2,2,1.0,e0_dummy_majority,instagram,,"Kem thấm nhanh, không bết rít, mùi thơm dịu nhẹ rất dễ chịu"
+SM197,2,2,1.0,e0_dummy_majority,youtube,no_diacritics,"cam on ad da chia se kien thuc bo ich, chuc kenh ngay cang phat trien"
+SM198,2,2,1.0,e0_dummy_majority,facebook,,"Đồ uống pha vừa vặn, không bị ngọt gắt, trân châu dai mềm ngon lắm"
+SM199,2,2,1.0,e0_dummy_majority,tiktok,,Lần thứ 5 mua của shop rồi và chưa bao giờ làm mình thất vọng ❤️
+SM200,2,2,1.0,e0_dummy_majority,facebook,,"Quá xuất sắc, xứng đáng giải nhất cuộc thi năm nay!"
+SM201,2,2,1.0,e0_dummy_majority,youtube,,"Không tốn công chờ đợi suốt 2 tháng trời, siêu phẩm thực sự!"
+SM202,2,2,1.0,e0_dummy_majority,facebook,mixed|code_mix,Hôm qua hơi mệt tính không đi mà đi rồi mới thấy concert cháy hết mình luôn 🔥
+SM203,2,2,1.0,e0_dummy_majority,youtube,mixed,Cốt truyện ban đầu hơi rối nhưng càng về cuối càng cuốn không rời mắt được
+SM204,2,2,1.0,e0_dummy_majority,tiktok,mixed,"Bàn phím gõ hơi ồn một chút nhưng cảm giác gõ cực kỳ sướng tay, rất đáng tiền"
+SM205,2,2,1.0,e0_dummy_majority,instagram,mixed|code_mix,Đường vào homestay hơi khó tìm nhưng cảnh sắc và không khí ở đây thì tuyệt vời
+SM206,2,2,1.0,e0_dummy_majority,tiktok,,"Cứ tưởng hàng giá rẻ thì chất lượng kém, ai dè nhận về đẹp mê ly luôn"
+SM207,2,2,1.0,e0_dummy_majority,facebook,,Ban đầu cũng bán tín bán nghi mà dùng thử xong là mê tít luôn nha
+SM208,2,2,1.0,e0_dummy_majority,tiktok,teencode,"Thích cái cách shop xử lý sự cố, gửi bù hàng mới ngay lập tức mà ko tính thêm phí"
+SM209,2,2,1.0,e0_dummy_majority,youtube,,Một bộ phim chữa lành tâm hồn cực kỳ hiệu quả sau chuỗi ngày làm việc căng thẳng
+SM210,2,2,1.0,e0_dummy_majority,facebook,,"Chúc hai bạn trăm năm hạnh phúc, sớm sinh quý tử nha 🥂💖"
+SM211,0,2,1.0,e0_dummy_majority,youtube,,"Nói chuyện nghe chối tỉ thật sự, kiến thức thì rỗng mà cứ thích dạy đời"
+SM212,0,2,1.0,e0_dummy_majority,facebook,,"Mua cái nồi chiên không dầu về dùng đúng 2 lần thì cháy nguồn, bảo hành thì hẹn lên hẹn xuống"
+SM213,0,2,1.0,e0_dummy_majority,tiktok,,"Đồ ăn vừa đắt vừa ít, đĩa mì xào 80k lèo tèo được 3 miếng thịt bò mỏng dính"
+SM214,0,2,1.0,e0_dummy_majority,youtube,code_mix,"Nhạc nhẽo gì nghe như đấm vào tai, autotune méo cả giọng"
+SM215,0,2,1.0,e0_dummy_majority,tiktok,,"Shop làm ăn bố láo, gửi hàng rách nát xong đổ thừa cho bên vận chuyển"
+SM216,0,2,1.0,e0_dummy_majority,youtube,code_mix,"Tốn công tải game về chơi thử mà toàn quảng cáo với hút máu, xóa luôn sau 5 phút"
+SM217,0,2,1.0,e0_dummy_majority,instagram,,"Kem trộn trá hình chứ dưỡng trắng cái gì, bôi vào nổi mụn bọc khắp mặt 😭😡"
+SM218,0,2,1.0,e0_dummy_majority,facebook,,"Thất vọng thực sự, thần tượng bao năm mà lại có hành xử thiếu văn hóa như vậy"
+SM219,0,2,1.0,e0_dummy_majority,facebook,code_mix,"Web sập liên tục từ sáng tới giờ, làm trễ hết cả công việc của người ta!"
+SM220,0,2,1.0,e0_dummy_majority,tiktok,,"Quần may lệch ống, đường chỉ thì thừa thãi nhăn nhúm, tệ hơn hàng chợ"
+SM221,0,2,1.0,e0_dummy_majority,tiktok,no_diacritics|teencode,"chan cha buon noi, dat 3 mon giao thieu 1 mon ma nhan tin ko thay hoi am"
+SM222,0,2,1.0,e0_dummy_majority,facebook,,"Mùi tanh nồng không tài nào nuốt nổi, phải bỏ nguyên cả tô"
+SM223,0,2,1.0,e0_dummy_majority,tiktok,,Đã dặn đi dặn lại là không bỏ cay cho trẻ con ăn mà vẫn cho cả đống ớt vào!
+SM224,0,2,1.0,e0_dummy_majority,youtube,,"Phim dài dòng lê thê, tình tiết vô lý, ngồi trong rạp mà ngáp ngắn ngáp dài"
+SM225,0,2,1.0,e0_dummy_majority,instagram,,"Giày đi đau chân kinh khủng, phần gót cứng ngắc làm trầy hết cả da"
+SM226,0,2,1.0,e0_dummy_majority,facebook,sarcasm,"Tuyệt vời quá cơ, sửa máy từ lợn lành thành lợn què luôn rồi 🙃👏"
+SM227,0,2,1.0,e0_dummy_majority,tiktok,sarcasm,"Đóng gói kỹ ghê ha, quấn đúng 1 lớp nilon mỏng tanh cho hàng dễ vỡ 🤡"
+SM228,0,2,1.0,e0_dummy_majority,instagram,sarcasm|code_mix,"Tư vấn có tâm ghê, khách cao 1m50 nặng 42kg mà tư vấn mặc size XL rộng như cái bao tải 🙃"
+SM229,0,2,1.0,e0_dummy_majority,facebook,rhetorical_question,Ủa rồi tiền thuế của dân đóng vào để làm ra cái công trình sụt lún thế này hả?
+SM230,0,2,1.0,e0_dummy_majority,tiktok,rhetorical_question,Bán buôn kiểu chụp giật thế này thì ai dám quay lại mua lần 2 hả trời?
+SM231,0,2,1.0,e0_dummy_majority,youtube,rhetorical_question|code_mix,Có cái lỗi đăng nhập đơn giản thế thôi mà mấy tháng trời dev không fix nổi à?
+SM232,0,2,1.0,e0_dummy_majority,instagram,mixed,Quán trang trí rất đẹp và nhiều góc sống ảo nhưng đồ uống dở tệ và giá quá cắt cổ
+SM233,0,2,1.0,e0_dummy_majority,tiktok,mixed,Anh nhân viên giao hàng rất nhiệt tình dễ thương nhưng sản phẩm của shop thì chất lượng quá kém
+SM234,0,2,1.0,e0_dummy_majority,youtube,mixed,Khởi đầu phim khá hấp dẫn và kịch tính tuy nhiên cái kết lại đầu voi đuôi chuột gây ức chế
+SM235,0,2,1.0,e0_dummy_majority,tiktok,sympathy,"Thương bà cụ quá, trời nắng 40 độ vẫn phải đẩy xe rác mưu sinh 😢"
+SM236,2,2,1.0,e0_dummy_majority,facebook,sympathy,"Đọc tâm sự của bạn mà mình cũng thấy nghẹn ngào theo, cố gắng vượt qua giai đoạn khó khăn này nhé 😔"
+SM237,0,2,1.0,e0_dummy_majority,facebook,sympathy,"Xót xa quá, vụ cháy làm thiệt hại bao nhiêu tài sản tích góp cả đời của người dân 😭"
+SM238,0,2,1.0,e0_dummy_majority,facebook,,"Đồ tồi tệ, lũ vô lương tâm chuyên đi lừa gạt người già!"
+SM239,0,2,1.0,e0_dummy_majority,youtube,,"Cút khỏi chương trình đi, nhìn thái độ kênh kiệu ngứa cả mắt!"
+SM240,0,2,1.0,e0_dummy_majority,tiktok,,"Mất tiền mua bực vào người, đúng là rước họa vào thân"
+SM241,1,2,1.0,e0_dummy_majority,tiktok,,Cái máy xay sinh tố ở góc bếp là của hãng nào vậy chị ơi?
+SM242,1,2,1.0,e0_dummy_majority,facebook,,Từ sân bay Nội Bài về trung tâm phố cổ đi xe buýt số mấy tiện nhất ạ?
+SM243,1,2,1.0,e0_dummy_majority,facebook,code_mix,Khóa học này học online qua Zoom hay học trực tiếp tại trung tâm vậy ad?
+SM244,1,2,1.0,e0_dummy_majority,instagram,,Có bản màu trắng ngà cho dòng sản phẩm này không shop?
+SM245,1,2,1.0,e0_dummy_majority,youtube,code_mix,Cho mình hỏi thủ tục đổi bằng lái xe hạng B2 online cần chuẩn bị những giấy tờ gì?
+SM246,1,2,1.0,e0_dummy_majority,tiktok,,"Mình đặt nhầm địa chỉ nhận hàng, nhờ shop hủy đơn cũ để mình đặt lại đơn mới nhé"
+SM247,1,2,1.0,e0_dummy_majority,youtube,,Tổng hợp danh sách các đội lọt vào vòng chung kết giải đấu mùa xuân năm nay
+SM248,1,2,1.0,e0_dummy_majority,facebook,,"@user nhớ mang theo áo mưa nhé, dự báo chiều nay có mưa dông đấy"
+SM249,1,2,1.0,e0_dummy_majority,facebook,,"Bài viết chỉ mang tính chất tham khảo, mọi người nên hỏi ý kiến chuyên gia trước khi áp dụng"
+SM250,1,2,1.0,e0_dummy_majority,youtube,,Video được ghi hình vào tháng 10 năm ngoái tại Hà Giang
+SM251,1,2,1.0,e0_dummy_majority,tiktok,,"Mình thấy chất lượng cũng ở mức trung bình, đúng với tầm giá 150k thôi"
+SM252,1,2,1.0,e0_dummy_majority,tiktok,,"Chưa dùng thử nên chưa đánh giá được chất lượng, tạm thời cho 3 sao đã"
+SM253,1,2,1.0,e0_dummy_majority,instagram,mixed|code_mix,"Áo thì dày dặn ấm áp, còn quần đi kèm trong set thì hơi mỏng"
+SM254,1,2,1.0,e0_dummy_majority,youtube,mixed|code_mix,"Cốt truyện có điểm sáng tạo mới mẻ, mặt khác diễn xuất của dàn cast phụ còn hơi non"
+SM255,1,2,1.0,e0_dummy_majority,facebook,spam,"Nhận chạy quảng cáo Facebook, TikTok cam kết ra đơn, liên hệ ngay <phone>"
+SM256,1,2,1.0,e0_dummy_majority,facebook,spam,"Thanh lý tủ lạnh, máy giặt cũ giá sinh viên tại khu vực Bách Khoa, gọi <phone>"
+SM257,1,2,1.0,e0_dummy_majority,youtube,spam,"Kênh mình chuyên làm về tóm tắt phim kinh dị, mong mọi người ghé qua ủng hộ ạ"
+SM258,1,2,1.0,e0_dummy_majority,instagram,spam,Tặng miễn phí khóa học tiếng Anh giao tiếp cho 50 bạn đăng ký sớm nhất tại <url>
+SM259,1,2,1.0,e0_dummy_majority,facebook,,@user @user tối nay 7h tập trung ở cổng trường nhé
+SM260,1,2,1.0,e0_dummy_majority,tiktok,,Dây sạc này dài 1m hay 2m vậy shop?
+SM261,1,2,1.0,e0_dummy_majority,tiktok,,"Đã nhận được hàng chiều nay, để dùng thử vài hôm rồi quay lại đánh giá chi tiết sau"
+SM262,1,2,1.0,e0_dummy_majority,facebook,,Chương trình khuyến mãi mua 1 tặng 1 áp dụng đến hết Chủ nhật tuần này
+SM263,1,2,1.0,e0_dummy_majority,youtube,,Ai đang xem video này vào năm 2026 giơ tay!
+SM264,1,2,1.0,e0_dummy_majority,youtube,code_mix,Phút 12:30 là cảnh quay bằng flycam trên đỉnh đèo Mã Pí Lèng
+SM265,1,2,1.0,e0_dummy_majority,instagram,code_mix,Shop check inbox tư vấn giúp mình mẫu giày chạy bộ nhé
+SM266,1,2,1.0,e0_dummy_majority,facebook,,Một số hình ảnh hậu trường của đoàn làm phim trong ngày bấm máy đầu tiên
+SM267,1,2,1.0,e0_dummy_majority,tiktok,,"Cách làm: trộn đều bột mì với trứng và sữa tươi, sau đó ủ trong 30 phút"
+SM268,1,2,1.0,e0_dummy_majority,facebook,,Lượng mưa đo được sáng nay tại trạm Láng là 45mm
+SM269,1,2,1.0,e0_dummy_majority,facebook,,Bên mình có xuất hóa đơn đỏ VAT cho công ty không ạ?
+SM270,1,2,1.0,e0_dummy_majority,youtube,code_mix,Cấu hình tối thiểu để chơi tựa game này là RAM 16GB và card GTX 1660
+SM271,2,2,1.0,e0_dummy_majority,tiktok,,"Hàng xịn giá tốt, sẽ giới thiệu cho cả phòng cùng mua ủng hộ shop!"
+SM272,2,2,1.0,e0_dummy_majority,youtube,,"Nghe câu hát mà bồi hồi xúc động, kỷ niệm tuổi thơ ùa về đẹp quá ❤️"
+SM273,2,2,1.0,e0_dummy_majority,facebook,,Thích cách nói chuyện duyên dáng và thông minh của chị <name> cực kỳ luôn
+SM274,2,2,1.0,e0_dummy_majority,tiktok,,"Đặt giao hỏa tốc 30 phút là có mặt, cứu đói đêm khuya quá tuyệt vời!"
+SM275,2,2,1.0,e0_dummy_majority,instagram,,"Bố cục ảnh hài hòa, ánh sáng đẹp, mẫu diễn cũng rất có thần thái 👍"
+SM276,0,2,1.0,e0_dummy_majority,youtube,,"Phí cả 2 tiếng đồng hồ ngồi xem, kết thúc lãng xẹt không thể chấp nhận được"
+SM277,0,2,1.0,e0_dummy_majority,facebook,teencode,"Tránh xa cái tiệm sửa xe ở ngã tư này ra nhé mn, chuyên chặt chém và luộc đồ!"
+SM278,0,2,1.0,e0_dummy_majority,tiktok,,"Hàng giả hàng nhái trắng trợn, quét mã vạch không ra thông tin gì cả 😡"
+SM279,0,2,1.0,e0_dummy_majority,facebook,,"Nhân viên mặt nặng mày nhẹ như khách đi xin ăn không bằng, quá tệ!"
+SM280,0,2,1.0,e0_dummy_majority,tiktok,teencode,"Sách dịch cẩu thả, câu cú lủng củng như dùng Google Dịch vậy, đọc ức chế vl"

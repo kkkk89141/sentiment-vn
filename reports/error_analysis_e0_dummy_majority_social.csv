@@ -1,0 +1,186 @@
+id,source,text_raw,true_name,pred_name,confidence,flags
+SM059,facebook,"Ko đc như quảng cáo, thất vọng thật sự",negative,positive,1.0,teencode
+SM060,tiktok,"Hàng dởm vl, mặc đúng 1 lần đã bung chỉ tưa lưa",negative,positive,1.0,teencode
+SM061,facebook,"Treoo đầu dê bán thịt chó à, đặt màu đen giao màu hồng??",negative,positive,1.0,
+SM062,tiktok,"Phí tiền, mua về vứt xó chứ không xài được gì hết",negative,positive,1.0,
+SM063,facebook,"Thái độ nhân viên lồi lõm cực kỳ, hỏi không thèm trả lời khách",negative,positive,1.0,
+SM064,tiktok,"do nhu hach, khuyên thật lòng mn đừng nên mua kẻo tiền mất tật mang",negative,positive,1.0,no_diacritics|teencode
+SM065,youtube,"Nội dung nhảm nhí, câu view rẻ tiền, tốn 10 phút cuộc đời",negative,positive,1.0,code_mix
+SM066,youtube,"Hát live chán ốm, toàn thở với chênh phô mà cũng đòi làm ca sĩ",negative,positive,1.0,code_mix
+SM067,tiktok,"Giao hàng lâu vcl, ngâm đơn cả tuần trời ko chịu gửi",negative,positive,1.0,teencode
+SM068,facebook,"Đồ ăn nguội ngắt, mặn chát như đổ cả gói muối vào vậy",negative,positive,1.0,
+SM069,instagram,Lừa đảo trắng trợn! Nhận tiền xong block khách luôn,negative,positive,1.0,code_mix
+SM070,facebook,Quảng cáo cho cố vô rồi làm ăn như cái quần què,negative,positive,1.0,
+SM071,youtube,"Ứng dụng lỗi tùm lum, cứ vào đến phần thanh toán là văng ra",negative,positive,1.0,
+SM072,tiktok,"Vải mỏng dính như tờ giấy, nhìn xuyên thấu luôn mà bán 300k",negative,positive,1.0,
+SM073,facebook,"Tẩy chay nhãn hàng này đi mn ơi, coi thường khách hàng quá đáng",negative,positive,1.0,teencode
+SM074,facebook,"lam an bat tin qua, hen giao truoc 12h ma 5h chieu moi toi",negative,positive,1.0,no_diacritics
+SM075,youtube,"Diễn xuất đơ như cây cơ, thoại thì như trả bài",negative,positive,1.0,
+SM076,instagram,"Bực mình thật sự, nhắn tin khiếu nại từ hôm qua tới giờ chỉ xem không rep",negative,positive,1.0,teencode|code_mix
+SM077,tiktok,"Mùi hương nồng nặc mùi hóa chất, xịt vào đau hết cả đầu",negative,positive,1.0,
+SM078,youtube,"Pin tụt nhanh hơn tụt quần, mới sạc đầy dùng 1 tiếng còn 20%",negative,positive,1.0,
+SM079,facebook,"Thất vọng toàn tập, không có lần thứ 2 quay lại quán này",negative,positive,1.0,
+SM080,tiktok,"Đóng gói sơ sài, không có xốp chống sốc, bể nát bét cả hộp phấn",negative,positive,1.0,
+SM081,youtube,"Càng ngày càng làm nội dung rác, mất chất hồi xưa rồi",negative,positive,1.0,
+SM082,youtube,"Ko hay một chút nào, kịch bản rời rạc vô lý đùng đùng",negative,positive,1.0,teencode
+SM083,facebook,"Tệ hại từ khâu bảo vệ đến khâu thu ngân, né gấp!",negative,positive,1.0,
+SM084,tiktok,"Mua trúng hàng cận date, còn đúng 1 tuần nữa là hết hạn sử dụng 😡",negative,positive,1.0,code_mix
+SM085,youtube,Giọng đọc AI nghe vô hồn và khó chịu kinh khủng,negative,positive,1.0,
+SM086,facebook,"Bẩn kinh hoàng, trong bát bún còn nguyên con ruồi mà quán chỉ cười trừ",negative,positive,1.0,
+SM087,tiktok,"Đúng là đồ rẻ tiền, tiền nào của nấy thôi chán chẳng buồn nói",negative,positive,1.0,
+SM088,instagram,"Cạch mặt shop này tới già, làm ăn thiếu chuyên nghiệp",negative,positive,1.0,
+SM089,tiktok,"Sách in lậu hay sao mà chữ mờ tịt, giấy thì đen sì",negative,positive,1.0,
+SM090,facebook,Trải nghiệm tồi tệ nhất trong các chuyến du lịch từ trước tới nay,negative,positive,1.0,
+SM091,youtube,"Thằng <name> nói chuyện mất dạy vô học thật sự, nghe mà ngứa tai",negative,positive,1.0,
+SM092,facebook,"Cả một lũ ăn hại, làm việc tắc trách gây hậu quả nghiêm trọng",negative,positive,1.0,
+SM093,tiktok,"Nhìn mặt con <name> hãm tài vl, suốt ngày lên mạng khóc lóc kể khổ",negative,positive,1.0,teencode
+SM094,facebook,Sao trên đời lại có kiểu người vô duyên thúi như vậy nhỉ?,negative,positive,1.0,rhetorical_question
+SM095,youtube,Sao dở vậy trời? Đạo diễn nghĩ gì mà duyệt cái kịch bản này?,negative,positive,1.0,rhetorical_question
+SM096,tiktok,Ủa bán hàng kiểu gì kỳ cục vậy má? Khách hỏi đàng hoàng mà chửi khách?,negative,positive,1.0,rhetorical_question
+SM097,facebook,Làm ăn thế này mà cũng đòi tồn tại trên thị trường được à?,negative,positive,1.0,rhetorical_question
+SM098,instagram,Mắt mũi để đi đâu mà giao nhầm cả size lẫn màu thế hả shop?,negative,positive,1.0,rhetorical_question
+SM099,tiktok,"Giao hàng nhanh quá ha, đặt cho mùa đông năm nay mà mùa đông năm sau mới nhận được 🙃",negative,positive,1.0,sarcasm
+SM100,facebook,"Quán phục vụ tốt ghê, vào ngồi nửa tiếng chưa thấy ai mang cái menu ra 🤡",negative,positive,1.0,sarcasm
+SM101,youtube,"Giỏi lắm, thông minh lắm, phá banh hết cả cái máy của người ta rồi 👏🙃",negative,positive,1.0,sarcasm
+SM102,tiktok,"Hàng chất lượng cao thật sự, mới cắm điện 5 giây đã nổ cái đùng 🤡",negative,positive,1.0,sarcasm
+SM103,youtube,"Hay quá ha, lấy nhạc của người khác không xin phép rồi nhận vơ là sáng tác của mình",negative,positive,1.0,sarcasm
+SM104,facebook,"Chăm sóc khách hàng đỉnh ghê, khách báo lỗi cái là chặn số luôn 🙃",negative,positive,1.0,sarcasm
+SM105,tiktok,"Áo form đẹp lắm nhưng mặc vào nóng như cái lò bát quái, ngứa điên người",negative,positive,1.0,mixed
+SM106,youtube,"Phim kỹ xảo thì hoành tráng đấy nhưng nội dung rỗng tuếch, xem phí cả tiền vé",negative,positive,1.0,mixed
+SM107,facebook,Nhân viên tư vấn lúc mua thì ngọt xớt mà lúc bảo hành thì thái độ lấc cấc không chịu được,negative,positive,1.0,mixed
+SM108,facebook,"Giao diện web nhìn bắt mắt tuy nhiên tốc độ load chậm rì, toàn báo lỗi hệ thống",negative,positive,1.0,mixed|code_mix
+SM109,instagram,"Màu sắc giống hình nhưng chất vải cực kỳ tệ, giặt 1 lần đã xù lông hết cả",negative,positive,1.0,mixed
+SM110,facebook,"Đọc tin mà đau lòng quá, thương các em nhỏ vùng lũ thật sự 😢",negative,positive,1.0,sympathy
+SM112,tiktok,Nhìn cảnh cụ già ngồi co ro dưới mưa bán từng mớ rau mà xót xa rơi nước mắt,negative,positive,1.0,sympathy
+SM113,youtube,"Thương bé quá, mới từng tuổi này đã phải chịu nhiều đau đớn vì bệnh tật 😔",negative,positive,1.0,sympathy
+SM114,instagram,Buồn thật sự khi nghe tin thần tượng một thời của mình qua đời,negative,positive,1.0,sympathy
+SM115,facebook,😡😤👎,negative,positive,1.0,emoji_only
+SM116,tiktok,🤮🤮👎👎,negative,positive,1.0,emoji_only
+SM117,instagram,😤😡💢,negative,positive,1.0,emoji_only
+SM118,facebook,Giá bao nhiêu vậy ad?,neutral,positive,1.0,
+SM119,tiktok,Shop có ship COD về tỉnh Bình Dương không ạ?,neutral,positive,1.0,code_mix
+SM120,instagram,Mẫu này còn size XL cho người 75kg ko shop?,neutral,positive,1.0,teencode|code_mix
+SM121,facebook,Cho mình xin địa chỉ cụ thể của chi nhánh quận 3 với,neutral,positive,1.0,
+SM122,youtube,Bài hát ở phút thứ 03:45 tên là gì vậy mọi người?,neutral,positive,1.0,
+SM123,tiktok,Chiều cao 1m60 nặng 48kg thì mặc size S hay M vừa ạ?,neutral,positive,1.0,code_mix
+SM124,facebook,Quán mở cửa từ mấy giờ đến mấy giờ thế nhỉ?,neutral,positive,1.0,
+SM125,youtube,Sản phẩm này dùng được cho phụ nữ đang mang thai không bác sĩ?,neutral,positive,1.0,
+SM126,instagram,Khi nào thì có hàng đợt mới về tiếp vậy ad ơi?,neutral,positive,1.0,
+SM127,youtube,Có ai biết cách chuyển ngôn ngữ sang tiếng Việt trong phần cài đặt không chỉ mình với,neutral,positive,1.0,
+SM128,facebook,ib gia si nha shop,neutral,positive,1.0,no_diacritics|teencode
+SM129,tiktok,Cái này bảo hành trong bao lâu và điều kiện bảo hành thế nào?,neutral,positive,1.0,
+SM130,facebook,Phim này chiếu ở rạp từ ngày nào vậy các bác?,neutral,positive,1.0,
+SM131,youtube,Bàn phím trong video là mã gì thế anh <name>?,neutral,positive,1.0,
+SM132,tiktok,Shop ở Hà Nội hay TP.HCM vậy?,neutral,positive,1.0,
+SM133,instagram,"Link sản phẩm ở đâu vậy ạ, mình tìm trong bio không thấy",neutral,positive,1.0,code_mix
+SM134,tiktok,Hạn sử dụng của lô hàng này là đến tháng mấy năm 2027?,neutral,positive,1.0,
+SM135,facebook,"Mình đã nhắn tin vào fanpage rồi, check tin nhắn chờ giúp mình nhé",neutral,positive,1.0,code_mix
+SM136,tiktok,Đơn hàng mã #88392 của mình đang vận chuyển tới đâu rồi shop?,neutral,positive,1.0,
+SM137,facebook,Sự kiện ngày mai bắt đầu lúc 8h sáng tại hội trường A nhé mọi người,neutral,positive,1.0,
+SM138,youtube,"Trong hộp sản phẩm bao gồm 1 thân máy, 1 cáp sạc Type-C và sách hướng dẫn sử dụng",neutral,positive,1.0,
+SM139,youtube,Tập 5 sẽ được phát sóng vào lúc 20h tối thứ Sáu tuần này trên kênh YouTube chính thức,neutral,positive,1.0,
+SM140,facebook,@user @user xem lịch học tuần sau ở thông báo này nè,neutral,positive,1.0,
+SM141,facebook,@user vào đọc hướng dẫn đăng ký tín chỉ đi mày,neutral,positive,1.0,
+SM142,instagram,@user cái áo hôm trước mày tìm phải mẫu này không?,neutral,positive,1.0,
+SM143,tiktok,Lưu lại để lúc nào rảnh lấy ra làm theo công thức,neutral,positive,1.0,
+SM144,facebook,"Chấm cái để đỡ trôi bài, tối về đọc tiếp",neutral,positive,1.0,
+SM145,youtube,Đã xem hết video lúc 2h sáng,neutral,positive,1.0,
+SM146,youtube,Điểm danh những người đang đọc bình luận khi đang nghe nhạc,neutral,positive,1.0,
+SM147,tiktok,Mình dùng loại màu xanh lá được 2 tháng rồi,neutral,positive,1.0,
+SM148,facebook,Nay đi ngang qua thấy quán đang sửa chữa mặt tiền,neutral,positive,1.0,
+SM149,youtube,"Cũng bình thường, không quá xuất sắc nhưng cũng không đến nỗi tệ",neutral,positive,1.0,
+SM150,tiktok,"Món này vị ăn tạm được, giống mấy quán bình dân khác thôi",neutral,positive,1.0,
+SM151,facebook,"Thiết kế đẹp mắt, sang trọng, còn độ bền thì vừa mới mua nên chưa biết thế nào",neutral,positive,1.0,mixed
+SM152,tiktok,"Giá cả thì rẻ thật đấy, cơ mà tiền ship về tỉnh lại cao ngang tiền hàng",neutral,positive,1.0,mixed
+SM153,youtube,"Nhạc phim hay, cảnh quay đẹp, mỗi tội nhịp phim hơi chậm",neutral,positive,1.0,mixed
+SM154,youtube,"Ưu điểm là pin trâu, màn hình sáng; nhược điểm là máy hơi nặng và sạc chậm",neutral,positive,1.0,mixed
+SM155,facebook,"Nhận làm bằng đại học, chứng chỉ ngoại ngữ toàn quốc, liên hệ Zalo <phone>",neutral,positive,1.0,spam
+SM156,facebook,"Tuyển cộng tác viên gõ văn bản tại nhà, thu nhập 300k/ngày, chi tiết tại <url>",neutral,positive,1.0,spam
+SM157,tiktok,"Ai muốn tăng tương tác, kéo follow thật tự nhiên thì ghé trang cá nhân mình nhé",neutral,positive,1.0,spam|code_mix
+SM158,youtube,"Bán căn hộ chung cư 2 phòng ngủ chính chủ khu vực Cầu Giấy, LH <phone>",neutral,positive,1.0,spam
+SM159,facebook,"Cho vay tiêu dùng giải ngân trong 15 phút chỉ cần CCCD, liên hệ <url>",neutral,positive,1.0,spam
+SM160,instagram,"Chuyên sỉ lẻ quần áo Quảng Châu tận gốc không qua trung gian, kết bạn <phone>",neutral,positive,1.0,spam
+SM161,facebook,"Cần pass lại 2 vé concert hạng GA giá gốc do bận việc đột xuất, ib mình",neutral,positive,1.0,code_mix
+SM162,tiktok,Video này quay ở Đà Lạt đoạn dốc Nhà Bò đúng không mọi người?,neutral,positive,1.0,
+SM163,facebook,Theo thông tin trên báo thì dự án này sẽ hoàn thành vào quý 4 năm sau,neutral,positive,1.0,
+SM164,tiktok,Mình cao 1m72 mặc quần này dài tới mắt cá chân nhé các bạn,neutral,positive,1.0,
+SM165,youtube,Tập trước kết thúc ở đoạn nhân vật chính mở cánh cửa bí mật,neutral,positive,1.0,
+SM166,facebook,"Hôm nay thời tiết Hà Nội 24 độ C, trời nhiều mây không mưa",neutral,positive,1.0,
+SM167,youtube,"Phiên bản 256GB hiện đang có 3 màu là Đen, Trắng và Xanh Titan",neutral,positive,1.0,
+SM168,instagram,"Shop mình nghỉ lễ từ 30/4 đến hết ngày 2/5, ngày 3/5 hoạt động lại bình thường",neutral,positive,1.0,
+SM169,tiktok,"Để nấu món này cần chuẩn bị 500g thịt ba chỉ, 3 củ hành tím và nước mắm",neutral,positive,1.0,
+SM170,tiktok,cho hoi cai nay co dung duoc cho iphone 13 khong,neutral,positive,1.0,no_diacritics
+SM171,facebook,Có ship nội thành Hà Nội trong ngày hôm nay không shop?,neutral,positive,1.0,
+SM172,youtube,Bạn nào có file PDF tài liệu trong video cho mình xin với ạ,neutral,positive,1.0,
+SM173,facebook,Bình luận này chỉ mang tính chất lấy tương tác,neutral,positive,1.0,
+SM174,tiktok,Ai xem TikTok quá 180 phút mỗi ngày điểm danh,neutral,positive,1.0,
+SM175,youtube,Phần 2 bao giờ mới ra mắt vậy tác giả ơi?,neutral,positive,1.0,
+SM176,instagram,Mình đặt hàng từ tối thứ Bảy thì khoảng thứ mấy nhận được?,neutral,positive,1.0,
+SM177,facebook,Thanh toán qua thẻ tín dụng có được trả góp 0% không ad?,neutral,positive,1.0,
+SM178,youtube,Dòng máy này sản xuất năm 2024 tại nhà máy Bắc Ninh,neutral,positive,1.0,
+SM179,facebook,Cho mình đặt 2 suất cơm sườn không hành giao tới số 10 Đại Cồ Việt nhé,neutral,positive,1.0,
+SM180,facebook,Lịch thi cuối kỳ đã được cập nhật trên cổng thông tin sinh viên rồi nha @user,neutral,positive,1.0,
+SM211,youtube,"Nói chuyện nghe chối tỉ thật sự, kiến thức thì rỗng mà cứ thích dạy đời",negative,positive,1.0,
+SM212,facebook,"Mua cái nồi chiên không dầu về dùng đúng 2 lần thì cháy nguồn, bảo hành thì hẹn lên hẹn xuống",negative,positive,1.0,
+SM213,tiktok,"Đồ ăn vừa đắt vừa ít, đĩa mì xào 80k lèo tèo được 3 miếng thịt bò mỏng dính",negative,positive,1.0,
+SM214,youtube,"Nhạc nhẽo gì nghe như đấm vào tai, autotune méo cả giọng",negative,positive,1.0,code_mix
+SM215,tiktok,"Shop làm ăn bố láo, gửi hàng rách nát xong đổ thừa cho bên vận chuyển",negative,positive,1.0,
+SM216,youtube,"Tốn công tải game về chơi thử mà toàn quảng cáo với hút máu, xóa luôn sau 5 phút",negative,positive,1.0,code_mix
+SM217,instagram,"Kem trộn trá hình chứ dưỡng trắng cái gì, bôi vào nổi mụn bọc khắp mặt 😭😡",negative,positive,1.0,
+SM218,facebook,"Thất vọng thực sự, thần tượng bao năm mà lại có hành xử thiếu văn hóa như vậy",negative,positive,1.0,
+SM219,facebook,"Web sập liên tục từ sáng tới giờ, làm trễ hết cả công việc của người ta!",negative,positive,1.0,code_mix
+SM220,tiktok,"Quần may lệch ống, đường chỉ thì thừa thãi nhăn nhúm, tệ hơn hàng chợ",negative,positive,1.0,
+SM221,tiktok,"chan cha buon noi, dat 3 mon giao thieu 1 mon ma nhan tin ko thay hoi am",negative,positive,1.0,no_diacritics|teencode
+SM222,facebook,"Mùi tanh nồng không tài nào nuốt nổi, phải bỏ nguyên cả tô",negative,positive,1.0,
+SM223,tiktok,Đã dặn đi dặn lại là không bỏ cay cho trẻ con ăn mà vẫn cho cả đống ớt vào!,negative,positive,1.0,
+SM224,youtube,"Phim dài dòng lê thê, tình tiết vô lý, ngồi trong rạp mà ngáp ngắn ngáp dài",negative,positive,1.0,
+SM225,instagram,"Giày đi đau chân kinh khủng, phần gót cứng ngắc làm trầy hết cả da",negative,positive,1.0,
+SM226,facebook,"Tuyệt vời quá cơ, sửa máy từ lợn lành thành lợn què luôn rồi 🙃👏",negative,positive,1.0,sarcasm
+SM227,tiktok,"Đóng gói kỹ ghê ha, quấn đúng 1 lớp nilon mỏng tanh cho hàng dễ vỡ 🤡",negative,positive,1.0,sarcasm
+SM228,instagram,"Tư vấn có tâm ghê, khách cao 1m50 nặng 42kg mà tư vấn mặc size XL rộng như cái bao tải 🙃",negative,positive,1.0,sarcasm|code_mix
+SM229,facebook,Ủa rồi tiền thuế của dân đóng vào để làm ra cái công trình sụt lún thế này hả?,negative,positive,1.0,rhetorical_question
+SM230,tiktok,Bán buôn kiểu chụp giật thế này thì ai dám quay lại mua lần 2 hả trời?,negative,positive,1.0,rhetorical_question
+SM231,youtube,Có cái lỗi đăng nhập đơn giản thế thôi mà mấy tháng trời dev không fix nổi à?,negative,positive,1.0,rhetorical_question|code_mix
+SM232,instagram,Quán trang trí rất đẹp và nhiều góc sống ảo nhưng đồ uống dở tệ và giá quá cắt cổ,negative,positive,1.0,mixed
+SM233,tiktok,Anh nhân viên giao hàng rất nhiệt tình dễ thương nhưng sản phẩm của shop thì chất lượng quá kém,negative,positive,1.0,mixed
+SM234,youtube,Khởi đầu phim khá hấp dẫn và kịch tính tuy nhiên cái kết lại đầu voi đuôi chuột gây ức chế,negative,positive,1.0,mixed
+SM235,tiktok,"Thương bà cụ quá, trời nắng 40 độ vẫn phải đẩy xe rác mưu sinh 😢",negative,positive,1.0,sympathy
+SM237,facebook,"Xót xa quá, vụ cháy làm thiệt hại bao nhiêu tài sản tích góp cả đời của người dân 😭",negative,positive,1.0,sympathy
+SM238,facebook,"Đồ tồi tệ, lũ vô lương tâm chuyên đi lừa gạt người già!",negative,positive,1.0,
+SM239,youtube,"Cút khỏi chương trình đi, nhìn thái độ kênh kiệu ngứa cả mắt!",negative,positive,1.0,
+SM240,tiktok,"Mất tiền mua bực vào người, đúng là rước họa vào thân",negative,positive,1.0,
+SM241,tiktok,Cái máy xay sinh tố ở góc bếp là của hãng nào vậy chị ơi?,neutral,positive,1.0,
+SM242,facebook,Từ sân bay Nội Bài về trung tâm phố cổ đi xe buýt số mấy tiện nhất ạ?,neutral,positive,1.0,
+SM243,facebook,Khóa học này học online qua Zoom hay học trực tiếp tại trung tâm vậy ad?,neutral,positive,1.0,code_mix
+SM244,instagram,Có bản màu trắng ngà cho dòng sản phẩm này không shop?,neutral,positive,1.0,
+SM245,youtube,Cho mình hỏi thủ tục đổi bằng lái xe hạng B2 online cần chuẩn bị những giấy tờ gì?,neutral,positive,1.0,code_mix
+SM246,tiktok,"Mình đặt nhầm địa chỉ nhận hàng, nhờ shop hủy đơn cũ để mình đặt lại đơn mới nhé",neutral,positive,1.0,
+SM247,youtube,Tổng hợp danh sách các đội lọt vào vòng chung kết giải đấu mùa xuân năm nay,neutral,positive,1.0,
+SM248,facebook,"@user nhớ mang theo áo mưa nhé, dự báo chiều nay có mưa dông đấy",neutral,positive,1.0,
+SM249,facebook,"Bài viết chỉ mang tính chất tham khảo, mọi người nên hỏi ý kiến chuyên gia trước khi áp dụng",neutral,positive,1.0,
+SM250,youtube,Video được ghi hình vào tháng 10 năm ngoái tại Hà Giang,neutral,positive,1.0,
+SM251,tiktok,"Mình thấy chất lượng cũng ở mức trung bình, đúng với tầm giá 150k thôi",neutral,positive,1.0,
+SM252,tiktok,"Chưa dùng thử nên chưa đánh giá được chất lượng, tạm thời cho 3 sao đã",neutral,positive,1.0,
+SM253,instagram,"Áo thì dày dặn ấm áp, còn quần đi kèm trong set thì hơi mỏng",neutral,positive,1.0,mixed|code_mix
+SM254,youtube,"Cốt truyện có điểm sáng tạo mới mẻ, mặt khác diễn xuất của dàn cast phụ còn hơi non",neutral,positive,1.0,mixed|code_mix
+SM255,facebook,"Nhận chạy quảng cáo Facebook, TikTok cam kết ra đơn, liên hệ ngay <phone>",neutral,positive,1.0,spam
+SM256,facebook,"Thanh lý tủ lạnh, máy giặt cũ giá sinh viên tại khu vực Bách Khoa, gọi <phone>",neutral,positive,1.0,spam
+SM257,youtube,"Kênh mình chuyên làm về tóm tắt phim kinh dị, mong mọi người ghé qua ủng hộ ạ",neutral,positive,1.0,spam
+SM258,instagram,Tặng miễn phí khóa học tiếng Anh giao tiếp cho 50 bạn đăng ký sớm nhất tại <url>,neutral,positive,1.0,spam
+SM259,facebook,@user @user tối nay 7h tập trung ở cổng trường nhé,neutral,positive,1.0,
+SM260,tiktok,Dây sạc này dài 1m hay 2m vậy shop?,neutral,positive,1.0,
+SM261,tiktok,"Đã nhận được hàng chiều nay, để dùng thử vài hôm rồi quay lại đánh giá chi tiết sau",neutral,positive,1.0,
+SM262,facebook,Chương trình khuyến mãi mua 1 tặng 1 áp dụng đến hết Chủ nhật tuần này,neutral,positive,1.0,
+SM263,youtube,Ai đang xem video này vào năm 2026 giơ tay!,neutral,positive,1.0,
+SM264,youtube,Phút 12:30 là cảnh quay bằng flycam trên đỉnh đèo Mã Pí Lèng,neutral,positive,1.0,code_mix
+SM265,instagram,Shop check inbox tư vấn giúp mình mẫu giày chạy bộ nhé,neutral,positive,1.0,code_mix
+SM266,facebook,Một số hình ảnh hậu trường của đoàn làm phim trong ngày bấm máy đầu tiên,neutral,positive,1.0,
+SM267,tiktok,"Cách làm: trộn đều bột mì với trứng và sữa tươi, sau đó ủ trong 30 phút",neutral,positive,1.0,
+SM268,facebook,Lượng mưa đo được sáng nay tại trạm Láng là 45mm,neutral,positive,1.0,
+SM269,facebook,Bên mình có xuất hóa đơn đỏ VAT cho công ty không ạ?,neutral,positive,1.0,
+SM270,youtube,Cấu hình tối thiểu để chơi tựa game này là RAM 16GB và card GTX 1660,neutral,positive,1.0,code_mix
+SM276,youtube,"Phí cả 2 tiếng đồng hồ ngồi xem, kết thúc lãng xẹt không thể chấp nhận được",negative,positive,1.0,
+SM277,facebook,"Tránh xa cái tiệm sửa xe ở ngã tư này ra nhé mn, chuyên chặt chém và luộc đồ!",negative,positive,1.0,teencode
+SM278,tiktok,"Hàng giả hàng nhái trắng trợn, quét mã vạch không ra thông tin gì cả 😡",negative,positive,1.0,
+SM279,facebook,"Nhân viên mặt nặng mày nhẹ như khách đi xin ăn không bằng, quá tệ!",negative,positive,1.0,
+SM280,tiktok,"Sách dịch cẩu thả, câu cú lủng củng như dùng Google Dịch vậy, đọc ức chế vl",negative,positive,1.0,teencode

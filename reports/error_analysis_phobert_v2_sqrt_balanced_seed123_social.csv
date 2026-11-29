@@ -1,0 +1,52 @@
+id,source,text_raw,true_name,pred_name,confidence,flags
+SM015,tiktok,"Mlem mlem, nhìn thôi đã thấy thèm rồi 😍",positive,negative,0.9926,teencode
+SM027,tiktok,u la troi sao ma de thuong du vay ne,positive,negative,0.987,no_diacritics|teencode
+SM054,youtube,Lúc đầu nghe không quen lắm mà nghe tới lần thứ 3 là nghiện luôn,positive,negative,0.7911,mixed
+SM056,instagram,😍❤️👏,positive,neutral,0.9771,emoji_only
+SM057,facebook,🥰🥰🥰👍👍,positive,neutral,0.9756,emoji_only
+SM058,tiktok,👏👏👏🔥,positive,neutral,0.9771,emoji_only
+SM084,tiktok,"Mua trúng hàng cận date, còn đúng 1 tuần nữa là hết hạn sử dụng 😡",negative,positive,0.9305,code_mix
+SM101,youtube,"Giỏi lắm, thông minh lắm, phá banh hết cả cái máy của người ta rồi 👏🙃",negative,positive,0.9972,sarcasm
+SM102,tiktok,"Hàng chất lượng cao thật sự, mới cắm điện 5 giây đã nổ cái đùng 🤡",negative,positive,0.5947,sarcasm
+SM104,facebook,"Chăm sóc khách hàng đỉnh ghê, khách báo lỗi cái là chặn số luôn 🙃",negative,positive,0.997,sarcasm
+SM115,facebook,😡😤👎,negative,neutral,0.9785,emoji_only
+SM116,tiktok,🤮🤮👎👎,negative,neutral,0.9771,emoji_only
+SM117,instagram,😤😡💢,negative,neutral,0.9785,emoji_only
+SM123,tiktok,Chiều cao 1m60 nặng 48kg thì mặc size S hay M vừa ạ?,neutral,negative,0.992,code_mix
+SM124,facebook,Quán mở cửa từ mấy giờ đến mấy giờ thế nhỉ?,neutral,negative,0.9932,
+SM126,instagram,Khi nào thì có hàng đợt mới về tiếp vậy ad ơi?,neutral,negative,0.9926,
+SM127,youtube,Có ai biết cách chuyển ngôn ngữ sang tiếng Việt trong phần cài đặt không chỉ mình với,neutral,negative,0.835,
+SM128,facebook,ib gia si nha shop,neutral,positive,0.9849,no_diacritics|teencode
+SM129,tiktok,Cái này bảo hành trong bao lâu và điều kiện bảo hành thế nào?,neutral,negative,0.9869,
+SM133,instagram,"Link sản phẩm ở đâu vậy ạ, mình tìm trong bio không thấy",neutral,negative,0.9932,code_mix
+SM136,tiktok,Đơn hàng mã #88392 của mình đang vận chuyển tới đâu rồi shop?,neutral,negative,0.9883,
+SM141,facebook,@user vào đọc hướng dẫn đăng ký tín chỉ đi mày,neutral,negative,0.9882,
+SM151,facebook,"Thiết kế đẹp mắt, sang trọng, còn độ bền thì vừa mới mua nên chưa biết thế nào",neutral,positive,0.9818,mixed
+SM152,tiktok,"Giá cả thì rẻ thật đấy, cơ mà tiền ship về tỉnh lại cao ngang tiền hàng",neutral,negative,0.96,mixed
+SM153,youtube,"Nhạc phim hay, cảnh quay đẹp, mỗi tội nhịp phim hơi chậm",neutral,positive,0.9972,mixed
+SM154,youtube,"Ưu điểm là pin trâu, màn hình sáng; nhược điểm là máy hơi nặng và sạc chậm",neutral,negative,0.8962,mixed
+SM157,tiktok,"Ai muốn tăng tương tác, kéo follow thật tự nhiên thì ghé trang cá nhân mình nhé",neutral,positive,0.8874,spam|code_mix
+SM160,instagram,"Chuyên sỉ lẻ quần áo Quảng Châu tận gốc không qua trung gian, kết bạn <phone>",neutral,positive,0.9883,spam
+SM161,facebook,"Cần pass lại 2 vé concert hạng GA giá gốc do bận việc đột xuất, ib mình",neutral,negative,0.9907,code_mix
+SM166,facebook,"Hôm nay thời tiết Hà Nội 24 độ C, trời nhiều mây không mưa",neutral,negative,0.9775,
+SM173,facebook,Bình luận này chỉ mang tính chất lấy tương tác,neutral,negative,0.8011,
+SM174,tiktok,Ai xem TikTok quá 180 phút mỗi ngày điểm danh,neutral,negative,0.9888,
+SM175,youtube,Phần 2 bao giờ mới ra mắt vậy tác giả ơi?,neutral,negative,0.9956,
+SM176,instagram,Mình đặt hàng từ tối thứ Bảy thì khoảng thứ mấy nhận được?,neutral,negative,0.9953,
+SM177,facebook,Thanh toán qua thẻ tín dụng có được trả góp 0% không ad?,neutral,negative,0.9565,
+SM203,youtube,Cốt truyện ban đầu hơi rối nhưng càng về cuối càng cuốn không rời mắt được,positive,negative,0.9669,mixed
+SM226,facebook,"Tuyệt vời quá cơ, sửa máy từ lợn lành thành lợn què luôn rồi 🙃👏",negative,positive,0.9938,sarcasm
+SM228,instagram,"Tư vấn có tâm ghê, khách cao 1m50 nặng 42kg mà tư vấn mặc size XL rộng như cái bao tải 🙃",negative,positive,0.9919,sarcasm|code_mix
+SM235,tiktok,"Thương bà cụ quá, trời nắng 40 độ vẫn phải đẩy xe rác mưu sinh 😢",negative,positive,0.6405,sympathy
+SM241,tiktok,Cái máy xay sinh tố ở góc bếp là của hãng nào vậy chị ơi?,neutral,negative,0.9051,
+SM242,facebook,Từ sân bay Nội Bài về trung tâm phố cổ đi xe buýt số mấy tiện nhất ạ?,neutral,negative,0.9883,
+SM243,facebook,Khóa học này học online qua Zoom hay học trực tiếp tại trung tâm vậy ad?,neutral,negative,0.9942,code_mix
+SM246,tiktok,"Mình đặt nhầm địa chỉ nhận hàng, nhờ shop hủy đơn cũ để mình đặt lại đơn mới nhé",neutral,negative,0.99,
+SM248,facebook,"@user nhớ mang theo áo mưa nhé, dự báo chiều nay có mưa dông đấy",neutral,negative,0.9935,
+SM249,facebook,"Bài viết chỉ mang tính chất tham khảo, mọi người nên hỏi ý kiến chuyên gia trước khi áp dụng",neutral,negative,0.9819,
+SM252,tiktok,"Chưa dùng thử nên chưa đánh giá được chất lượng, tạm thời cho 3 sao đã",neutral,negative,0.9878,
+SM253,instagram,"Áo thì dày dặn ấm áp, còn quần đi kèm trong set thì hơi mỏng",neutral,negative,0.9933,mixed|code_mix
+SM254,youtube,"Cốt truyện có điểm sáng tạo mới mẻ, mặt khác diễn xuất của dàn cast phụ còn hơi non",neutral,negative,0.9802,mixed|code_mix
+SM255,facebook,"Nhận chạy quảng cáo Facebook, TikTok cam kết ra đơn, liên hệ ngay <phone>",neutral,positive,0.9082,spam
+SM260,tiktok,Dây sạc này dài 1m hay 2m vậy shop?,neutral,negative,0.9795,
+SM265,instagram,Shop check inbox tư vấn giúp mình mẫu giày chạy bộ nhé,neutral,positive,0.4828,code_mix

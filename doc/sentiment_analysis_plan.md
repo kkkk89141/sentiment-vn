@@ -22,22 +22,24 @@
 
 ## 3. Roadmap theo sprint
 
+> **Cập nhật tiến độ (cuối W07):** W06 cơ bản hoàn thành; W07 đã có 3 baseline TF-IDF (`reports/baseline_validation.json`, LinearSVC dẫn đầu với val macro-F1 = `0.7716`, nhưng `F1-neutral` còn thấp `0.4463` và Naive Bayes `0.0000`), `src/inference.py`, `app.py` bản đơn, `data/social_test_pilot.csv` (310 mẫu: 280 labeled / 20 ambiguous / 10 excluded), và khung `src/evaluate.py`. Do máy local không có GPU rời, các thí nghiệm fine-tune PhoBERT từ W09 trở đi sẽ chạy trên **Google Colab / Kaggle GPU** và xuất artifact/prediction theo hợp đồng chung để không phụ thuộc nhau.
+
 | Sprint | Thành viên A — Data / Baseline / Web | Thành viên B — PhoBERT / Evaluation / Error | Deliverables & điều kiện nghiệm thu |
 |---|---|---|---|
-| **W06 (1 tuần)** | Khởi tạo Git, môi trường, schema dữ liệu; tải UIT-VSFC, EDA, kiểm tra nhãn và trùng lặp; thiết kế cấu trúc Streamlit | Viết annotation guideline và test cases tiếng lóng; nghiên cứu PhoBERT tokenizer & GPU; thiết kế protocol đánh giá | Repo chạy được, Data Card v1, bảng phân bố nhãn, ≥20 ví dụ khó, metric protocol đã chốt |
-| **W07–W08 (2 tuần) — GIỮA KỲ** | Làm preprocessing v1; chạy NB/LR/LinearSVM + TF-IDF; GridSearch trên dev; Streamlit input đơn; lưu baseline artifact | Tạo bộ test social media thí điểm (đề xuất 150–300 bình luận có quyền dùng, hai người gán nhãn); đánh giá baseline theo lớp; smoke-test PhoBERT với một batch | Báo cáo W08: bảng baseline, macro-F1, confusion matrix, demo sơ bộ chạy offline, lỗi chính, kế hoạch tiếp |
-| **W09–W10 (2 tuần)** | Thử word-vs-character n-gram, từ điển teencode, emoji, so sánh preprocessing ablation; viết inference API chung | Fine-tune PhoBERT-base lần 1 trên train, chọn checkpoint bằng dev macro-F1; ghi seed, epoch, lr, batch, GPU; phân tích lỗi neutral | Baseline cải tiến, PhoBERT checkpoint v1 (hoặc documented fallback), cùng một schema prediction |
-| **W11–W12 (2 tuần)** | Nâng Streamlit: chọn model, nhập CSV, bảng tải kết quả; benchmark p50/p95; cache model | Tune PhoBERT có giới hạn (2–4 cấu hình); thử class weights / sampling chỉ trên train; đánh giá theo source, slang, negation, emoji, sarcasm | Báo cáo thực nghiệm có ablation, tập social holdout, latency và lỗi có ví dụ ẩn danh |
-| **W13–W14 (2 tuần)** | Test integration/robustness, README hướng dẫn setup, fallback CPU, bảo mật dữ liệu demo; chuẩn bị live demo | Đóng băng model và test cuối, confusion matrix & F1 từng lớp, confidence calibration nếu thời gian cho phép, limitations, biểu đồ | Release candidate có thể chạy từ đầu đến cuối; bảng kết quả tái lập và phân tích lỗi hoàn chỉnh |
-| **W15 (1 tuần) — CUỐI KỲ** | Hoàn thiện UI, demo script, đóng gói artifacts, kiểm thử máy trình chiếu | Hoàn thiện báo cáo, kết quả so sánh, đóng góp kỹ thuật, trả lời câu hỏi về metric/overfit/leakage | Tag `v1.0`, slide/báo cáo, demo dự phòng, checklist QA hoàn thành |
+| **W06 (1 tuần)** ✅ | Khởi tạo Git, môi trường, schema dữ liệu; tải UIT-VSFC, EDA, kiểm tra nhãn và trùng lặp; thiết kế cấu trúc Streamlit | Viết annotation guideline (`doc/annotation_guidlines.md`) và 32 test cases khó (`data/hard_cases.csv`); thiết kế protocol đánh giá (`doc/evaluation_protocol.md`) | Repo chạy được, bảng phân bố nhãn, 32 ví dụ khó, metric protocol đã chốt *(cần chốt chính thức các mục mở và chạy smoke-test PhoBERT ở đầu W08)* |
+| **W07–W08 (2 tuần) — GIỮA KỲ** 🔄 | Làm preprocessing v1 ✅; chạy NB/LR/LinearSVC + TF-IDF ✅; bổ sung E0 Dummy + GridSearch trên dev; sửa label/cache Streamlit (`st.cache_resource`); lưu baseline artifact | Hoàn thiện `data/social_test_pilot.csv` ✅; nâng cấp `src/evaluate.py` đủ chuẩn protocol (CLI, bootstrap 95% CI, `paired_bootstrap_diff`, cảnh báo cỡ mẫu); đánh giá baseline thật trên val & `data/hard_cases.csv`; smoke-test PhoBERT (`phobert-base-v2` + word segmentation) 1 batch trên Colab/CPU | Báo cáo W08: bảng baseline + E0 Dummy, macro-F1 [95% CI], confusion matrix, phân tích lỗi thật (hết dữ liệu giả lập), demo sơ bộ chạy offline, kế hoạch tiếp |
+| **W09–W10 (2 tuần)** | Thử word-vs-character n-gram, từ điển teencode, emoji, so sánh preprocessing ablation; xuất `reports/preds_*.csv` theo chuẩn; mở rộng `inference.py` hỗ trợ chọn model | Xây `src/train_phobert.py` (+ notebook Colab/Kaggle tái lập) với word segmentation (`pyvi`/`vncorenlp`); fine-tune `vinai/phobert-base-v2` v1 trên UIT-VSFC train, chọn checkpoint theo dev macro-F1; ghi config/seed/GPU; phân tích lỗi lớp `neutral`; đóng gói module predictor độc lập đúng giao ước `predict(text)` | Baseline cải tiến, PhoBERT checkpoint v1 (hoặc documented fallback), file `preds_phobert_val.csv`, phân tích lỗi neutral chi tiết |
+| **W11–W12 (2 tuần)** | Nâng Streamlit: chọn model (Baseline/PhoBERT), nhập CSV, bảng tải kết quả; benchmark latency p50/p95 trên máy demo; cache model | Tune PhoBERT có giới hạn (2–4 cấu hình): weighted Cross-Entropy / Focal Loss (chỉ tính trên train) để cứu `F1-neutral`, ablation có/không tách từ, chạy 2–3 seed (42, 123, 2024) cho cấu hình tốt nhất; đo latency CPU & thử calibration (temperature scaling) nếu kịp | Báo cáo thực nghiệm có ablation, bảng so sánh PhoBERT vs Baseline trên validation kèm `paired_bootstrap_diff`, phân tích lỗi theo `flags`/`source` |
+| **W13–W14 (2 tuần)** | Test integration/robustness (`tests/`), README hướng dẫn setup, fallback CPU, bảo mật dữ liệu demo; tích hợp PhoBERT predictor của B; chuẩn bị live demo | Đóng băng model và chạy đánh giá **1 lần cuối** trên `UIT-VSFC test` và `social_test_pilot.csv` (báo riêng tập `ambiguous` 20 mẫu); confusion matrix & F1 từng lớp, kiểm định bootstrap, limitations, biểu đồ báo cáo | Release candidate chạy end-to-end; bảng kết quả tái lập (in-domain và out-of-domain tách riêng) và phân tích lỗi hoàn chỉnh |
+| **W15 (1 tuần) — CUỐI KỲ** | Hoàn thiện UI, demo script, đóng gói artifacts, kiểm thử máy trình chiếu | Hoàn thiện báo cáo, kết quả so sánh, đóng góp kỹ thuật, chuẩn bị bộ câu hỏi phản biện về metric/overfit/leakage/domain shift | Tag `v1.0`, slide/báo cáo, demo dự phòng, checklist QA hoàn thành |
 | **W16–W18 (bảo vệ)** | Demo trực tiếp + kiến trúc + reproducibility | Phương pháp ML + đánh giá + error analysis | Q&A tập dượt: giải thích 3 lớp, dữ liệu khác miền, false positive/false negative, latency |
 
 ### Các mốc kiểm soát và thời gian dự phòng
-- Cuối **W06**: khóa định nghĩa nhãn và lựa chọn nguồn dữ liệu.
-- Cuối **W07**: cả hai dùng chung `predict(text) -> {label, confidence, model_name}`; A không phụ thuộc PhoBERT để dựng demo.
-- **W08**: không dùng test để chọn baseline tốt nhất; giữ demo chạy bằng LR/SVM kể cả khi GPU lỗi.
-- Cuối **W10**: nếu không fine-tune được PhoBERT, B dùng contextual embeddings cố định + Logistic Regression hoặc checkpoint sentiment có giấy phép phù hợp, trình bày như phương án thay thế (không gọi là fine-tuned model).
-- Đầu **W14**: đóng băng dataset/test, kết thúc các thí nghiệm lớn.
+- Cuối **W06** ✅: khóa định nghĩa nhãn và lựa chọn nguồn dữ liệu.
+- Cuối **W07** ✅: khóa giao ước `predict(text) -> {label, confidence, model_name}` và định dạng `reports/preds_<model>_<split>.csv`; A và B làm việc song song không chặn nhau.
+- **W08**: không dùng `UIT-VSFC test` để chọn baseline tốt nhất; đánh giá giữa kỳ dùng `validation` (+ `hard_cases.csv` định tính); giữ demo chạy bằng LR/SVM kể cả khi GPU lỗi.
+- Cuối **W10**: nếu hết quota GPU hoặc không fine-tune được `phobert-base-v2` đủ cấu hình, B dùng frozen PhoBERT embeddings + Logistic Regression (hoặc checkpoint sentiment có giấy phép phù hợp) và trình bày rõ là phương án thay thế (không gọi là fine-tuned model).
+- Đầu **W14**: đóng băng dataset/test, kết thúc toàn bộ tuning; chỉ chạy `UIT-VSFC test` và `social_test_pilot.csv` một lần cuối cho từng mô hình chốt.
 
 ## 4. Phân công và cơ chế làm việc
 
@@ -82,13 +84,13 @@
 
 ## 7. Thí nghiệm tối thiểu cần có
 
-1. **E0:** Majority-class dummy classifier (sanity check).
-2. **E1–E3:** TF-IDF word n-gram (1,2) + MultinomialNB / LogisticRegression / LinearSVC.
-3. **E4:** TF-IDF char n-gram (3,5), có/không normalization slang (ablation).
-4. **E5:** PhoBERT-base fine-tuned 3-class; chọn checkpoint bằng validation macro-F1.
-5. **Evaluation:** macro-F1, weighted-F1, accuracy, per-class precision/recall/F1, confusion matrix, latency; chạy trên một test chuẩn và social holdout, không so sánh số từ test khác nhau như trực tiếp tương đương.
+1. **E0:** Majority-class dummy classifier (sanity check — làm mốc sàn).
+2. **E1–E3:** TF-IDF word n-gram (1,2) + MultinomialNB / LogisticRegression / LinearSVC *(đã chạy v1 trên UIT-VSFC validation)*.
+3. **E4:** TF-IDF char n-gram (3,5), có/không normalization slang (ablation của A).
+4. **E5:** `vinai/phobert-base-v2` fine-tuned 3-class trên UIT-VSFC train (có tách từ tiếng Việt), chọn checkpoint bằng validation macro-F1; chạy ablation có/không tách từ và Standard CE vs Weighted CE (tính trọng số chỉ trên train) để cải thiện `F1-neutral`; chạy 2–3 seed cho cấu hình tốt nhất.
+5. **Evaluation:** macro-F1 kèm **95% bootstrap CI**, weighted-F1, accuracy, per-class precision/recall/F1, confusion matrix, `paired_bootstrap_diff` giữa các mô hình, latency p50/p95; chạy trên `UIT-VSFC test` và `social_test_pilot.csv` (tách riêng 2 bảng in-domain vs out-of-domain, báo riêng nhóm `ambiguous`).
 
-**Ngưỡng hoàn thành (engineering gates, không phải lời hứa về model):** 100% inference outputs thuộc ba nhãn; 0 lỗi ứng dụng trên bộ 20 test inputs; có bảng kết quả 3 baselines; có script reproduce; demo chạy bằng CPU khi không có GPU; mỗi kết luận cải tiến kèm chênh lệch metric và kích thước mẫu.
+**Ngưỡng hoàn thành (engineering gates, không phải lời hứa về model):** 100% inference outputs thuộc ba nhãn; 0 lỗi ứng dụng trên bộ 20 test inputs; có bảng kết quả E0 + 3 baselines; có script reproduce; demo chạy bằng CPU khi không có GPU; mỗi kết luận cải tiến kèm chênh lệch metric (và 95% CI) cùng kích thước mẫu.
 
 ## 8. Cấu trúc thư mục đề xuất
 
@@ -96,19 +98,23 @@
 sentiment-vn/
 ├── README.md
 ├── requirements.txt
-├── configs/
+├── configs/              # cấu hình thí nghiệm (baseline, phobert)
+├── doc/                  # kế hoạch, guideline, evaluation protocol, hard_cases, EDA
 ├── data/                 # raw/private không đẩy lên git
-├── notebooks/            # EDA và các thử nghiệm
+├── notebooks/            # notebook huấn luyện PhoBERT (Colab/Kaggle) & phân tích
 ├── src/
 │   ├── preprocessing.py
 │   ├── train_baseline.py
 │   ├── train_phobert.py
 │   ├── evaluate.py
-│   └── inference.py
-├── artifacts/            # trọng số/model theo đúng quyền phân phối
+│   ├── error_analysis.py
+│   ├── load_social_test.py
+│   ├── inference.py
+│   └── phobert_inference.py   # module độc lập đúng giao ước predict(text)
+├── artifacts/            # trọng số/model theo đúng quyền phân phối (gitignored)
 ├── reports/
 │   ├── figures/
-│   └── error_analysis.csv
+│   └── preds_*.csv / error_analysis_*.csv / metrics_*.json
 ├── tests/
 └── app.py
 ```

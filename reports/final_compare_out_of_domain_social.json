@@ -1,0 +1,384 @@
+{
+  "model_name": "phobert_v2_sqrt_balanced_seed123",
+  "pred_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_phobert_v2_sqrt_balanced_seed123_social.csv",
+  "overall": {
+    "n": 280,
+    "accuracy": 0.8178571428571428,
+    "macro_f1": 0.8134121527554671,
+    "weighted_f1": 0.8140314023186862,
+    "f1_negative": 0.8,
+    "f1_neutral": 0.7468354430379747,
+    "f1_positive": 0.8934010152284264,
+    "per_class_support": {
+      "negative": 92,
+      "neutral": 93,
+      "positive": 95
+    },
+    "confusion_matrix": [
+      [
+        82,
+        3,
+        7
+      ],
+      [
+        27,
+        59,
+        7
+      ],
+      [
+        4,
+        3,
+        88
+      ]
+    ],
+    "warnings": [],
+    "detailed_report": {
+      "negative": {
+        "precision": 0.7256637168141593,
+        "recall": 0.8913043478260869,
+        "f1-score": 0.8,
+        "support": 92.0
+      },
+      "neutral": {
+        "precision": 0.9076923076923077,
+        "recall": 0.6344086021505376,
+        "f1-score": 0.7468354430379747,
+        "support": 93.0
+      },
+      "positive": {
+        "precision": 0.8627450980392157,
+        "recall": 0.9263157894736842,
+        "f1-score": 0.8934010152284264,
+        "support": 95.0
+      },
+      "accuracy": 0.8178571428571428,
+      "macro avg": {
+        "precision": 0.8320337075152276,
+        "recall": 0.8173429131501028,
+        "f1-score": 0.8134121527554671,
+        "support": 280.0
+      },
+      "weighted avg": {
+        "precision": 0.8326329674143312,
+        "recall": 0.8178571428571428,
+        "f1-score": 0.8140314023186862,
+        "support": 280.0
+      }
+    },
+    "macro_f1_ci": {
+      "point": 0.8134121527554671,
+      "ci_low": 0.7694657406175783,
+      "ci_high": 0.8561889593428246,
+      "n_boot": 1000,
+      "seed": 42
+    }
+  },
+  "by_source": {
+    "facebook": {
+      "n": 94,
+      "accuracy": 0.8191489361702128,
+      "macro_f1": 0.816354084838963,
+      "weighted_f1": 0.8129705963463755,
+      "f1_negative": 0.8059701492537313,
+      "f1_neutral": 0.7368421052631579,
+      "f1_positive": 0.90625,
+      "per_class_support": {
+        "negative": 30,
+        "neutral": 34,
+        "positive": 30
+      },
+      "confusion_matrix": [
+        [
+          27,
+          1,
+          2
+        ],
+        [
+          10,
+          21,
+          3
+        ],
+        [
+          0,
+          1,
+          29
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.7297297297297297,
+          "recall": 0.9,
+          "f1-score": 0.8059701492537313,
+          "support": 30.0
+        },
+        "neutral": {
+          "precision": 0.9130434782608695,
+          "recall": 0.6176470588235294,
+          "f1-score": 0.7368421052631579,
+          "support": 34.0
+        },
+        "positive": {
+          "precision": 0.8529411764705882,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.90625,
+          "support": 30.0
+        },
+        "accuracy": 0.8191489361702128,
+        "macro avg": {
+          "precision": 0.8319047948203958,
+          "recall": 0.8281045751633987,
+          "f1-score": 0.816354084838963,
+          "support": 94.0
+        },
+        "weighted avg": {
+          "precision": 0.8353575047540328,
+          "recall": 0.8191489361702128,
+          "f1-score": 0.8129705963463755,
+          "support": 94.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.816354084838963,
+        "ci_low": 0.729337199019715,
+        "ci_high": 0.8880674939467311,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    },
+    "instagram": {
+      "n": 38,
+      "accuracy": 0.7631578947368421,
+      "macro_f1": 0.7293028322440088,
+      "weighted_f1": 0.7494410044719642,
+      "f1_negative": 0.75,
+      "f1_neutral": 0.5555555555555556,
+      "f1_positive": 0.8823529411764706,
+      "per_class_support": {
+        "negative": 11,
+        "neutral": 11,
+        "positive": 16
+      },
+      "confusion_matrix": [
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          0,
+          1,
+          15
+        ]
+      ],
+      "warnings": [
+        "[source=instagram] Lớp 'negative' có ít mẫu (support=11 < 20); CI rất rộng.",
+        "[source=instagram] Lớp 'neutral' có ít mẫu (support=11 < 20); CI rất rộng.",
+        "[source=instagram] Lớp 'positive' có ít mẫu (support=16 < 20); CI rất rộng."
+      ],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.6923076923076923,
+          "recall": 0.8181818181818182,
+          "f1-score": 0.75,
+          "support": 11.0
+        },
+        "neutral": {
+          "precision": 0.7142857142857143,
+          "recall": 0.45454545454545453,
+          "f1-score": 0.5555555555555556,
+          "support": 11.0
+        },
+        "positive": {
+          "precision": 0.8333333333333334,
+          "recall": 0.9375,
+          "f1-score": 0.8823529411764706,
+          "support": 16.0
+        },
+        "accuracy": 0.7631578947368421,
+        "macro avg": {
+          "precision": 0.7466422466422467,
+          "recall": 0.7367424242424242,
+          "f1-score": 0.7293028322440088,
+          "support": 38.0
+        },
+        "weighted avg": {
+          "precision": 0.7580489685752844,
+          "recall": 0.7631578947368421,
+          "f1-score": 0.7494410044719642,
+          "support": 38.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.7293028322440088,
+        "ci_low": 0.5770501599849426,
+        "ci_high": 0.8715729611869317,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    },
+    "tiktok": {
+      "n": 77,
+      "accuracy": 0.7792207792207793,
+      "macro_f1": 0.7720621311952582,
+      "weighted_f1": 0.7741969073238424,
+      "f1_negative": 0.7692307692307693,
+      "f1_neutral": 0.6842105263157895,
+      "f1_positive": 0.8627450980392157,
+      "per_class_support": {
+        "negative": 29,
+        "neutral": 23,
+        "positive": 25
+      },
+      "confusion_matrix": [
+        [
+          25,
+          1,
+          3
+        ],
+        [
+          9,
+          13,
+          1
+        ],
+        [
+          2,
+          1,
+          22
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.6944444444444444,
+          "recall": 0.8620689655172413,
+          "f1-score": 0.7692307692307693,
+          "support": 29.0
+        },
+        "neutral": {
+          "precision": 0.8666666666666667,
+          "recall": 0.5652173913043478,
+          "f1-score": 0.6842105263157895,
+          "support": 23.0
+        },
+        "positive": {
+          "precision": 0.8461538461538461,
+          "recall": 0.88,
+          "f1-score": 0.8627450980392157,
+          "support": 25.0
+        },
+        "accuracy": 0.7792207792207793,
+        "macro avg": {
+          "precision": 0.8024216524216524,
+          "recall": 0.769095452273863,
+          "f1-score": 0.7720621311952582,
+          "support": 77.0
+        },
+        "weighted avg": {
+          "precision": 0.7951437451437452,
+          "recall": 0.7792207792207793,
+          "f1-score": 0.7741969073238424,
+          "support": 77.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.7720621311952582,
+        "ci_low": 0.6692167995758938,
+        "ci_high": 0.8553172033960684,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    },
+    "youtube": {
+      "n": 71,
+      "accuracy": 0.8873239436619719,
+      "macro_f1": 0.8875661375661376,
+      "weighted_f1": 0.8884417616811983,
+      "f1_negative": 0.8571428571428571,
+      "f1_neutral": 0.8888888888888888,
+      "f1_positive": 0.9166666666666666,
+      "per_class_support": {
+        "negative": 22,
+        "neutral": 25,
+        "positive": 24
+      },
+      "confusion_matrix": [
+        [
+          21,
+          0,
+          1
+        ],
+        [
+          4,
+          20,
+          1
+        ],
+        [
+          2,
+          0,
+          22
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.7777777777777778,
+          "recall": 0.9545454545454546,
+          "f1-score": 0.8571428571428571,
+          "support": 22.0
+        },
+        "neutral": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 25.0
+        },
+        "positive": {
+          "precision": 0.9166666666666666,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9166666666666666,
+          "support": 24.0
+        },
+        "accuracy": 0.8873239436619719,
+        "macro avg": {
+          "precision": 0.898148148148148,
+          "recall": 0.8904040404040404,
+          "f1-score": 0.8875661375661376,
+          "support": 71.0
+        },
+        "weighted avg": {
+          "precision": 0.9029733959311425,
+          "recall": 0.8873239436619719,
+          "f1-score": 0.8884417616811983,
+          "support": 71.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.8875661375661376,
+        "ci_low": 0.8116788915137972,
+        "ci_high": 0.9555663509422908,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    }
+  },
+  "paired_comparison": {
+    "baseline_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_svm_tfidf_word12_social.csv",
+    "candidate_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_phobert_v2_sqrt_balanced_seed123_social.csv",
+    "n": 280,
+    "macro_f1_a": 0.3751082251082251,
+    "macro_f1_b": 0.8134121527554671,
+    "diff_b_minus_a": 0.43830392764724196,
+    "ci_low": 0.37203270212065037,
+    "ci_high": 0.5050041008348652,
+    "p_value": 0.0,
+    "significant_95": true,
+    "n_boot": 1000,
+    "seed": 42
+  }
+}

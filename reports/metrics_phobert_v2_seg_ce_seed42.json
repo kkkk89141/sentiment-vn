@@ -1,0 +1,150 @@
+{
+  "config": {
+    "run_name": "phobert_v2_seg_ce_seed42",
+    "model_name_or_path": "vinai/phobert-base-v2",
+    "max_length": 128,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "learning_rate": 2e-05,
+    "epochs": 5,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "use_word_segment": true,
+    "class_weight": "standard",
+    "early_stopping_patience": 2,
+    "seed": 42
+  },
+  "gpu_name": "Tesla T4",
+  "git_commit": "d56a7c36",
+  "train_seconds": 536.2,
+  "best_epoch": 5,
+  "best_val_macro_f1": 0.8629299231793285,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3787,
+      "val_loss": 0.2101,
+      "val_macro_f1": 0.8338,
+      "val_f1_negative": 0.9574,
+      "val_f1_neutral": 0.5812,
+      "val_f1_positive": 0.9629,
+      "val_accuracy": 0.9463
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1903,
+      "val_loss": 0.2064,
+      "val_macro_f1": 0.8556,
+      "val_f1_negative": 0.9603,
+      "val_f1_neutral": 0.6393,
+      "val_f1_positive": 0.9671,
+      "val_accuracy": 0.9514
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1358,
+      "val_loss": 0.2166,
+      "val_macro_f1": 0.8531,
+      "val_f1_negative": 0.9579,
+      "val_f1_neutral": 0.6357,
+      "val_f1_positive": 0.9659,
+      "val_accuracy": 0.9488
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1034,
+      "val_loss": 0.2299,
+      "val_macro_f1": 0.8581,
+      "val_f1_negative": 0.9591,
+      "val_f1_neutral": 0.6519,
+      "val_f1_positive": 0.9634,
+      "val_accuracy": 0.9482
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0767,
+      "val_loss": 0.2386,
+      "val_macro_f1": 0.8629,
+      "val_f1_negative": 0.9613,
+      "val_f1_neutral": 0.6615,
+      "val_f1_positive": 0.9659,
+      "val_accuracy": 0.9514
+    }
+  ],
+  "splits": {
+    "val": {
+      "n": 1583,
+      "accuracy": 0.9513581806696146,
+      "macro_f1": 0.8629299231793285,
+      "weighted_f1": 0.9498387140996191,
+      "f1_negative": 0.9613492621222769,
+      "f1_neutral": 0.6615384615384615,
+      "f1_positive": 0.9659020458772474,
+      "per_class_support": {
+        "negative": 705,
+        "neutral": 73,
+        "positive": 805
+      },
+      "confusion_matrix": [
+        [
+          684,
+          8,
+          13
+        ],
+        [
+          14,
+          43,
+          16
+        ],
+        [
+          20,
+          6,
+          779
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.9526462395543176,
+          "recall": 0.9702127659574468,
+          "f1-score": 0.9613492621222769,
+          "support": 705.0
+        },
+        "neutral": {
+          "precision": 0.7543859649122807,
+          "recall": 0.589041095890411,
+          "f1-score": 0.6615384615384615,
+          "support": 73.0
+        },
+        "positive": {
+          "precision": 0.9641089108910891,
+          "recall": 0.9677018633540373,
+          "f1-score": 0.9659020458772474,
+          "support": 805.0
+        },
+        "accuracy": 0.9513581806696146,
+        "macro avg": {
+          "precision": 0.8903803717858958,
+          "recall": 0.8423185750672983,
+          "f1-score": 0.8629299231793285,
+          "support": 1583.0
+        },
+        "weighted avg": {
+          "precision": 0.9493325632291328,
+          "recall": 0.9513581806696146,
+          "f1-score": 0.9498387140996191,
+          "support": 1583.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.8629299231793285,
+        "ci_low": 0.828260141853096,
+        "ci_high": 0.8949979269640299,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    }
+  },
+  "latency_cpu": null
+}

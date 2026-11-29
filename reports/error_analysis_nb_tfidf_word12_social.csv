@@ -1,0 +1,171 @@
+id,source,text_raw,true_name,pred_name,confidence,flags
+SM002,tiktok,"Đỉnh của chóp luôn shop ơi, 10 điểm ko có nhưng",positive,negative,0.605,teencode
+SM004,tiktok,"Giao hàng siêu nhanh, mới đặt hôm qua nay đã nhận đc rồi",positive,negative,0.9096,teencode
+SM006,facebook,"san pham tot lam nha mn, nen mua",positive,negative,0.5046,no_diacritics|teencode
+SM007,youtube,"Xịn sò con bò, đáng đồng tiền bát gạo thật sự",positive,negative,0.6012,
+SM009,youtube,"Nhạc cuốn vcl, nghe đi nghe lại từ sáng tới giờ ko chán",positive,negative,0.7347,teencode
+SM010,facebook,"Chúc mừng gia đình <name> nhé, nhìn bé cưng quá đi mất ❤️",positive,negative,0.5987,
+SM011,facebook,"Tuyet voi qua ad oi, ung ho shop dai dai",positive,negative,0.644,no_diacritics
+SM012,instagram,"Mê cái vibe của quán này thực sự, nhạc chill mà đồ uống cũng ổn áp",positive,negative,0.8023,code_mix
+SM013,tiktok,"Món này ăn cũng không tệ, nước chấm pha vừa miệng phết",positive,negative,0.8285,
+SM014,youtube,"Giọng hát live đỉnh dữ thần, nuốt đĩa luôn rồi 👏",positive,negative,0.524,
+SM015,tiktok,"Mlem mlem, nhìn thôi đã thấy thèm rồi 😍",positive,negative,0.7267,teencode
+SM017,tiktok,Lần đầu mua hàng trên tiktok mà ưng cái bụng ghê,positive,negative,0.6344,
+SM018,instagram,"Chất vải mát, form chuẩn, nói chung là ưng nha",positive,negative,0.6332,code_mix
+SM019,youtube,"Cốt truyện cuốn kinh khủng, diễn viên đóng đạt nữa",positive,negative,0.5324,
+SM022,tiktok,Không ngờ giá rẻ vậy mà chất lượng ngon lành cành đào,positive,negative,0.7624,
+SM023,youtube,100 điểm cho sự tinh tế của chương trình!,positive,negative,0.6945,
+SM024,facebook,"Gét gô, cuối cùng cũng săn được deal hời rồi AE ơi",positive,negative,0.8987,teencode|code_mix
+SM025,youtube,Phải công nhận bản remake này nghe bắt tai hơn bản gốc nhiều,positive,negative,0.8749,code_mix
+SM026,instagram,"Màu son lên môi xinh dã man, ko bị khô môi chút nào",positive,negative,0.7417,teencode
+SM027,tiktok,u la troi sao ma de thuong du vay ne,positive,negative,0.606,no_diacritics|teencode
+SM029,facebook,"Hết nước chấm luôn anh em ạ, quá đã!",positive,negative,0.6785,
+SM030,youtube,"Pin trâu bò thật sự, dùng cả ngày onl liên tục vẫn còn 30%",positive,negative,0.9544,teencode
+SM033,facebook,"May quá săn đc chiếc vé cuối cùng, vui muốn khóc luôn",positive,negative,0.5407,teencode
+SM035,youtube,"Không phải dạng vừa đâu, kỹ năng xử lý tình huống quá mượt",positive,negative,0.7594,
+SM036,instagram,"Thiết kế sang xịn mịn, cầm chắc tay cực kỳ",positive,negative,0.708,
+SM037,facebook,Cảm giác được về nhà ăn cơm mẹ nấu thật sự bình yên ❤️,positive,negative,0.7544,
+SM039,instagram,"Hàng auth chuẩn nha mn, check code ra liền, yên tâm mua sắm",positive,negative,0.595,teencode|code_mix
+SM040,facebook,Quá tự hào Việt Nam ơi! 🇻🇳👏,positive,negative,0.8607,
+SM041,youtube,"Góc quay nghệ thuật thật sự, màu phim nhìn mê chữ ê kéo dài",positive,negative,0.8521,
+SM043,tiktok,Nhìn cách bạn ấy nâng niu thú cưng là biết người ấm áp rồi,positive,negative,0.7772,
+SM044,instagram,"Kem chống nắng kiềm dầu tốt, nâng tone tự nhiên, rất đáng thử",positive,negative,0.7233,code_mix
+SM045,facebook,"do an ngon, gia ca hop ly, se gioi thieu cho ban be",positive,negative,0.754,no_diacritics
+SM047,tiktok,"Mới dùng thử 1 tuần mà da mịn hẳn ra, ưng quá chừng",positive,negative,0.7852,
+SM049,youtube,"Bản cập nhật mới mượt hơn hẳn, fix hết lỗi giật lag rồi",positive,negative,0.7821,code_mix
+SM051,tiktok,Chờ đợi hơi lâu một xíu nhưng nhận được hàng ưng ý cực kỳ,positive,negative,0.8941,mixed
+SM052,facebook,Giá hơi chát so với sinh viên nhưng chất lượng thì đỉnh khỏi bàn,positive,negative,0.9291,mixed
+SM053,tiktok,Hộp bên ngoài hơi móp do vận chuyển nhưng may mà đồ bên trong vẫn đẹp xuất sắc,positive,negative,0.7159,mixed
+SM054,youtube,Lúc đầu nghe không quen lắm mà nghe tới lần thứ 3 là nghiện luôn,positive,negative,0.9156,mixed
+SM055,facebook,Quán hơi đông và ồn nhưng bù lại nhân viên phục vụ rất chu đáo và đồ ăn ngon,positive,negative,0.6343,mixed
+SM063,facebook,"Thái độ nhân viên lồi lõm cực kỳ, hỏi không thèm trả lời khách",negative,positive,0.5541,
+SM092,facebook,"Cả một lũ ăn hại, làm việc tắc trách gây hậu quả nghiêm trọng",negative,positive,0.502,
+SM111,facebook,"Xin chia buồn cùng gia đình anh <name>, mong anh yên nghỉ nơi chín suối 🙏😭",positive,negative,0.8391,sympathy
+SM115,facebook,😡😤👎,negative,positive,0.4939,emoji_only
+SM116,tiktok,🤮🤮👎👎,negative,positive,0.4939,emoji_only
+SM117,instagram,😤😡💢,negative,positive,0.4939,emoji_only
+SM118,facebook,Giá bao nhiêu vậy ad?,neutral,negative,0.8146,
+SM119,tiktok,Shop có ship COD về tỉnh Bình Dương không ạ?,neutral,negative,0.7187,code_mix
+SM120,instagram,Mẫu này còn size XL cho người 75kg ko shop?,neutral,negative,0.7308,teencode|code_mix
+SM121,facebook,Cho mình xin địa chỉ cụ thể của chi nhánh quận 3 với,neutral,negative,0.5718,
+SM122,youtube,Bài hát ở phút thứ 03:45 tên là gì vậy mọi người?,neutral,negative,0.7404,
+SM123,tiktok,Chiều cao 1m60 nặng 48kg thì mặc size S hay M vừa ạ?,neutral,negative,0.6303,code_mix
+SM124,facebook,Quán mở cửa từ mấy giờ đến mấy giờ thế nhỉ?,neutral,negative,0.7591,
+SM125,youtube,Sản phẩm này dùng được cho phụ nữ đang mang thai không bác sĩ?,neutral,negative,0.8082,
+SM126,instagram,Khi nào thì có hàng đợt mới về tiếp vậy ad ơi?,neutral,negative,0.8749,
+SM127,youtube,Có ai biết cách chuyển ngôn ngữ sang tiếng Việt trong phần cài đặt không chỉ mình với,neutral,negative,0.9237,
+SM128,facebook,ib gia si nha shop,neutral,negative,0.554,no_diacritics|teencode
+SM129,tiktok,Cái này bảo hành trong bao lâu và điều kiện bảo hành thế nào?,neutral,negative,0.8196,
+SM130,facebook,Phim này chiếu ở rạp từ ngày nào vậy các bác?,neutral,negative,0.8585,
+SM131,youtube,Bàn phím trong video là mã gì thế anh <name>?,neutral,negative,0.8214,
+SM132,tiktok,Shop ở Hà Nội hay TP.HCM vậy?,neutral,negative,0.5855,
+SM133,instagram,"Link sản phẩm ở đâu vậy ạ, mình tìm trong bio không thấy",neutral,negative,0.8794,code_mix
+SM134,tiktok,Hạn sử dụng của lô hàng này là đến tháng mấy năm 2027?,neutral,negative,0.8717,
+SM135,facebook,"Mình đã nhắn tin vào fanpage rồi, check tin nhắn chờ giúp mình nhé",neutral,negative,0.6596,code_mix
+SM136,tiktok,Đơn hàng mã #88392 của mình đang vận chuyển tới đâu rồi shop?,neutral,negative,0.829,
+SM137,facebook,Sự kiện ngày mai bắt đầu lúc 8h sáng tại hội trường A nhé mọi người,neutral,negative,0.8387,
+SM138,youtube,"Trong hộp sản phẩm bao gồm 1 thân máy, 1 cáp sạc Type-C và sách hướng dẫn sử dụng",neutral,negative,0.6862,
+SM139,youtube,Tập 5 sẽ được phát sóng vào lúc 20h tối thứ Sáu tuần này trên kênh YouTube chính thức,neutral,negative,0.8452,
+SM140,facebook,@user @user xem lịch học tuần sau ở thông báo này nè,neutral,negative,0.9437,
+SM141,facebook,@user vào đọc hướng dẫn đăng ký tín chỉ đi mày,neutral,negative,0.8535,
+SM142,instagram,@user cái áo hôm trước mày tìm phải mẫu này không?,neutral,negative,0.9088,
+SM143,tiktok,Lưu lại để lúc nào rảnh lấy ra làm theo công thức,neutral,negative,0.8353,
+SM144,facebook,"Chấm cái để đỡ trôi bài, tối về đọc tiếp",neutral,negative,0.603,
+SM145,youtube,Đã xem hết video lúc 2h sáng,neutral,negative,0.7997,
+SM146,youtube,Điểm danh những người đang đọc bình luận khi đang nghe nhạc,neutral,negative,0.902,
+SM147,tiktok,Mình dùng loại màu xanh lá được 2 tháng rồi,neutral,negative,0.8518,
+SM148,facebook,Nay đi ngang qua thấy quán đang sửa chữa mặt tiền,neutral,negative,0.93,
+SM149,youtube,"Cũng bình thường, không quá xuất sắc nhưng cũng không đến nỗi tệ",neutral,negative,0.8606,
+SM150,tiktok,"Món này vị ăn tạm được, giống mấy quán bình dân khác thôi",neutral,negative,0.7827,
+SM151,facebook,"Thiết kế đẹp mắt, sang trọng, còn độ bền thì vừa mới mua nên chưa biết thế nào",neutral,negative,0.9148,mixed
+SM152,tiktok,"Giá cả thì rẻ thật đấy, cơ mà tiền ship về tỉnh lại cao ngang tiền hàng",neutral,negative,0.8334,mixed
+SM153,youtube,"Nhạc phim hay, cảnh quay đẹp, mỗi tội nhịp phim hơi chậm",neutral,negative,0.6722,mixed
+SM154,youtube,"Ưu điểm là pin trâu, màn hình sáng; nhược điểm là máy hơi nặng và sạc chậm",neutral,negative,0.9229,mixed
+SM155,facebook,"Nhận làm bằng đại học, chứng chỉ ngoại ngữ toàn quốc, liên hệ Zalo <phone>",neutral,negative,0.836,spam
+SM156,facebook,"Tuyển cộng tác viên gõ văn bản tại nhà, thu nhập 300k/ngày, chi tiết tại <url>",neutral,negative,0.6939,spam
+SM157,tiktok,"Ai muốn tăng tương tác, kéo follow thật tự nhiên thì ghé trang cá nhân mình nhé",neutral,negative,0.9526,spam|code_mix
+SM158,youtube,"Bán căn hộ chung cư 2 phòng ngủ chính chủ khu vực Cầu Giấy, LH <phone>",neutral,negative,0.8662,spam
+SM159,facebook,"Cho vay tiêu dùng giải ngân trong 15 phút chỉ cần CCCD, liên hệ <url>",neutral,negative,0.9039,spam
+SM160,instagram,"Chuyên sỉ lẻ quần áo Quảng Châu tận gốc không qua trung gian, kết bạn <phone>",neutral,negative,0.6094,spam
+SM161,facebook,"Cần pass lại 2 vé concert hạng GA giá gốc do bận việc đột xuất, ib mình",neutral,negative,0.9334,code_mix
+SM162,tiktok,Video này quay ở Đà Lạt đoạn dốc Nhà Bò đúng không mọi người?,neutral,negative,0.6572,
+SM163,facebook,Theo thông tin trên báo thì dự án này sẽ hoàn thành vào quý 4 năm sau,neutral,negative,0.9061,
+SM164,tiktok,Mình cao 1m72 mặc quần này dài tới mắt cá chân nhé các bạn,neutral,negative,0.8,
+SM165,youtube,Tập trước kết thúc ở đoạn nhân vật chính mở cánh cửa bí mật,neutral,negative,0.9196,
+SM166,facebook,"Hôm nay thời tiết Hà Nội 24 độ C, trời nhiều mây không mưa",neutral,negative,0.8208,
+SM167,youtube,"Phiên bản 256GB hiện đang có 3 màu là Đen, Trắng và Xanh Titan",neutral,negative,0.8233,
+SM168,instagram,"Shop mình nghỉ lễ từ 30/4 đến hết ngày 2/5, ngày 3/5 hoạt động lại bình thường",neutral,negative,0.9155,
+SM169,tiktok,"Để nấu món này cần chuẩn bị 500g thịt ba chỉ, 3 củ hành tím và nước mắm",neutral,negative,0.8509,
+SM170,tiktok,cho hoi cai nay co dung duoc cho iphone 13 khong,neutral,negative,0.6129,no_diacritics
+SM171,facebook,Có ship nội thành Hà Nội trong ngày hôm nay không shop?,neutral,negative,0.8582,
+SM172,youtube,Bạn nào có file PDF tài liệu trong video cho mình xin với ạ,neutral,negative,0.7772,
+SM173,facebook,Bình luận này chỉ mang tính chất lấy tương tác,neutral,negative,0.7414,
+SM174,tiktok,Ai xem TikTok quá 180 phút mỗi ngày điểm danh,neutral,negative,0.9424,
+SM175,youtube,Phần 2 bao giờ mới ra mắt vậy tác giả ơi?,neutral,negative,0.7217,
+SM176,instagram,Mình đặt hàng từ tối thứ Bảy thì khoảng thứ mấy nhận được?,neutral,negative,0.904,
+SM177,facebook,Thanh toán qua thẻ tín dụng có được trả góp 0% không ad?,neutral,negative,0.8132,
+SM178,youtube,Dòng máy này sản xuất năm 2024 tại nhà máy Bắc Ninh,neutral,negative,0.92,
+SM179,facebook,Cho mình đặt 2 suất cơm sườn không hành giao tới số 10 Đại Cồ Việt nhé,neutral,negative,0.8614,
+SM180,facebook,Lịch thi cuối kỳ đã được cập nhật trên cổng thông tin sinh viên rồi nha @user,neutral,negative,0.9593,
+SM182,tiktok,"Shop đóng hàng kỹ dã man, tháo 3 lớp chống sốc mới tới hộp hàng, ưng!",positive,negative,0.6632,
+SM183,youtube,Nghe bài này xong tự nhiên thấy yêu đời hẳn lên ❤️,positive,negative,0.7863,
+SM184,instagram,"Áo mặc lên tôn dáng cực kỳ, che khuyết điểm bắp tay tốt lắm nha",positive,negative,0.6705,
+SM185,facebook,"Thầy giảng nhiệt huyết thực sự, học 3 tiếng mà không thấy mệt chút nào",positive,negative,0.5979,
+SM186,tiktok,"Ngon nhức cái nách luôn mn ơi, nhất định phải thử món sườn nướng nhé!",positive,negative,0.6437,teencode
+SM187,facebook,"Chúc shop buôn may bán đắt, hàng chất lượng thế này chắc chắn sẽ ủng hộ dài lâu",positive,negative,0.7558,
+SM188,instagram,"Đẹp không góc chết luôn á trời, visual đỉnh của chóp 😍",positive,negative,0.5279,code_mix|teencode
+SM190,youtube,"Mượt như Sunsilk luôn anh em ơi, cài xong chạy vù vù",positive,negative,0.8202,
+SM191,tiktok,"Hàng chuẩn chỉnh, giống hình 100%, không bị lệch màu tí nào",positive,negative,0.9185,
+SM194,tiktok,Mua đợt sale còn có 99k mà nhận cái túi xịn xò bất ngờ luôn,positive,negative,0.7179,code_mix
+SM195,youtube,"Giọng <name> ngọt như mía lùi, nghe êm tai gì đâu á",positive,negative,0.7728,
+SM197,youtube,"cam on ad da chia se kien thuc bo ich, chuc kenh ngay cang phat trien",positive,negative,0.5358,no_diacritics
+SM198,facebook,"Đồ uống pha vừa vặn, không bị ngọt gắt, trân châu dai mềm ngon lắm",positive,negative,0.7888,
+SM199,tiktok,Lần thứ 5 mua của shop rồi và chưa bao giờ làm mình thất vọng ❤️,positive,negative,0.8953,
+SM200,facebook,"Quá xuất sắc, xứng đáng giải nhất cuộc thi năm nay!",positive,negative,0.6984,
+SM201,youtube,"Không tốn công chờ đợi suốt 2 tháng trời, siêu phẩm thực sự!",positive,negative,0.8244,
+SM202,facebook,Hôm qua hơi mệt tính không đi mà đi rồi mới thấy concert cháy hết mình luôn 🔥,positive,negative,0.8526,mixed|code_mix
+SM203,youtube,Cốt truyện ban đầu hơi rối nhưng càng về cuối càng cuốn không rời mắt được,positive,negative,0.8471,mixed
+SM204,tiktok,"Bàn phím gõ hơi ồn một chút nhưng cảm giác gõ cực kỳ sướng tay, rất đáng tiền",positive,negative,0.8619,mixed
+SM205,instagram,Đường vào homestay hơi khó tìm nhưng cảnh sắc và không khí ở đây thì tuyệt vời,positive,negative,0.7206,mixed|code_mix
+SM206,tiktok,"Cứ tưởng hàng giá rẻ thì chất lượng kém, ai dè nhận về đẹp mê ly luôn",positive,negative,0.8462,
+SM207,facebook,Ban đầu cũng bán tín bán nghi mà dùng thử xong là mê tít luôn nha,positive,negative,0.7877,
+SM208,tiktok,"Thích cái cách shop xử lý sự cố, gửi bù hàng mới ngay lập tức mà ko tính thêm phí",positive,negative,0.85,teencode
+SM209,youtube,Một bộ phim chữa lành tâm hồn cực kỳ hiệu quả sau chuỗi ngày làm việc căng thẳng,positive,negative,0.502,
+SM226,facebook,"Tuyệt vời quá cơ, sửa máy từ lợn lành thành lợn què luôn rồi 🙃👏",negative,positive,0.6953,sarcasm
+SM227,tiktok,"Đóng gói kỹ ghê ha, quấn đúng 1 lớp nilon mỏng tanh cho hàng dễ vỡ 🤡",negative,positive,0.6513,sarcasm
+SM228,instagram,"Tư vấn có tâm ghê, khách cao 1m50 nặng 42kg mà tư vấn mặc size XL rộng như cái bao tải 🙃",negative,positive,0.5382,sarcasm|code_mix
+SM233,tiktok,Anh nhân viên giao hàng rất nhiệt tình dễ thương nhưng sản phẩm của shop thì chất lượng quá kém,negative,positive,0.6771,mixed
+SM236,facebook,"Đọc tâm sự của bạn mà mình cũng thấy nghẹn ngào theo, cố gắng vượt qua giai đoạn khó khăn này nhé 😔",positive,negative,0.8119,sympathy
+SM241,tiktok,Cái máy xay sinh tố ở góc bếp là của hãng nào vậy chị ơi?,neutral,negative,0.8104,
+SM242,facebook,Từ sân bay Nội Bài về trung tâm phố cổ đi xe buýt số mấy tiện nhất ạ?,neutral,negative,0.8559,
+SM243,facebook,Khóa học này học online qua Zoom hay học trực tiếp tại trung tâm vậy ad?,neutral,negative,0.7702,code_mix
+SM244,instagram,Có bản màu trắng ngà cho dòng sản phẩm này không shop?,neutral,negative,0.8572,
+SM245,youtube,Cho mình hỏi thủ tục đổi bằng lái xe hạng B2 online cần chuẩn bị những giấy tờ gì?,neutral,negative,0.8831,code_mix
+SM246,tiktok,"Mình đặt nhầm địa chỉ nhận hàng, nhờ shop hủy đơn cũ để mình đặt lại đơn mới nhé",neutral,negative,0.8393,
+SM247,youtube,Tổng hợp danh sách các đội lọt vào vòng chung kết giải đấu mùa xuân năm nay,neutral,negative,0.8374,
+SM248,facebook,"@user nhớ mang theo áo mưa nhé, dự báo chiều nay có mưa dông đấy",neutral,negative,0.716,
+SM249,facebook,"Bài viết chỉ mang tính chất tham khảo, mọi người nên hỏi ý kiến chuyên gia trước khi áp dụng",neutral,negative,0.7315,
+SM250,youtube,Video được ghi hình vào tháng 10 năm ngoái tại Hà Giang,neutral,negative,0.8231,
+SM251,tiktok,"Mình thấy chất lượng cũng ở mức trung bình, đúng với tầm giá 150k thôi",neutral,negative,0.8261,
+SM252,tiktok,"Chưa dùng thử nên chưa đánh giá được chất lượng, tạm thời cho 3 sao đã",neutral,negative,0.9263,
+SM253,instagram,"Áo thì dày dặn ấm áp, còn quần đi kèm trong set thì hơi mỏng",neutral,negative,0.8546,mixed|code_mix
+SM254,youtube,"Cốt truyện có điểm sáng tạo mới mẻ, mặt khác diễn xuất của dàn cast phụ còn hơi non",neutral,negative,0.8586,mixed|code_mix
+SM255,facebook,"Nhận chạy quảng cáo Facebook, TikTok cam kết ra đơn, liên hệ ngay <phone>",neutral,negative,0.7576,spam
+SM256,facebook,"Thanh lý tủ lạnh, máy giặt cũ giá sinh viên tại khu vực Bách Khoa, gọi <phone>",neutral,negative,0.825,spam
+SM257,youtube,"Kênh mình chuyên làm về tóm tắt phim kinh dị, mong mọi người ghé qua ủng hộ ạ",neutral,negative,0.6288,spam
+SM258,instagram,Tặng miễn phí khóa học tiếng Anh giao tiếp cho 50 bạn đăng ký sớm nhất tại <url>,neutral,negative,0.8849,spam
+SM259,facebook,@user @user tối nay 7h tập trung ở cổng trường nhé,neutral,negative,0.7272,
+SM260,tiktok,Dây sạc này dài 1m hay 2m vậy shop?,neutral,negative,0.8166,
+SM261,tiktok,"Đã nhận được hàng chiều nay, để dùng thử vài hôm rồi quay lại đánh giá chi tiết sau",neutral,negative,0.9115,
+SM262,facebook,Chương trình khuyến mãi mua 1 tặng 1 áp dụng đến hết Chủ nhật tuần này,neutral,negative,0.7524,
+SM263,youtube,Ai đang xem video này vào năm 2026 giơ tay!,neutral,negative,0.8627,
+SM264,youtube,Phút 12:30 là cảnh quay bằng flycam trên đỉnh đèo Mã Pí Lèng,neutral,negative,0.8227,code_mix
+SM265,instagram,Shop check inbox tư vấn giúp mình mẫu giày chạy bộ nhé,neutral,negative,0.5305,code_mix
+SM266,facebook,Một số hình ảnh hậu trường của đoàn làm phim trong ngày bấm máy đầu tiên,neutral,negative,0.922,
+SM267,tiktok,"Cách làm: trộn đều bột mì với trứng và sữa tươi, sau đó ủ trong 30 phút",neutral,negative,0.8008,
+SM268,facebook,Lượng mưa đo được sáng nay tại trạm Láng là 45mm,neutral,negative,0.7942,
+SM269,facebook,Bên mình có xuất hóa đơn đỏ VAT cho công ty không ạ?,neutral,negative,0.6626,
+SM270,youtube,Cấu hình tối thiểu để chơi tựa game này là RAM 16GB và card GTX 1660,neutral,negative,0.7979,code_mix
+SM271,tiktok,"Hàng xịn giá tốt, sẽ giới thiệu cho cả phòng cùng mua ủng hộ shop!",positive,negative,0.685,
+SM272,youtube,"Nghe câu hát mà bồi hồi xúc động, kỷ niệm tuổi thơ ùa về đẹp quá ❤️",positive,negative,0.5498,
+SM274,tiktok,"Đặt giao hỏa tốc 30 phút là có mặt, cứu đói đêm khuya quá tuyệt vời!",positive,negative,0.5141,
