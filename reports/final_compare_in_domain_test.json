@@ -1,0 +1,90 @@
+{
+  "model_name": "phobert_v2_sqrt_balanced_seed123",
+  "pred_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_phobert_v2_sqrt_balanced_seed123_test.csv",
+  "overall": {
+    "n": 3166,
+    "accuracy": 0.9428300694883134,
+    "macro_f1": 0.8424618954091235,
+    "weighted_f1": 0.9405144856704396,
+    "f1_negative": 0.9581722319859403,
+    "f1_neutral": 0.6095890410958904,
+    "f1_positive": 0.9596244131455399,
+    "per_class_support": {
+      "negative": 1409,
+      "neutral": 167,
+      "positive": 1590
+    },
+    "confusion_matrix": [
+      [
+        1363,
+        20,
+        26
+      ],
+      [
+        32,
+        89,
+        46
+      ],
+      [
+        41,
+        16,
+        1533
+      ]
+    ],
+    "warnings": [],
+    "detailed_report": {
+      "negative": {
+        "precision": 0.9491643454038997,
+        "recall": 0.9673527324343506,
+        "f1-score": 0.9581722319859403,
+        "support": 1409.0
+      },
+      "neutral": {
+        "precision": 0.712,
+        "recall": 0.5329341317365269,
+        "f1-score": 0.6095890410958904,
+        "support": 167.0
+      },
+      "positive": {
+        "precision": 0.9551401869158879,
+        "recall": 0.9641509433962264,
+        "f1-score": 0.9596244131455399,
+        "support": 1590.0
+      },
+      "accuracy": 0.9428300694883134,
+      "macro avg": {
+        "precision": 0.8721015107732625,
+        "recall": 0.8214792691890347,
+        "f1-score": 0.8424618954091235,
+        "support": 3166.0
+      },
+      "weighted avg": {
+        "precision": 0.9396555463898788,
+        "recall": 0.9428300694883134,
+        "f1-score": 0.9405144856704396,
+        "support": 3166.0
+      }
+    },
+    "macro_f1_ci": {
+      "point": 0.8424618954091235,
+      "ci_low": 0.8180024154907019,
+      "ci_high": 0.8648987777327957,
+      "n_boot": 1000,
+      "seed": 42
+    }
+  },
+  "paired_comparison": {
+    "baseline_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_svm_tfidf_word12_test.csv",
+    "candidate_file": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/reports/preds_phobert_v2_sqrt_balanced_seed123_test.csv",
+    "n": 3166,
+    "macro_f1_a": 0.734320066343716,
+    "macro_f1_b": 0.8424618954091235,
+    "diff_b_minus_a": 0.10814182906540748,
+    "ci_low": 0.08027839709404168,
+    "ci_high": 0.13537177288984378,
+    "p_value": 0.0,
+    "significant_95": true,
+    "n_boot": 1000,
+    "seed": 42
+  }
+}

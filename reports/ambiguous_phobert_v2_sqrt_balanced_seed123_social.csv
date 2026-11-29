@@ -1,0 +1,21 @@
+id,source,text_raw,annotator_1,annotator_2,flags,y_pred,pred_name,confidence
+SM281,tiktok,😂,1.0,2.0,emoji_only,1,neutral,0.9884
+SM282,facebook,😭,0.0,2.0,emoji_only,1,neutral,0.9884
+SM283,instagram,🙃,0.0,1.0,emoji_only,1,neutral,0.9884
+SM284,youtube,😅😅,1.0,2.0,emoji_only,1,neutral,0.9744
+SM285,tiktok,🤡,0.0,1.0,emoji_only,1,neutral,0.9884
+SM286,facebook,Đúng là chỉ có anh <name> mới làm được chuyện này thôi đấy,0.0,2.0,needs_context,1,neutral,0.9898
+SM287,tiktok,"Thế này thì chịu hẳn rồi, không còn gì để nói nữa",0.0,2.0,needs_context,1,neutral,0.8116
+SM288,youtube,Nhìn cái kết mà đứng hình mất 5 giây luôn á,1.0,2.0,needs_context,0,negative,0.6096
+SM289,facebook,Lại tiếp tục chuyên mục mỗi ngày một câu chuyện của chị ấy,0.0,1.0,needs_context,1,neutral,0.9397
+SM290,tiktok,Quả xử lý đi vào lòng đất thật sự 😂,0.0,2.0,needs_context|teencode,2,positive,0.9957
+SM291,instagram,Cũng là một trải nghiệm đáng nhớ trong đời đấy chứ,0.0,2.0,needs_context,2,positive,0.9935
+SM292,youtube,Kịch bản quen thuộc quá nhỉ mọi người,0.0,1.0,needs_context,0,negative,0.9887
+SM293,facebook,Chắc chỉ có mình tôi hiểu ý nghĩa thật sự của bức ảnh này,1.0,2.0,needs_context,0,negative,0.7827
+SM294,tiktok,cjj kkk vkl chs luon a,0.0,1.0,teencode|no_diacritics,2,positive,0.9964
+SM295,tiktok,vl thật sự luôn á trời ơi 😭😂,0.0,2.0,teencode,2,positive,0.9969
+SM296,youtube,Nghe xong muốn trầm cảm luôn mà vẫn phải bật cười,0.0,2.0,mixed,2,positive,0.6992
+SM297,facebook,"Hay lắm, cứ thế mà phát huy tiếp nhé bạn trẻ",0.0,2.0,needs_context,2,positive,0.9968
+SM298,tiktok,Đúng chuẩn thương hiệu của năm luôn rồi còn gì,0.0,2.0,needs_context,2,positive,0.9878
+SM299,tiktok,Bất ngờ chưa bà già 😂🙃,1.0,2.0,needs_context,1,neutral,0.8761
+SM300,youtube,"Vẫn như mọi khi thôi, không có gì thay đổi cả",0.0,1.0,needs_context,1,neutral,0.9952

@@ -1,0 +1,157 @@
+{
+  "run_name": "phobert_v2_sqrt_balanced_seed123",
+  "checkpoint_dir": "/content/drive/MyDrive/Sentiment_Analysis/checkpoints_output/artifacts/phobert_v2_sqrt_balanced_seed123",
+  "splits": {
+    "test": {
+      "n": 3166,
+      "accuracy": 0.9428300694883134,
+      "macro_f1": 0.8424618954091235,
+      "weighted_f1": 0.9405144856704396,
+      "f1_negative": 0.9581722319859403,
+      "f1_neutral": 0.6095890410958904,
+      "f1_positive": 0.9596244131455399,
+      "per_class_support": {
+        "negative": 1409,
+        "neutral": 167,
+        "positive": 1590
+      },
+      "confusion_matrix": [
+        [
+          1363,
+          20,
+          26
+        ],
+        [
+          32,
+          89,
+          46
+        ],
+        [
+          41,
+          16,
+          1533
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.9491643454038997,
+          "recall": 0.9673527324343506,
+          "f1-score": 0.9581722319859403,
+          "support": 1409.0
+        },
+        "neutral": {
+          "precision": 0.712,
+          "recall": 0.5329341317365269,
+          "f1-score": 0.6095890410958904,
+          "support": 167.0
+        },
+        "positive": {
+          "precision": 0.9551401869158879,
+          "recall": 0.9641509433962264,
+          "f1-score": 0.9596244131455399,
+          "support": 1590.0
+        },
+        "accuracy": 0.9428300694883134,
+        "macro avg": {
+          "precision": 0.8721015107732625,
+          "recall": 0.8214792691890347,
+          "f1-score": 0.8424618954091235,
+          "support": 3166.0
+        },
+        "weighted avg": {
+          "precision": 0.9396555463898788,
+          "recall": 0.9428300694883134,
+          "f1-score": 0.9405144856704396,
+          "support": 3166.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.8424618954091235,
+        "ci_low": 0.8180024154907019,
+        "ci_high": 0.8648987777327957,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    },
+    "social": {
+      "n": 280,
+      "accuracy": 0.8178571428571428,
+      "macro_f1": 0.8134121527554671,
+      "weighted_f1": 0.8140314023186862,
+      "f1_negative": 0.8,
+      "f1_neutral": 0.7468354430379747,
+      "f1_positive": 0.8934010152284264,
+      "per_class_support": {
+        "negative": 92,
+        "neutral": 93,
+        "positive": 95
+      },
+      "confusion_matrix": [
+        [
+          82,
+          3,
+          7
+        ],
+        [
+          27,
+          59,
+          7
+        ],
+        [
+          4,
+          3,
+          88
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.7256637168141593,
+          "recall": 0.8913043478260869,
+          "f1-score": 0.8,
+          "support": 92.0
+        },
+        "neutral": {
+          "precision": 0.9076923076923077,
+          "recall": 0.6344086021505376,
+          "f1-score": 0.7468354430379747,
+          "support": 93.0
+        },
+        "positive": {
+          "precision": 0.8627450980392157,
+          "recall": 0.9263157894736842,
+          "f1-score": 0.8934010152284264,
+          "support": 95.0
+        },
+        "accuracy": 0.8178571428571428,
+        "macro avg": {
+          "precision": 0.8320337075152276,
+          "recall": 0.8173429131501028,
+          "f1-score": 0.8134121527554671,
+          "support": 280.0
+        },
+        "weighted avg": {
+          "precision": 0.8326329674143312,
+          "recall": 0.8178571428571428,
+          "f1-score": 0.8140314023186862,
+          "support": 280.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.8134121527554671,
+        "ci_low": 0.7694657406175783,
+        "ci_high": 0.8561889593428246,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    }
+  },
+  "latency_cpu": {
+    "n_samples": 50,
+    "warmup": 5,
+    "mean_ms": 106.55603187991801,
+    "p50_ms": 106.84573650041784,
+    "p95_ms": 138.95490700024308
+  }
+}

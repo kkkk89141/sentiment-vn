@@ -1,0 +1,11 @@
+Nhóm hiện tượng (Flag),Số mẫu,Số mẫu sai,Tỷ lệ lỗi (%),Accuracy (%),Macro-F1 (%),Cảnh báo cỡ mẫu,Kiểu nhầm phổ biến nhất (Thực tế → Dự đoán)
+spam,10,10,100.0,0.0,0.0,n<30,neutral → negative (10)
+no_diacritics,10,7,70.0,30.0,15.38,n<30,positive → negative (5)
+mixed,23,16,69.57,30.43,15.56,n<30,positive → negative (9)
+code_mix,39,26,66.67,33.33,25.6,,neutral → negative (14)
+normal_clean,153,100,65.36,34.64,29.86,,neutral → negative (64)
+teencode,32,16,50.0,50.0,33.19,,positive → negative (14)
+emoji_only,6,3,50.0,50.0,33.33,n<30,negative → positive (3)
+sarcasm,9,3,33.33,66.67,80.0,n<30,negative → positive (3)
+sympathy,8,2,25.0,75.0,42.86,n<30,positive → negative (2)
+rhetorical_question,8,0,0.0,100.0,100.0,n<30,Không có lỗi

@@ -1,0 +1,5 @@
+Nền tảng (Source),Số mẫu,Số mẫu sai,Accuracy (%),Macro-F1 (%),Cảnh báo cỡ mẫu
+instagram,38,9,76.32,72.93,
+tiktok,77,17,77.92,77.21,
+facebook,94,17,81.91,81.64,
+youtube,71,8,88.73,88.76,
