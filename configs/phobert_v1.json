@@ -1,0 +1,16 @@
+{
+  "run_name": "phobert_v2_seg_ce_seed42",
+  "model_name_or_path": "vinai/phobert-base-v2",
+  "max_length": 128,
+  "batch_size": 16,
+  "grad_accum_steps": 1,
+  "learning_rate": 2e-05,
+  "epochs": 5,
+  "warmup_ratio": 0.1,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "use_word_segment": true,
+  "class_weight": "standard",
+  "early_stopping_patience": 2,
+  "seed": 42
+}

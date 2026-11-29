@@ -1,4 +1,4 @@
-# Evaluation Protocol v0.1 (W06, B)
+# Evaluation Protocol v1.0 (Đã chốt)
  
 > Mục tiêu: chốt **trước khi chạy thí nghiệm** cách đo, để mọi so sánh baseline/PhoBERT là công bằng và tái lập được.
 > Cài đặt tương ứng: `src/evaluate.py`.
@@ -25,7 +25,7 @@ Quy ước macro-F1: trung bình F1 trên các lớp **có mẫu trong y_true**.
 |---|---|---|
 | UIT-VSFC train / validation / test | In-domain | **Dùng split chính thức**, không tự chia lại |
 | Social holdout tự gán nhãn | Out-of-domain (miền mạng xã hội) | Xem mục 3.1 |
-| 32 ví dụ khó (`reports/hard_cases_v1.csv`) | Kiểm tra định tính | Không tính vào bảng metric chính (mục 3.2) |
+| 32 ví dụ khó (`data/hard_cases.csv`) | Kiểm tra định tính | Không tính vào bảng metric chính (mục 3.2) |
  
 Kết quả in-domain và out-of-domain luôn ở **hai bảng riêng**; không gộp, không so sánh trực tiếp số từ hai tập.
  
@@ -85,8 +85,8 @@ python -m src.evaluate --pred reports/preds_lr_test.csv --out reports/metrics_lr
 | LR + TF-IDF | UIT-VSFC test | | | | | | |
 | … | … | | | | | | |
  
-## 8. Điểm cần chốt
- 
-1. Social holdout là test-only (mục 3.1).
-2. Dùng split chính thức của UIT-VSFC, không tự chia lại.
-3. Định dạng file dự đoán (mục 6) và đường dẫn `reports/`.
+## 8. Điểm đã chốt
+
+1. ✅ Social holdout (`data/social_test_pilot.csv`) là **test-only** (mục 3.1).
+2. ✅ Dùng **split chính thức** của UIT-VSFC, không tự chia lại.
+3. ✅ Chốt định dạng file dự đoán (`reports/preds_<model>_<split>.csv`, mục 6) và đường dẫn `reports/`.

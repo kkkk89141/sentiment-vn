@@ -1,4 +1,4 @@
-# Annotation Guideline — Phân loại cảm xúc bình luận tiếng Việt
+# Annotation Guideline v1.0 — Phân loại cảm xúc bình luận tiếng Việt (Đã chốt)
  
 ## 1. Phạm vi
  
@@ -53,9 +53,15 @@ Mã nhãn phải khớp `0=negative, 1=neutral, 2=positive` trong toàn bộ rep
 - Emoji đi kèm chữ: xét cùng chữ; emoji có thể **đảo nghĩa** (xem 4.4).
 ### 4.7b Quảng cáo/spam
 - Không có thái độ → neutral + cờ `spam`. (Có thể lọc riêng khi phân tích; giữ để phản ánh phân phối thật.)
-### 4.8 Đồng cảm / tin buồn
-- Bày tỏ buồn/thương cảm trước tin buồn → negative + cờ `sympathy` (cảm xúc người viết là tiêu cực, dù thiện chí).
-- Chúc mừng, vui cùng → positive.
+### 4.8 Đồng cảm / tin buồn (Phương án A — đã chốt)
+- **Đồng cảm kèm động viên, cầu chúc, chia buồn thiện chí** (vd: *"Tội nghiệp bé quá, mong bé mau khỏe"*, *"Xin chia buồn cùng gia đình, mong anh yên nghỉ"*, *"Cố gắng vượt qua giai đoạn khó khăn này nhé"*) → **`positive` (`2`)** + cờ `sympathy` (phản ánh bình luận mang năng lượng tích cực, xây dựng trên MXH).
+- **Thuần túy bày tỏ nỗi buồn, đau lòng, xót xa** không kèm lời chúc/động viên (vd: *"Đọc tin mà đau lòng quá 😢"*, *"Xót xa quá"*) → **`negative` (`0`)** + cờ `sympathy` (phản ánh cảm xúc tiêu cực rõ trong câu chữ).
+- Chúc mừng, vui cùng → `positive` (`2`).
+### 4.9 Bài đăng tẩy chay / chủ đề tiêu cực cần lan tỏa
+- Gán nhãn theo **thái độ biểu đạt trong chính câu bình luận**, **không** gán theo quan điểm đạo đức về bài đăng gốc (tránh trộn lẫn Sentiment Analysis với Stance Detection):
+  - Phẫn nộ, chê bai, kêu gọi tẩy chay đối tượng bị nhắc đến (*"Quá thất vọng, đề nghị tẩy chay nhãn hàng này!"*) → **`negative` (`0`)**.
+  - Cảm ơn, khen ngợi, ủng hộ người đăng bài cảnh báo (*"Cảm ơn bạn đã lên tiếng cảnh báo cho mọi người!"*) → **`positive` (`2`)**.
+  - Chỉ kêu gọi chia sẻ/lan tỏa thông tin mà không thể hiện thái độ rõ (*"Chia sẻ để mọi người cùng cảnh giác nhé"*) → **`neutral` (`1`)** (gắn `needs_context` nếu phụ thuộc ngữ cảnh ngoài).
 ## 5. Cờ (`flags`, phân tách bằng `|`)
  
 `sarcasm`, `mixed`, `needs_context`, `rhetorical_question`, `sympathy`, `spam`, `teencode`, `no_diacritics`, `emoji_only`, `code_mix`.
@@ -79,10 +85,10 @@ Cột dữ liệu cần ghi: `annotator_1, annotator_2, adjudicated_label, annot
 - Chỉ dùng bình luận lấy qua kênh được phép (API chính thức, nội dung có quyền dùng). Ghi `source` và cách lấy.
 - Không đăng lại nguyên văn bình luận thật trong báo cáo nếu nhận dạng được người viết.
 
-## 8. Điểm cần chốt
+## 8. Điểm đã chốt (v1.0)
  
-1. 4.2: xúc phạm cá nhân tính là negative (không tách hate-speech).
-2. 4.5: ưu tiên mệnh đề sau "nhưng".
-3. 4.7b: spam giữ lại ở neutral hay loại hẳn.
-4. 4.8: đồng cảm trước tin buồn là negative.
-5. Ngưỡng K chấp nhận được và ai là người quyết định khi bất đồng.
+1. ✅ **4.2:** Xúc phạm cá nhân tính là `negative` (không tách riêng hate-speech).
+2. ✅ **4.5:** Ưu tiên mệnh đề sau "nhưng / tuy nhiên / mà".
+3. ✅ **4.7b:** Spam giữ lại ở `neutral` + cờ `spam` (để phản ánh phân phối thực tế và lọc phân tích riêng khi cần).
+4. ✅ **4.8 & 4.9:** Đồng cảm trước tin buồn áp dụng **Phương án A** (động viên/cầu chúc/thiện chí → `positive`, đau buồn thuần túy → `negative`); bài đăng tẩy chay/tiêu cực gán theo cảm xúc trong chính câu bình luận.
+5. ✅ **Mục 6:** Ngưỡng đồng thuận **Cohen's κ ≥ 0.6**; các mẫu bất đồng không giải quyết được sau adjudication chuyển sang `annotation_status = ambiguous` (không ép nhãn) và báo cáo riêng.
