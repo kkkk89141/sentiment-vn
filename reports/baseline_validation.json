@@ -1,0 +1,82 @@
+{
+  "selection_metric": "validation_macro_f1",
+  "selected_model": "svm_tfidf_word12",
+  "validation_rows": 1583,
+  "results": {
+    "nb_tfidf_word12": {
+      "macro_f1": 0.5971929795187128,
+      "weighted_f1": 0.8552916810842832,
+      "accuracy": 0.8755527479469362,
+      "per_class": {
+        "negative": {
+          "precision": 0.8354430379746836,
+          "recall": 0.9361702127659575,
+          "f1": 0.882943143812709,
+          "support": 705
+        },
+        "neutral": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 73
+        },
+        "positive": {
+          "precision": 0.9155107187894073,
+          "recall": 0.901863354037267,
+          "f1": 0.9086357947434293,
+          "support": 805
+        }
+      }
+    },
+    "lr_tfidf_word12": {
+      "macro_f1": 0.7617226773231552,
+      "weighted_f1": 0.8931655126008985,
+      "accuracy": 0.8881869867340493,
+      "per_class": {
+        "negative": {
+          "precision": 0.8910344827586207,
+          "recall": 0.9163120567375886,
+          "f1": 0.9034965034965035,
+          "support": 705
+        },
+        "neutral": {
+          "precision": 0.3867924528301887,
+          "recall": 0.5616438356164384,
+          "f1": 0.4581005586592179,
+          "support": 73
+        },
+        "positive": {
+          "precision": 0.9561170212765957,
+          "recall": 0.893167701863354,
+          "f1": 0.9235709698137444,
+          "support": 805
+        }
+      }
+    },
+    "svm_tfidf_word12": {
+      "macro_f1": 0.7716139851536082,
+      "weighted_f1": 0.912193528258435,
+      "accuracy": 0.915982312065698,
+      "per_class": {
+        "negative": {
+          "precision": 0.9099590723055935,
+          "recall": 0.9460992907801419,
+          "f1": 0.9276773296244785,
+          "support": 705
+        },
+        "neutral": {
+          "precision": 0.5625,
+          "recall": 0.3698630136986301,
+          "f1": 0.4462809917355372,
+          "support": 73
+        },
+        "positive": {
+          "precision": 0.942643391521197,
+          "recall": 0.9391304347826087,
+          "f1": 0.940883634100809,
+          "support": 805
+        }
+      }
+    }
+  }
+}

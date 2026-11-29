@@ -1,6 +1,8 @@
 import pandas as pd
 import streamlit as st
 
+from src.inference import load_model, predict
+
 # Cấu hình trang cơ bản
 st.set_page_config(page_title="Phân loại cảm xúc Tiếng Việt", layout="centered")
 
@@ -26,10 +28,24 @@ with tab_single:
     if st.button("Phân tích cảm xúc", type="primary"):
         if user_input.strip() == "":
             st.warning("Vui lòng nhập nội dung trước khi phân tích.")
+        elif model_choice == "PhoBERT (Đang phát triển)":
+            st.info("PhoBERT chưa được tích hợp. Hãy chọn baseline.")
         else:
-            # Code giữ chỗ (mockup) cho W06, W07 sẽ thay bằng model.predict()
-            st.success("Dự đoán mô phỏng: Tích cực (Positive) - 2")
-            st.info("Chức năng này sẽ được tích hợp model thật vào tuần W08.")
+            try:
+                model = load_model()
+            except FileNotFoundError as error:
+                st.error(str(error))
+            else:
+                result = predict(user_input, model)
+                labels = {0: "Tiêu cực", 1: "Trung tính", 2: "Tích cực"}
+                st.success(
+                    f"Dự đoán: {labels[result['label']]} "
+                    f"({result['label']}) — {result['model_name']}"
+                )
+                if result["confidence"] is None:
+                    st.caption("Model này không cung cấp xác suất dự đoán.")
+                else:
+                    st.caption(f"Confidence (chưa hiệu chuẩn): {result['confidence']:.3f}")
 
 # --- TAB 2: DỰ ĐOÁN TỪ FILE CSV ---
 with tab_batch:
