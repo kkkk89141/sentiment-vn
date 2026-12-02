@@ -68,18 +68,22 @@ def load_phobert(
     )
     resolved_name = model_name or str(meta.get("run_name", path.name))
 
-    tokenizer = AutoTokenizer.from_pretrained(path)
-    model = AutoModelForSequenceClassification.from_pretrained(path)
+    tokenizer = AutoTokenizer.from_pretrained(path, local_files_only=True)
+    model = AutoModelForSequenceClassification.from_pretrained(
+        path, local_files_only=True
+    )
     model.to(resolved_device)
     model.eval()
 
     return {
+        "backend": "phobert",
         "model": model,
         "tokenizer": tokenizer,
         "device": resolved_device,
         "use_word_segment": resolved_seg,
         "max_length": resolved_max_len,
         "model_name": resolved_name,
+        "calibrated": False,
         "meta": meta,
     }
 
