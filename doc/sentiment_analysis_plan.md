@@ -121,15 +121,15 @@ sentiment-vn/
 
 ## 9. Checklist nghiệm thu cuối kỳ
 
-- [ ] Mô tả nguồn và quyền dùng dữ liệu; lớp được chuẩn hóa.
-- [ ] Có bảng thống kê nguồn/nền tảng/split/nhãn và kiểm tra trùng lặp.
-- [ ] 3 baselines, PhoBERT hoặc phương án dự phòng, lưu config và seed.
-- [ ] Bảng macro-F1 + per-class F1 + confusion matrix + kết quả holdout.
-- [ ] Có đánh giá preprocessing tiếng Việt bằng ablation, lỗi được phân loại.
-- [ ] Demo single input + CSV, cho chọn model, nêu rõ confidence.
-- [ ] Kiểm thử offline/CPU, có demo fallback, báo cáo latency.
-- [ ] README hướng dẫn tái lập và nêu giới hạn quyền riêng tư/domain shift.
-- [ ] Hai người nắm rõ phần việc của nhau và có kịch bản Q&A.
+- [x] Mô tả nguồn và quyền dùng dữ liệu; lớp được chuẩn hóa (`doc/annotation_guidlines.md` v1.0, `README.md`).
+- [x] Có bảng thống kê nguồn/nền tảng/split/nhãn và kiểm tra trùng lặp (`src/load_social_test.py`, `doc/01_eda_uit_vsfc.ipynb`).
+- [x] E0 + 3 baselines, E4 ablation code (`src/train_baseline.py --ablation`), PhoBERT-base-v2 multi-seed, lưu config và seed (`configs/phobert_v1.json`, `configs/teencode.json`).
+- [x] Bảng macro-F1 [95% CI] + per-class F1 + confusion matrix + kết quả holdout tách riêng in-domain / out-of-domain (`reports/`).
+- [x] Có đánh giá preprocessing tiếng Việt bằng ablation (tách từ `pyvi` + `sqrt_balanced` cho PhoBERT; word/char/teencode/emoji cho baseline), lỗi được phân loại (`reports/error_report_*.md`).
+- [x] Demo single input + CSV, cho chọn model, nêu rõ confidence (`app.py`, `src/inference.py`, `data/demo_sample.csv`).
+- [x] Kiểm thử tự động (`tests/test_pipeline.py`), fallback CPU offline (`local_files_only=True`), báo cáo latency (`reports/latency_baselines.json`, `eval_phobert_*.json`).
+- [x] `README.md` hướng dẫn tái lập và nêu giới hạn quyền riêng tư/domain shift.
+- [ ] Quay video demo dự phòng, chạy kiểm thử tắt Wi-Fi trên máy trình chiếu, tag `v1.0` và tập dượt kịch bản Q&A giữa A & B.
 
 ## 10. Lịch học lý thuyết gắn với thực hành
 
