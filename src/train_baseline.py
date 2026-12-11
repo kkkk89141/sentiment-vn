@@ -64,9 +64,10 @@ def build_models() -> dict[str, Pipeline]:
             class_weight="balanced",
             random_state=42,
         ),
-        "svm_tfidf_word12": LinearSVC(
-            class_weight="balanced",
-            random_state=42,
+        "svm_tfidf_word12": CalibratedClassifierCV(
+            estimator=LinearSVC(class_weight="balanced", random_state=42),
+            cv=5,
+            method="sigmoid",
         ),
     }
     return {

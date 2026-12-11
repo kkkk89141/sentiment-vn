@@ -15,5 +15,7 @@ artifacts/
 *.bin
 *.onnx
 
+phobert_v2_*/
+
 # Báo cáo dạng ảnh/tạm thời
 reports/figures/*.png

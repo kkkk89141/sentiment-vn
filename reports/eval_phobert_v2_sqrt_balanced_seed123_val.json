@@ -1,0 +1,79 @@
+{
+  "run_name": "phobert_v2_sqrt_balanced_seed123",
+  "checkpoint_dir": "artifacts\\phobert_v2_sqrt_balanced_seed123",
+  "splits": {
+    "val": {
+      "n": 1583,
+      "accuracy": 0.9551484523057486,
+      "macro_f1": 0.8825429572277385,
+      "weighted_f1": 0.9542086879803221,
+      "f1_negative": 0.9641097818437719,
+      "f1_neutral": 0.7164179104477612,
+      "f1_positive": 0.9671011793916822,
+      "per_class_support": {
+        "negative": 705,
+        "neutral": 73,
+        "positive": 805
+      },
+      "confusion_matrix": [
+        [
+          685,
+          7,
+          13
+        ],
+        [
+          11,
+          48,
+          14
+        ],
+        [
+          20,
+          6,
+          779
+        ]
+      ],
+      "warnings": [],
+      "detailed_report": {
+        "negative": {
+          "precision": 0.9567039106145251,
+          "recall": 0.9716312056737588,
+          "f1-score": 0.9641097818437719,
+          "support": 705.0
+        },
+        "neutral": {
+          "precision": 0.7868852459016393,
+          "recall": 0.6575342465753424,
+          "f1-score": 0.7164179104477612,
+          "support": 73.0
+        },
+        "positive": {
+          "precision": 0.966501240694789,
+          "recall": 0.9677018633540373,
+          "f1-score": 0.9671011793916822,
+          "support": 805.0
+        },
+        "accuracy": 0.9551484523057486,
+        "macro avg": {
+          "precision": 0.9033634657369846,
+          "recall": 0.8656224385343796,
+          "f1-score": 0.8825429572277385,
+          "support": 1583.0
+        },
+        "weighted avg": {
+          "precision": 0.9538549454790682,
+          "recall": 0.9551484523057486,
+          "f1-score": 0.9542086879803221,
+          "support": 1583.0
+        }
+      },
+      "macro_f1_ci": {
+        "point": 0.8825429572277385,
+        "ci_low": 0.8502381075302039,
+        "ci_high": 0.9119261537827622,
+        "n_boot": 1000,
+        "seed": 42
+      }
+    }
+  },
+  "latency_cpu": null
+}

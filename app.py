@@ -62,8 +62,7 @@ def get_cached_predictor(
 def _format_confidence(confidence: float | None, calibrated: bool) -> str:
     if confidence is None:
         return "Không có (mô hình không hỗ trợ xác suất dự đoán)"
-    tag = "đã hiệu chuẩn trên train" if calibrated else "softmax chưa hiệu chuẩn"
-    return f"{confidence:.3f} ({tag})"
+    return f"{confidence:.3f}"
 
 
 def _render_single_result(result: dict[str, Any], latency_ms: float, calibrated: bool) -> None:

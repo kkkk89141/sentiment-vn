@@ -1,0 +1,76 @@
+{
+  "model_name": "LinearSVC TF-IDF",
+  "pred_file": "reports\\preds_svm_tfidf_word12_social.csv",
+  "overall": {
+    "n": 280,
+    "accuracy": 0.43214285714285716,
+    "macro_f1": 0.3751082251082251,
+    "weighted_f1": 0.37482606679035246,
+    "f1_negative": 0.5324675324675324,
+    "f1_neutral": 0.17857142857142858,
+    "f1_positive": 0.4142857142857143,
+    "per_class_support": {
+      "negative": 92,
+      "neutral": 93,
+      "positive": 95
+    },
+    "confusion_matrix": [
+      [
+        82,
+        2,
+        8
+      ],
+      [
+        75,
+        10,
+        8
+      ],
+      [
+        59,
+        7,
+        29
+      ]
+    ],
+    "warnings": [],
+    "detailed_report": {
+      "negative": {
+        "precision": 0.37962962962962965,
+        "recall": 0.8913043478260869,
+        "f1-score": 0.5324675324675324,
+        "support": 92.0
+      },
+      "neutral": {
+        "precision": 0.5263157894736842,
+        "recall": 0.10752688172043011,
+        "f1-score": 0.17857142857142858,
+        "support": 93.0
+      },
+      "positive": {
+        "precision": 0.6444444444444445,
+        "recall": 0.30526315789473685,
+        "f1-score": 0.4142857142857143,
+        "support": 95.0
+      },
+      "accuracy": 0.43214285714285716,
+      "macro avg": {
+        "precision": 0.5167966211825861,
+        "recall": 0.4346981291470846,
+        "f1-score": 0.3751082251082251,
+        "support": 280.0
+      },
+      "weighted avg": {
+        "precision": 0.5181982734614313,
+        "recall": 0.43214285714285716,
+        "f1-score": 0.37482606679035246,
+        "support": 280.0
+      }
+    },
+    "macro_f1_ci": {
+      "point": 0.3751082251082251,
+      "ci_low": 0.31847229999696,
+      "ci_high": 0.43281841789582176,
+      "n_boot": 1000,
+      "seed": 42
+    }
+  }
+}

@@ -77,13 +77,15 @@ def load_phobert(
 
     return {
         "backend": "phobert",
+        "checkpoint_dir": str(path),
         "model": model,
         "tokenizer": tokenizer,
         "device": resolved_device,
         "use_word_segment": resolved_seg,
         "max_length": resolved_max_len,
         "model_name": resolved_name,
-        "calibrated": False,
+        "temperature": float(meta.get("temperature", 1.0)),
+        "calibrated": "temperature" in meta,
         "meta": meta,
     }
 
@@ -103,7 +105,8 @@ def predict_phobert(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
     )
     encoded = {k: v.to(bundle["device"]) for k, v in encoded.items()}
     logits = bundle["model"](**encoded).logits
-    probs = torch.softmax(logits, dim=-1)[0]
+    temperature = float(bundle.get("temperature", 1.0))
+    probs = torch.softmax(logits / temperature, dim=-1)[0]
     confidence, label_idx = torch.max(probs, dim=-1)
 
     return {
@@ -111,6 +114,65 @@ def predict_phobert(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
         "confidence": float(confidence.item()),
         "model_name": bundle["model_name"],
     }
+
+
+def fit_temperature_scaling(
+    texts: list[str],
+    labels: list[int],
+    bundle: dict[str, Any],
+) -> float:
+    """Fit one temperature scalar on validation data and persist it in checkpoint metadata."""
+    if not texts or len(texts) != len(labels):
+        raise ValueError("Temperature scaling cần texts và labels không rỗng, cùng kích thước.")
+
+    logits: list[torch.Tensor] = []
+    for text in texts:
+        processed = preprocess_for_phobert(text, use_word_segment=bundle["use_word_segment"])
+        encoded = bundle["tokenizer"](
+            processed,
+            truncation=True,
+            max_length=bundle["max_length"],
+            return_tensors="pt",
+        )
+        encoded = {key: value.to(bundle["device"]) for key, value in encoded.items()}
+        logits.append(bundle["model"](**encoded).logits.detach().float().cpu()[0])
+
+    logits_tensor = torch.stack(logits)
+    labels_tensor = torch.tensor(labels, dtype=torch.long)
+    log_temperature = torch.zeros(1, requires_grad=True)
+    optimizer = torch.optim.LBFGS([log_temperature], lr=0.5, max_iter=100)
+
+    def _closure() -> torch.Tensor:
+        optimizer.zero_grad()
+        temperature = torch.exp(log_temperature).clamp(min=0.05, max=100.0)
+        loss = torch.nn.functional.cross_entropy(logits_tensor / temperature, labels_tensor)
+        loss.backward()
+        return loss
+
+    optimizer.step(_closure)
+    fitted_temperature = float(torch.exp(log_temperature).clamp(min=0.05, max=100.0).item())
+
+    bundle["temperature"] = fitted_temperature
+    bundle["calibrated"] = True
+    meta_path = Path(bundle.get("checkpoint_dir", ""))
+    if meta_path and meta_path.is_dir():
+        path = meta_path / META_FILENAME
+    else:
+        path = Path("")
+    if not path.is_file():
+        for candidate in (Path("artifacts") / bundle["model_name"],):
+            if candidate.is_dir():
+                path = candidate / META_FILENAME
+                break
+    if path.is_file():
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        meta["temperature"] = fitted_temperature
+        meta["calibration_method"] = "temperature_scaling"
+        meta["calibration_data"] = "UIT-VSFC validation"
+        meta["calibration_rows"] = len(texts)
+        path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+        bundle["meta"] = meta
+    return fitted_temperature
 
 
 @torch.inference_mode()
@@ -141,7 +203,8 @@ def predict_batch(
         encoded = {k: v.to(device) for k, v in encoded.items()}
         with torch.amp.autocast("cuda", enabled=use_amp):
             logits = bundle["model"](**encoded).logits
-        probs = torch.softmax(logits.float(), dim=-1)
+        temperature = float(bundle.get("temperature", 1.0))
+        probs = torch.softmax(logits.float() / temperature, dim=-1)
         batch_conf, batch_pred = torch.max(probs, dim=-1)
         preds.extend(batch_pred.cpu().tolist())
         confs.extend(batch_conf.cpu().tolist())

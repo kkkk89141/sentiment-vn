@@ -44,6 +44,7 @@ from src.evaluate import (
 )
 from src.phobert_inference import (
     META_FILENAME,
+    fit_temperature_scaling,
     load_phobert,
     predict_batch,
     predict_phobert,
@@ -531,6 +532,7 @@ def evaluate_saved_checkpoint(
     reports_dir: Path,
     eval_splits: list[str],
     benchmark_cpu_latency: bool,
+    calibrate_temperature: bool = False,
 ) -> None:
     """Evaluate an already-trained PhoBERT checkpoint on requested splits without retraining."""
     device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -538,6 +540,15 @@ def evaluate_saved_checkpoint(
     run_name = bundle["model_name"]
     reports_dir.mkdir(parents=True, exist_ok=True)
     split_reports: dict[str, Any] = {}
+
+    if calibrate_temperature:
+        val_df = pd.read_csv(data_dir / "validation.csv")
+        temperature = fit_temperature_scaling(
+            val_df["text_raw"].astype(str).tolist(),
+            val_df["label"].astype(int).tolist(),
+            bundle,
+        )
+        print(f"Đã hiệu chuẩn PhoBERT bằng temperature scaling: T={temperature:.4f}")
 
     for split in eval_splits:
         if split == "val":
@@ -655,6 +666,11 @@ def main() -> None:
         action="store_true",
         help="Chỉ tải checkpoint có sẵn và đánh giá trên --eval-splits (không train lại).",
     )
+    parser.add_argument(
+        "--calibrate-temperature",
+        action="store_true",
+        help="Hiệu chuẩn softmax PhoBERT bằng temperature scaling trên UIT-VSFC validation.",
+    )
     parser.add_argument("--benchmark-cpu-latency", action="store_true")
     args = parser.parse_args()
 
@@ -699,6 +715,7 @@ def main() -> None:
             reports_dir=args.reports_dir,
             eval_splits=args.eval_splits,
             benchmark_cpu_latency=args.benchmark_cpu_latency,
+            calibrate_temperature=args.calibrate_temperature,
         )
         return
 
