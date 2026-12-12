@@ -1,0 +1,14 @@
+model_name,family,feature_set,C,macro_f1,f1_negative,f1_neutral,f1_positive,accuracy
+svm_word_char_teencode_c0.5,LinearSVC+Calibrated,word_char_teencode,0.5,0.794,0.9279,0.5185,0.9355,0.9179
+svm_word_char_teencode_c1.0,LinearSVC+Calibrated,word_char_teencode,1.0,0.7878,0.9278,0.5,0.9356,0.9172
+svm_word_char_c1.0,LinearSVC+Calibrated,word_char,1.0,0.7878,0.9278,0.5,0.9356,0.9172
+svm_word12_teencode_c1.0,LinearSVC+Calibrated,word12_teencode,1.0,0.7855,0.9302,0.486,0.9404,0.9204
+svm_word12_emoji_c1.0,LinearSVC+Calibrated,word12_emoji,1.0,0.7855,0.9302,0.486,0.9404,0.9204
+svm_word_char_teencode_c0.25,LinearSVC+Calibrated,word_char_teencode,0.25,0.785,0.9274,0.4902,0.9375,0.9185
+lr_word_char_teencode_c2.0,LogisticRegression,word_char_teencode,2.0,0.7728,0.9123,0.4773,0.9288,0.8964
+svm_word_char_teencode_c2.0,LinearSVC+Calibrated,word_char_teencode,2.0,0.7679,0.9239,0.4486,0.9311,0.9116
+lr_word_char_teencode_c1.0,LogisticRegression,word_char_teencode,1.0,0.7672,0.9062,0.4663,0.9289,0.8907
+lr_word_char_teencode_c0.5,LogisticRegression,word_char_teencode,0.5,0.7598,0.9006,0.4528,0.926,0.8831
+svm_word12_v1_c1.0,LinearSVC+Calibrated,word12_v1,1.0,0.7577,0.9258,0.4082,0.9391,0.9166
+lr_word_char_teencode_c0.25,LogisticRegression,word_char_teencode,0.25,0.7435,0.8911,0.4215,0.9179,0.8711
+svm_char35_c1.0,LinearSVC+Calibrated,char35,1.0,0.7075,0.9185,0.2737,0.9304,0.9052

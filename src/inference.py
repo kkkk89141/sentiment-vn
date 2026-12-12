@@ -93,31 +93,49 @@ def _is_phobert_bundle(model: dict[str, Any]) -> bool:
     return model.get("backend") == "phobert" or ("tokenizer" in model and "model" in model)
 
 
+def predict_detailed(text: str, model: dict[str, Any]) -> dict[str, Any]:
+    """Return ``{label, confidence, probs, model_name}`` with full 3-class probabilities.
+
+    Preserves ``predict()``'s strict 3-key contract while providing per-class probabilities
+    for rich UI visualizations. ``probs`` is ordered ``[p_neg, p_neu, p_pos]`` or ``None``
+    when the underlying model does not support ``predict_proba``.
+    """
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError("Vui lòng cung cấp bình luận không rỗng.")
+
+    if _is_phobert_bundle(model):
+        from src.phobert_inference import predict_phobert_detailed
+
+        return predict_phobert_detailed(text, model)
+
+    pipeline = model["pipeline"]
+    label = int(pipeline.predict([text])[0])
+    confidence: float | None = None
+    probs_list: list[float] | None = None
+    if hasattr(pipeline, "predict_proba"):
+        raw_probs = pipeline.predict_proba([text])[0]
+        probs_list = [float(p) for p in raw_probs]
+        confidence = float(max(probs_list))
+
+    return {
+        "label": label,
+        "confidence": confidence,
+        "probs": probs_list,
+        "model_name": str(model["model_name"]),
+    }
+
+
 def predict(text: str, model: dict[str, Any]) -> dict[str, Any]:
     """Return the agreed ``{label, confidence, model_name}`` prediction dict for one comment.
 
     ``confidence`` is the maximum predicted class probability when supported;
     models without ``predict_proba`` (such as uncalibrated LinearSVC) return ``None``.
     """
-    if not isinstance(text, str) or not text.strip():
-        raise ValueError("Vui lòng cung cấp bình luận không rỗng.")
-
-    if _is_phobert_bundle(model):
-        from src.phobert_inference import predict_phobert
-
-        return predict_phobert(text, model)
-
-    pipeline = model["pipeline"]
-    label = int(pipeline.predict([text])[0])
-    confidence: float | None = None
-    if hasattr(pipeline, "predict_proba"):
-        probs = pipeline.predict_proba([text])[0]
-        confidence = float(max(probs))
-
+    detailed = predict_detailed(text, model)
     return {
-        "label": label,
-        "confidence": confidence,
-        "model_name": str(model["model_name"]),
+        "label": detailed["label"],
+        "confidence": detailed["confidence"],
+        "model_name": detailed["model_name"],
     }
 
 

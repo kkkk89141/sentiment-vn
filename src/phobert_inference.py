@@ -1,7 +1,9 @@
-"""Standalone PhoBERT preprocessing and inference matching the shared predict() contract.
+"""Standalone PhoBERT preprocessing, calibration, and inference.
 
-Returns ``{"label": int, "confidence": float, "model_name": str}`` so Member A can
-plug PhoBERT into ``src/inference.py`` and ``app.py`` without coupling to training code.
+``predict_phobert`` returns the agreed 3-key contract
+``{"label": int, "confidence": float, "model_name": str}``;
+``predict_phobert_detailed`` additionally returns the full 3-class probability vector
+``probs`` for richer UI visualization without breaking the core contract.
 """
 
 from __future__ import annotations
@@ -91,8 +93,8 @@ def load_phobert(
 
 
 @torch.inference_mode()
-def predict_phobert(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
-    """Predict sentiment for a single comment using the shared output schema."""
+def predict_phobert_detailed(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
+    """Predict sentiment and return the full 3-class probability vector ``probs``."""
     if not isinstance(text, str) or not text.strip():
         raise ValueError("Vui lòng cung cấp bình luận không rỗng.")
 
@@ -106,90 +108,69 @@ def predict_phobert(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
     encoded = {k: v.to(bundle["device"]) for k, v in encoded.items()}
     logits = bundle["model"](**encoded).logits
     temperature = float(bundle.get("temperature", 1.0))
-    probs = torch.softmax(logits / temperature, dim=-1)[0]
+    probs = torch.softmax(logits.float() / temperature, dim=-1)[0]
     confidence, label_idx = torch.max(probs, dim=-1)
 
     return {
         "label": int(label_idx.item()),
         "confidence": float(confidence.item()),
+        "probs": [float(p) for p in probs.cpu().tolist()],
         "model_name": bundle["model_name"],
     }
 
 
-def fit_temperature_scaling(
-    texts: list[str],
-    labels: list[int],
-    bundle: dict[str, Any],
+def predict_phobert(text: str, bundle: dict[str, Any]) -> dict[str, Any]:
+    """Predict sentiment for a single comment using the shared 3-key output schema."""
+    detailed = predict_phobert_detailed(text, bundle)
+    return {
+        "label": detailed["label"],
+        "confidence": detailed["confidence"],
+        "model_name": detailed["model_name"],
+    }
+
+
+def compute_expected_calibration_error(
+    probs: np.ndarray,
+    labels: np.ndarray,
+    n_bins: int = 15,
 ) -> float:
-    """Fit one temperature scalar on validation data and persist it in checkpoint metadata."""
-    if not texts or len(texts) != len(labels):
-        raise ValueError("Temperature scaling cần texts và labels không rỗng, cùng kích thước.")
+    """Compute top-label Expected Calibration Error (ECE) over ``n_bins`` uniform bins."""
+    confidences = np.max(probs, axis=1)
+    predictions = np.argmax(probs, axis=1)
+    accuracies = (predictions == labels).astype(float)
 
-    logits: list[torch.Tensor] = []
-    for text in texts:
-        processed = preprocess_for_phobert(text, use_word_segment=bundle["use_word_segment"])
-        encoded = bundle["tokenizer"](
-            processed,
-            truncation=True,
-            max_length=bundle["max_length"],
-            return_tensors="pt",
-        )
-        encoded = {key: value.to(bundle["device"]) for key, value in encoded.items()}
-        logits.append(bundle["model"](**encoded).logits.detach().float().cpu()[0])
+    bin_edges = np.linspace(0.0, 1.0, n_bins + 1)
+    ece = 0.0
+    n = len(labels)
+    if n == 0:
+        return 0.0
 
-    logits_tensor = torch.stack(logits)
-    labels_tensor = torch.tensor(labels, dtype=torch.long)
-    log_temperature = torch.zeros(1, requires_grad=True)
-    optimizer = torch.optim.LBFGS([log_temperature], lr=0.5, max_iter=100)
-
-    def _closure() -> torch.Tensor:
-        optimizer.zero_grad()
-        temperature = torch.exp(log_temperature).clamp(min=0.05, max=100.0)
-        loss = torch.nn.functional.cross_entropy(logits_tensor / temperature, labels_tensor)
-        loss.backward()
-        return loss
-
-    optimizer.step(_closure)
-    fitted_temperature = float(torch.exp(log_temperature).clamp(min=0.05, max=100.0).item())
-
-    bundle["temperature"] = fitted_temperature
-    bundle["calibrated"] = True
-    meta_path = Path(bundle.get("checkpoint_dir", ""))
-    if meta_path and meta_path.is_dir():
-        path = meta_path / META_FILENAME
-    else:
-        path = Path("")
-    if not path.is_file():
-        for candidate in (Path("artifacts") / bundle["model_name"],):
-            if candidate.is_dir():
-                path = candidate / META_FILENAME
-                break
-    if path.is_file():
-        meta = json.loads(path.read_text(encoding="utf-8"))
-        meta["temperature"] = fitted_temperature
-        meta["calibration_method"] = "temperature_scaling"
-        meta["calibration_data"] = "UIT-VSFC validation"
-        meta["calibration_rows"] = len(texts)
-        path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-        bundle["meta"] = meta
-    return fitted_temperature
+    for low, high in zip(bin_edges[:-1], bin_edges[1:]):
+        if low == 0.0:
+            mask = (confidences >= low) & (confidences <= high)
+        else:
+            mask = (confidences > low) & (confidences <= high)
+        if np.any(mask):
+            bin_acc = float(np.mean(accuracies[mask]))
+            bin_conf = float(np.mean(confidences[mask]))
+            ece += (float(np.sum(mask)) / n) * abs(bin_acc - bin_conf)
+    return float(ece)
 
 
 @torch.inference_mode()
-def predict_batch(
+def collect_logits(
     texts: list[str],
     bundle: dict[str, Any],
     batch_size: int = 32,
-) -> tuple[np.ndarray, np.ndarray]:
-    """Run batched inference and return ``(y_pred, max_softmax_confidence)`` arrays."""
+) -> torch.Tensor:
+    """Collect raw unscaled logits in batches for calibration/analysis."""
     processed = [
         preprocess_for_phobert(t, use_word_segment=bundle["use_word_segment"])
         for t in texts
     ]
-    preds: list[int] = []
-    confs: list[float] = []
     device = bundle["device"]
     use_amp = device.startswith("cuda")
+    chunks: list[torch.Tensor] = []
 
     for start in range(0, len(processed), batch_size):
         chunk = processed[start : start + batch_size]
@@ -203,10 +184,92 @@ def predict_batch(
         encoded = {k: v.to(device) for k, v in encoded.items()}
         with torch.amp.autocast("cuda", enabled=use_amp):
             logits = bundle["model"](**encoded).logits
-        temperature = float(bundle.get("temperature", 1.0))
-        probs = torch.softmax(logits.float() / temperature, dim=-1)
-        batch_conf, batch_pred = torch.max(probs, dim=-1)
-        preds.extend(batch_pred.cpu().tolist())
-        confs.extend(batch_conf.cpu().tolist())
+        chunks.append(logits.detach().float().cpu())
 
-    return np.asarray(preds, dtype=int), np.asarray(confs, dtype=float)
+    return torch.cat(chunks, dim=0)
+
+
+def fit_temperature_scaling(
+    texts: list[str],
+    labels: list[int],
+    bundle: dict[str, Any],
+    *,
+    batch_size: int = 32,
+    return_diagnostics: bool = False,
+) -> float | dict[str, float]:
+    """Fit one temperature scalar on validation data and persist it in checkpoint metadata."""
+    if not texts or len(texts) != len(labels):
+        raise ValueError("Temperature scaling cần texts và labels không rỗng, cùng kích thước.")
+
+    logits_tensor = collect_logits(texts, bundle, batch_size=batch_size).clone()
+    labels_tensor = torch.tensor(labels, dtype=torch.long)
+    labels_np = labels_tensor.numpy()
+
+    probs_before = torch.softmax(logits_tensor, dim=-1).numpy()
+    nll_before = float(torch.nn.functional.cross_entropy(logits_tensor, labels_tensor).item())
+    ece_before = compute_expected_calibration_error(probs_before, labels_np)
+
+    log_temperature = torch.zeros(1, requires_grad=True)
+    optimizer = torch.optim.LBFGS([log_temperature], lr=0.5, max_iter=100)
+
+    def _closure() -> torch.Tensor:
+        optimizer.zero_grad()
+        temperature = torch.exp(log_temperature).clamp(min=0.05, max=100.0)
+        loss = torch.nn.functional.cross_entropy(logits_tensor / temperature, labels_tensor)
+        loss.backward()
+        return loss
+
+    optimizer.step(_closure)
+    fitted_temperature = float(torch.exp(log_temperature).clamp(min=0.05, max=100.0).item())
+
+    probs_after = torch.softmax(logits_tensor / fitted_temperature, dim=-1).numpy()
+    nll_after = float(
+        torch.nn.functional.cross_entropy(logits_tensor / fitted_temperature, labels_tensor).item()
+    )
+    ece_after = compute_expected_calibration_error(probs_after, labels_np)
+
+    bundle["temperature"] = fitted_temperature
+    bundle["calibrated"] = True
+    meta_path = Path(bundle.get("checkpoint_dir", ""))
+    path = meta_path / META_FILENAME if meta_path and meta_path.is_dir() else Path("")
+    if not path.is_file():
+        candidate = Path("artifacts") / bundle["model_name"] / META_FILENAME
+        if candidate.is_file():
+            path = candidate
+    if path.is_file():
+        meta = json.loads(path.read_text(encoding="utf-8"))
+        meta["temperature"] = round(fitted_temperature, 6)
+        meta["calibration_method"] = "temperature_scaling"
+        meta["calibration_data"] = "UIT-VSFC validation"
+        meta["calibration_rows"] = len(texts)
+        meta["val_nll_before"] = round(nll_before, 4)
+        meta["val_nll_after"] = round(nll_after, 4)
+        meta["val_ece_before"] = round(ece_before, 4)
+        meta["val_ece_after"] = round(ece_after, 4)
+        path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+        bundle["meta"] = meta
+
+    if return_diagnostics:
+        return {
+            "temperature": fitted_temperature,
+            "nll_before": nll_before,
+            "nll_after": nll_after,
+            "ece_before": ece_before,
+            "ece_after": ece_after,
+            "n_rows": float(len(texts)),
+        }
+    return fitted_temperature
+
+
+@torch.inference_mode()
+def predict_batch(
+    texts: list[str],
+    bundle: dict[str, Any],
+    batch_size: int = 32,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Run batched inference and return ``(y_pred, max_softmax_confidence)`` arrays."""
+    logits = collect_logits(texts, bundle, batch_size=batch_size)
+    temperature = float(bundle.get("temperature", 1.0))
+    probs = torch.softmax(logits / temperature, dim=-1)
+    batch_conf, batch_pred = torch.max(probs, dim=-1)
+    return batch_pred.numpy().astype(int), batch_conf.numpy().astype(float)

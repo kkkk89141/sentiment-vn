@@ -1,0 +1,21 @@
+{
+  "model_name": "phobert_v2_sqrt_balanced_seed123",
+  "method": "temperature_scaling",
+  "fit_split": "UIT-VSFC validation",
+  "temperature": 1.567051,
+  "validation": {
+    "temperature": 1.5671,
+    "nll_before": 0.2342,
+    "nll_after": 0.1878,
+    "ece_before": 0.038,
+    "ece_after": 0.0064,
+    "n_rows": 1583.0
+  },
+  "social_holdout_eval_only": {
+    "n_rows": 280,
+    "nll_before": 0.873,
+    "nll_after": 0.6276,
+    "ece_before": 0.1608,
+    "ece_after": 0.1145
+  }
+}

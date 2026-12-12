@@ -1,15 +1,12 @@
-# Byte-compiled / cache
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
 
-# Môi trường ảo (virtualenv)
 venv/
 .venv/
 env/
 
-# Artifacts & Checkpoints dung lượng lớn
 artifacts/
 *.pt
 *.bin
@@ -17,5 +14,7 @@ artifacts/
 
 phobert_v2_*/
 
-# Báo cáo dạng ảnh/tạm thời
 reports/figures/*.png
+
+doc/project_overview.md
+doc/project_review.md

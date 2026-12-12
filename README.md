@@ -10,8 +10,9 @@ Dự án môn **Trí tuệ Nhân tạo (IT3160 — Nhóm 15)**: phân loại c�
 sentiment-vn/
 ├── app.py                        # Ứng dụng demo Streamlit (Câu đơn, CSV hàng loạt, Báo cáo)
 ├── configs/
-│   ├── phobert_v1.json           # Cấu hình chuẩn cho PhoBERT-base-v2
-│   └── teencode.json             # Từ điển chuẩn hóa teencode phiên bản hóa
+│   ├── phobert_v1.json           # Cấu hình khởi điểm PhoBERT-base-v2 (Standard CE)
+│   ├── phobert_v2_sqrt_balanced.json  # Cấu hình PhoBERT thắng cuộc (seed=123, sqrt_balanced)
+│   └── teencode.json             # Từ điển chuẩn hóa teencode phiên bản hóa (65 mục)
 ├── data/
 │   ├── vietnamese_students_feedback/  # UIT-VSFC (official train/val/test)
 │   ├── social_test_pilot.csv     # Tập test mạng xã hội tự gán nhãn (test-only, 310 mẫu)
@@ -19,8 +20,10 @@ sentiment-vn/
 │   └── demo_sample.csv           # 25 bình luận ẩn danh dùng cho demo CSV
 ├── doc/
 │   ├── sentiment_analysis_plan.md
-│   ├── annotation_guidlines.md   # Quy ước gán nhãn v1.0 (đã chốt)
+│   ├── annotation_guidelines.md  # Quy ước gán nhãn v1.0 (đã chốt)
 │   ├── evaluation_protocol.md    # Giao thức đánh giá v1.0 (đã chốt)
+│   ├── project_overview.md       # Tổng quan toàn bộ kết quả & số liệu báo cáo
+│   ├── project_review.md         # Rà soát chất lượng & checklist cải thiện
 │   └── 01_eda_uit_vsfc.ipynb     # EDA UIT-VSFC
 ├── notebooks/
 │   └── 02_phobert_colab_kaggle.ipynb  # Notebook tái lập toàn bộ thực nghiệm trên Colab/Kaggle
@@ -46,8 +49,8 @@ sentiment-vn/
 
 | Tập dữ liệu | Vai trò | Số mẫu | Ghi chú / Quyền sử dụng |
 |---|---|---:|---|
-| **UIT-VSFC** (`uitnlp/vietnamese_students_feedback`) | Train / Validation / Test (In-Domain) | 11,425 / 1,583 / 3,166 | Dùng **đúng split chính thức**, không tự chia lại; phản hồi sinh viên (lớp `neutral` chỉ chiếm ~4.6%). |
-| **Social Holdout** (`data/social_test_pilot.csv`) | Test-only (Out-of-Domain MXH) | 310 (`280 labeled`, `20 ambiguous`, `10 excluded`) | Hai thành viên gán nhãn độc lập theo `doc/annotation_guidlines.md` v1.0 (**Cohen's κ = 0.9002**); 92 neg / 93 neu / 95 pos; phủ Facebook, TikTok, YouTube, Instagram; đã ẩn danh (`@user`, `<name>`, `<phone>`, `<url>`). |
+| **UIT-VSFC** (`uitnlp/vietnamese_students_feedback`) | Train / Validation / Test (In-Domain) | 11,425 / 1,583 / 3,166 | Dùng **đúng split chính thức**, không tự chia lại; phản hồi sinh viên mất cân bằng lớp `neutral` (**4.0%** trên train: 458/11,425; **4.6%** trên val; **5.3%** trên test). |
+| **Social Holdout** (`data/social_test_pilot.csv`) | Test-only (Out-of-Domain MXH) | 310 (`280 labeled`, `20 ambiguous`, `10 excluded`) | Hai thành viên gán nhãn độc lập theo `doc/annotation_guidelines.md` v1.0 (**Cohen's κ = 0.9002**); 92 neg / 93 neu / 95 pos; phủ Facebook, TikTok, YouTube, Instagram; đã ẩn danh (`@user`, `<name>`, `<phone>`, `<url>`). Bao gồm các bình luận đại diện được biên tập/chọn lọc theo phong cách MXH (có ghi nhận giới hạn ở mục 6). |
 | **Hard Cases** (`data/hard_cases.csv`) | Kiểm tra định tính (stress test) | 32 (28 có nhãn) | Các ca cực đoan (phủ định, tiếng lóng, teencode, mỉa mai, emoji-only, không dấu); không gộp vào metric chính. |
 
 **Cam kết quyền riêng tư & ToS:** Dự án không thực hiện scraping trái phép Facebook/TikTok/Instagram, không lưu PII (username, SĐT, link cá nhân) và ứng dụng demo chạy hoàn toàn offline trong bộ nhớ tạm.
@@ -131,13 +134,17 @@ streamlit run app.py
 
 ## 5. Kết quả thực nghiệm chính
 
-### 5.1 Độ ổn định Multi-seed trên `UIT-VSFC validation` (`n = 1,583`)
-* Cấu hình thắng (`vinai/phobert-base-v2` + `pyvi` word segmentation + `sqrt_balanced` train-only CE) qua 3 seed (`42`, `123`, `2024`):
+### 5.1 Độ ổn định Multi-seed, Ablation & Hiệu chuẩn trên `UIT-VSFC validation` (`n = 1,583`)
+* **E4 Ablation Baseline (Calibrated LinearSVC / LR, `reports/baseline_ablation_val.csv`):**
+  * W07 `svm_tfidf_word12` (chưa calibrate): `0.7716` (`F1-neu = 0.4463`)
+  * `svm_word12_emoji_c1.0` (giữ dấu câu/emoji + token 1 ký tự, calibrated): `0.7855` (`F1-neu = 0.4860`)
+  * **`svm_word_char_teencode_c0.5`** (`FeatureUnion` word+char_wb + teencode, calibrated): **`0.7940`** (`F1-neu = 0.5185`, lưu làm `artifacts/baseline.joblib` cho demo).
+* **PhoBERT-base-v2 Multi-seed** (`vinai/phobert-base-v2` + `pyvi` word segmentation + `sqrt_balanced` train-only CE) qua 3 seed (`42`, `123`, `2024`):
   * **macro-F1:** **`0.8732 ± 0.0088`** (`F1-neg: 0.9621 ± 0.0023`, **`F1-neu: 0.6915 ± 0.0228`**, `F1-pos: 0.9660 ± 0.0021`).
-* Ablation `seed=42` trên `validation`:
-  * Không tách từ + Standard CE: `0.8598`
-  * Có tách từ (`pyvi`) + Standard CE: `0.8629`
-  * Có tách từ (`pyvi`) + `sqrt_balanced` CE: **`0.8721`** (`F1-neu` tăng từ `0.6615` → `0.6866`).
+* **PhoBERT Ablation (`seed=42`):** không tách từ `0.8598` → có tách từ (`pyvi`) `0.8629` → thêm `sqrt_balanced` **`0.8721`** (`F1-neu`: `0.6615` → `0.6866`).
+* **Hiệu chuẩn Temperature Scaling (`reports/calibration_phobert.json`, fit chỉ trên validation):** `T = 1.5671` giúp giảm **Validation ECE** từ `0.0380` → **`0.0064`** (NLL `0.2342` → `0.1878`), và chuyển giao sang **Social Holdout** giảm **ECE** từ `0.1608` → **`0.1145`** (NLL `0.8730` → `0.6276`) mà **không làm thay đổi nhãn dự đoán (`macro-F1` giữ nguyên)**.
+
+> *Lưu ý giao thức:* Kết quả trên `UIT-VSFC test` và `social_test_pilot.csv` bên dưới chỉ đánh giá **một checkpoint duy nhất** (`phobert_v2_sqrt_balanced_seed123`) được chọn theo `validation macro-F1` cao nhất (đúng quy tắc test chạy 1 lần).
 
 ### 5.2 Đánh giá cuối cùng — In-Domain (`UIT-VSFC test`, `n = 3,166`)
 | Mô hình | macro-F1 [95% CI] | F1 neg | F1 neu | F1 pos | Accuracy |
@@ -172,7 +179,8 @@ streamlit run app.py
 
 ## 6. Giới hạn hiện tại (Limitations)
 
-1. **Domain shift ở các ca cực đoan:** Dù đạt `0.8134` macro-F1 trên `social_test_pilot.csv`, trên bộ stress test `data/hard_cases.csv` (28 câu có nhãn), cả LinearSVC và PhoBERT mới đạt `16/28 (57.14%)` do UIT-VSFC không có dữ liệu huấn luyện về **mỉa mai (sarcasm)**, **chỉ có emoji**, **viết không dấu hoàn toàn**, và **tiếng lóng đảo cực**.
-2. **Độ lớn mẫu theo nhóm nhỏ:** Trên tập social holdout, nhóm Instagram (`n=38`) và một số cờ hiện tượng (`emoji_only=6`, `sarcasm=9`, `sympathy=8`) có support `< 20–30` mẫu nên khoảng tin cậy rộng, chỉ nên diễn giải định tính.
-3. **Confidence chưa hiệu chuẩn cho PhoBERT:** Xác suất softmax từ PhoBERT ở epoch 4–5 có xu hướng tự tin cao (overconfident); giao diện hiển thị rõ nhãn *"softmax chưa hiệu chuẩn"* để tránh hiểu nhầm.
-4. **Phụ thuộc ngữ cảnh ngoài:** Hệ thống phân loại độc lập từng câu bình luận (không đọc nội dung bài đăng/video gốc).
+1. **Nguồn gốc tập Social Holdout:** `data/social_test_pilot.csv` (280 câu `labeled`) được nhóm chọn lọc/biên tập theo phong cách bình luận MXH và ẩn danh hóa theo guideline v1.0 để tránh scraping trái phép. Do có phần câu biên tập đại diện (và 3 lớp được thiết kế cân bằng ~1:1:1), con số `0.8134` có thể lạc quan hơn một phần so với luồng bình luận thô ngoài thực tế.
+2. **Domain shift ở các ca cực đoan:** Trên bộ stress test `data/hard_cases.csv` (28 câu có nhãn), cả LinearSVC và PhoBERT mới đạt `16/28 (57.14%)` do UIT-VSFC không có dữ liệu huấn luyện về **mỉa mai (sarcasm)**, **chỉ có emoji** (`0/6` trên social), **viết không dấu hoàn toàn**, và **tiếng lóng đảo cực**.
+3. **Độ lớn mẫu theo nhóm nhỏ:** Trên tập social holdout, nhóm Instagram (`n=38`) và một số cờ hiện tượng (`emoji_only=6`, `sarcasm=9`, `sympathy=8`) có support `< 20–30` mẫu nên khoảng tin cậy rộng, chỉ nên diễn giải định tính.
+4. **Độ tin cậy trên miền ngoài:** Dù đã hiệu chuẩn PhoBERT bằng temperature scaling (`T = 1.5671` trên validation, giảm ECE từ `0.0380` → `0.0064`), trên miền mạng xã hội ECE vẫn còn `0.1145`; giao diện `app.py` hiển thị rõ ghi chú tham khảo và cảnh báo khi độ tin cậy thấp hoặc câu chỉ có emoji.
+5. **Phụ thuộc ngữ cảnh ngoài:** Hệ thống phân loại độc lập từng câu bình luận (không đọc nội dung bài đăng/video gốc).

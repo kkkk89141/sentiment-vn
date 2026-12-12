@@ -14,10 +14,15 @@ from __future__ import annotations
 import csv
 import json
 import pickle
+import sys
 from pathlib import Path
 from typing import Any
 
 import pytest
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 
 # ==================== 1. PURE-PYTHON DATA & CONFIG CHECKS ====================
@@ -140,7 +145,7 @@ def test_build_tfidf_vectorizer_modes(mode: str) -> None:
 
 
 def test_inference_contract_single_and_batch(sample_baseline_bundle: tuple[Path, dict[str, Any]]) -> None:
-    from src.inference import predict, predict_batch
+    from src.inference import predict, predict_batch, predict_detailed
 
     _, bundle = sample_baseline_bundle
     res = predict("Sản phẩm rất tốt!", bundle)
@@ -149,6 +154,13 @@ def test_inference_contract_single_and_batch(sample_baseline_bundle: tuple[Path,
     assert isinstance(res["confidence"], float)
     assert 0.0 <= res["confidence"] <= 1.0
     assert res["model_name"] == "test_lr_word_char"
+
+    detailed = predict_detailed("Sản phẩm rất tốt!", bundle)
+    assert set(detailed.keys()) == {"label", "confidence", "probs", "model_name"}
+    assert detailed["probs"] is not None
+    assert len(detailed["probs"]) == 3
+    assert sum(detailed["probs"]) == pytest.approx(1.0, abs=1e-5)
+    assert detailed["confidence"] == pytest.approx(max(detailed["probs"]), abs=1e-6)
 
     batch_res = predict_batch(["Quá tệ", "Giá bao nhiêu?", "Rất tuyệt vời 😍"], bundle)
     assert len(batch_res) == 3
@@ -246,3 +258,46 @@ def test_evaluate_protocol_metrics_and_bootstrap() -> None:
 
     small_metrics = compute_metrics(y_true[:12], y_pred_a[:12], compute_ci=False)
     assert len(small_metrics["warnings"]) > 0
+
+
+# ==================== 3. REAL PHOBERT & STREAMLIT APP SMOKE TESTS ====================
+
+_PHOBERT_CKPT = Path("artifacts/phobert_v2_sqrt_balanced_seed123")
+
+
+@pytest.mark.skipif(
+    not _PHOBERT_CKPT.is_dir(),
+    reason="Không có checkpoint PhoBERT local tại artifacts/phobert_v2_sqrt_balanced_seed123",
+)
+def test_real_phobert_inference_and_detailed_probs() -> None:
+    pytest.importorskip("torch")
+    pytest.importorskip("transformers")
+    pytest.importorskip("pyvi")
+
+    from src.inference import load_predictor, predict, predict_detailed
+
+    bundle = load_predictor("phobert", phobert_dir=_PHOBERT_CKPT, device="cpu", allow_fallback=False)
+    assert bundle["backend"] == "phobert"
+
+    res = predict("Sản phẩm rất tuyệt vời, giao hàng nhanh!", bundle)
+    assert set(res.keys()) == {"label", "confidence", "model_name"}
+    assert res["label"] in {0, 1, 2}
+    assert 0.0 <= res["confidence"] <= 1.0
+
+    detailed = predict_detailed("Sản phẩm rất tuyệt vời, giao hàng nhanh!", bundle)
+    assert detailed["probs"] is not None
+    assert len(detailed["probs"]) == 3
+    assert sum(detailed["probs"]) == pytest.approx(1.0, abs=1e-5)
+
+
+def test_streamlit_app_smoke() -> None:
+    pytest.importorskip("streamlit")
+    pytest.importorskip("altair")
+    pytest.importorskip("sklearn")
+    from streamlit.testing.v1 import AppTest
+
+    at = AppTest.from_file(str(REPO_ROOT / "app.py"), default_timeout=60)
+    at.run()
+    assert not at.exception
+    assert len(at.tabs) == 3
+
